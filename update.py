@@ -1,0 +1,107 @@
+"""Node Pocket: aggregate explicitly public subscriptions."""
+import base64, collections, concurrent.futures, datetime as dt, hashlib, ipaddress, json, os, pathlib, re, urllib.parse as url, urllib.request
+
+REGIONS = ('US','CA','SG','JP')
+LIMIT = 15
+MAX_BYTES = 4 * 1024 * 1024
+SCHEMES = ('vless','vmess','trojan','ss')
+SOURCES = {**{f'au-{r}': (r, f'https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-{r}.txt') for r in REGIONS}, 'free-nodes': (None, 'https://735754647.github.io/Free-Nodes/v2ray-raw.txt')}
+FLAGS = {'🇺🇸':'US','🇨🇦':'CA','🇸🇬':'SG','🇯🇵':'JP'}
+NAMES = {'美国':'US','加拿大':'CA','新加坡':'SG','日本':'JP'}
+
+def decode64(s):
+    s = ''.join(s.split()); return base64.b64decode(s + '=' * (-len(s)%4), altchars=b'-_', validate=True).decode('utf-8')
+
+def decode_feed(s):
+    s = s.strip().lstrip('\ufeff')
+    if not any(f'{p}://' in s for p in SCHEMES): s = decode64(s)
+    return [line.strip() for line in s.splitlines() if line.strip() and len(line)<16384]
+
+def public_host(host):
+    if not host or len(host)>253 or host.lower().rstrip('.').endswith(('.local','.localhost','.internal','.lan','.home.arpa')): return False
+    try: return ipaddress.ip_address(host).is_global
+    except ValueError: return '.' in host and bool(re.fullmatch(r'[A-Za-z0-9.-]+',host))
+
+def parse(line, region=None):
+    try:
+        scheme = line.split('://',1)[0].lower()
+        if scheme not in SCHEMES or any(c.isspace() for c in line): return None
+        if scheme == 'vmess':
+            cfg=json.loads(decode64(line.split('://',1)[1])); name=str(cfg.pop('ps',''))
+            host=str(cfg['add']); port=int(cfg['port']); cfg['port']=port
+            if not cfg.get('id') or str(cfg.get('allowInsecure','')).lower() in ('1','true'): return None
+            key=scheme+json.dumps(cfg,sort_keys=True,separators=(',',':'))
+        else:
+            p=url.urlsplit(line); name=url.unquote(p.fragment); host=p.hostname; port=p.port
+            q=url.parse_qsl(p.query,keep_blank_values=True)
+            if any(k.lower() in ('allowinsecure','insecure','skip-cert-verify','skipcertverify') and v.lower() in ('1','true','yes') for k,v in q): return None
+            if not p.username: return None
+            key=url.urlunsplit((scheme,p.netloc,p.path,url.urlencode(sorted(q)),''))
+        if not public_host(host) or not 1<=port<=65535: return None
+        if not region:
+            for token,r in {**FLAGS,**NAMES}.items():
+                if token in name: region=r; break
+            if not region:
+                m=re.match(r'^(US|CA|SG|JP)(?:\b|[_-])',name,re.I); region=m.group(1).upper() if m else None
+        if region not in REGIONS: return None
+        return {'id':hashlib.sha256(key.encode()).hexdigest()[:24], 'region':region,'uri':line,'host':host.lower()}
+    except (ValueError, KeyError, TypeError, UnicodeError, AttributeError): return None
+
+def fetch(name, spec):
+    region, address=spec
+    try:
+        request=urllib.request.Request(address,headers={'User-Agent':'NodePocket/1.0','Accept':'text/plain, */*;q=0.1'})
+        with urllib.request.urlopen(request,timeout=15) as response:
+            if url.urlsplit(response.geturl()).scheme!='https': raise ValueError('not HTTPS')
+            raw=response.read(MAX_BYTES+1)
+        if len(raw)>MAX_BYTES: raise ValueError('oversize')
+        rows={}
+        for line in decode_feed(raw.decode('utf-8')):
+            n=parse(line,region)
+            if n and n['id'] not in rows: rows[n['id']]=n
+        if not rows: raise ValueError('no usable entries')
+        return name,list(rows.values()),None
+    except Exception as e: return name,[],type(e).__name__
+
+def atomic(path, data):
+    path.parent.mkdir(parents=True,exist_ok=True); tmp=path.with_suffix(path.suffix+'.tmp'); tmp.write_text(data,encoding='utf-8'); os.replace(tmp,path)
+
+def select(results, previous, now):
+    old=previous.get('regions',{}); regions={}; summary={}; source_stats={}; candidates={r:{} for r in REGIONS}
+    for name,rows,error in results:
+        source_stats[name]={'accepted':len(rows),'error':error}
+        for rank,n in enumerate(rows):
+            bucket=candidates[n['region']]; item=bucket.setdefault(n['id'],{**n,'sources':[],'rank':rank})
+            item['sources'].append(name); item['rank']=min(item['rank'],rank)
+    for r in REGIONS:
+        last=old.get(r,{}); prior={x['id']:x for x in last.get('nodes',[])}
+        pool=list(candidates[r].values())
+        for n in pool:
+            n['seen']=min(30,prior.get(n['id'],{}).get('seen',0)+1)
+        pool.sort(key=lambda n:(-len(n['sources']),-min(n['seen'],3),n['rank'],n['id']))
+        selected=[]; hosts=collections.Counter()
+        for n in pool:
+            if hosts[n['host']]>=3: continue
+            selected.append(n); hosts[n['host']]+=1
+            if len(selected)>=LIMIT: break
+        floor=min(3,len(prior))
+        if prior and (not selected or len(selected)<floor):
+            regions[r]=last; summary[r]={'count':len(prior),'retained':True,'last_good':last.get('last_good')}
+        else:
+            regions[r]={'nodes':selected,'last_good':now if selected else None}; summary[r]={'count':len(selected),'retained':False,'last_good':now if selected else None}
+    return {'regions':regions}, {'checked_at':now,'sources':source_stats,'regions':summary,'quality':'upstream tested only; phone reachability unknown; seen = feed persistence, not measured uptime'}
+
+def main():
+    out=pathlib.Path('public'); state=pathlib.Path('state.json'); now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
+    prev=json.loads(state.read_text(encoding='utf-8')) if state.exists() else {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+        results=list(pool.map(lambda item:fetch(*item),SOURCES.items()))
+    current, report=select(results,prev,now)
+    nodes=[n['uri'] for r in REGIONS for n in current['regions'][r]['nodes']]
+    if not nodes:
+        atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2)); print('No valid nodes; no subscription published'); return 1
+    encoded=base64.b64encode(('\n'.join(nodes)+'\n').encode()).decode()
+    atomic(out/'subscription.txt',encoded+'\n'); atomic(state,json.dumps(current,ensure_ascii=False,indent=2)); atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2))
+    print(json.dumps(report,ensure_ascii=True)); return 0
+
+if __name__=='__main__': raise SystemExit(main())
