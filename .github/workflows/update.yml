@@ -1,6 +1,12 @@
 name: Update public subscription
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'update.py'
+      - 'tests/**'
+      - '.github/workflows/update.yml'
   schedule:
     - cron: '23 * * * *'
 permissions:
