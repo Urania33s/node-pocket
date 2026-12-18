@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-18T06:47:13+00:00",
+  "checked_at": "2026-12-18T14:04:33+00:00",
   "sources": {
     "au-US": {
-      "accepted": 869,
+      "accepted": 1045,
       "error": null
     },
     "au-CA": {
-      "accepted": 114,
+      "accepted": 99,
       "error": null
     },
     "au-SG": {
-      "accepted": 236,
+      "accepted": 234,
       "error": null
     },
     "au-JP": {
-      "accepted": 82,
+      "accepted": 81,
       "error": null
     },
     "free-nodes": {
-      "accepted": 1817,
+      "accepted": 204,
       "error": null
     }
   },
@@ -26,22 +26,22 @@
     "US": {
       "count": 15,
       "retained": false,
-      "last_good": "2026-12-18T06:47:13+00:00"
+      "last_good": "2026-12-18T14:04:33+00:00"
     },
     "CA": {
       "count": 15,
       "retained": false,
-      "last_good": "2026-12-18T06:47:13+00:00"
+      "last_good": "2026-12-18T14:04:33+00:00"
     },
     "SG": {
       "count": 15,
       "retained": false,
-      "last_good": "2026-12-18T06:47:13+00:00"
+      "last_good": "2026-12-18T14:04:33+00:00"
     },
     "JP": {
       "count": 15,
       "retained": false,
-      "last_good": "2026-12-18T06:47:13+00:00"
+      "last_good": "2026-12-18T14:04:33+00:00"
     }
   },
   "quality": "upstream tested only; phone reachability unknown; seen = feed persistence, not measured uptime"
