@@ -11,8 +11,8 @@
             "au-US",
             "free-nodes"
           ],
-          "rank": 70,
-          "seen": 5
+          "rank": 1,
+          "seen": 6
         },
         {
           "id": "54d7719248ebe4fbaca46120",
@@ -23,8 +23,20 @@
             "au-US",
             "free-nodes"
           ],
-          "rank": 139,
-          "seen": 3
+          "rank": 92,
+          "seen": 4
+        },
+        {
+          "id": "f99f9590398a12f17b2642d9",
+          "region": "US",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.9:19999#shadowsocks-2174233268",
+          "host": "76.9.109.9",
+          "sources": [
+            "au-US",
+            "free-nodes"
+          ],
+          "rank": 0,
+          "seen": 2
         },
         {
           "id": "9ad19f589c374e154a5bb01c",
@@ -36,19 +48,7 @@
             "free-nodes"
           ],
           "rank": 6,
-          "seen": 1
-        },
-        {
-          "id": "4bbd579fc2f7109d450ccac4",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@76.9.109.79:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176874602",
-          "host": "76.9.109.79",
-          "sources": [
-            "au-US",
-            "free-nodes"
-          ],
-          "rank": 9,
-          "seen": 1
+          "seen": 2
         },
         {
           "id": "6ef5ba53bb3515a4a39bdb0f",
@@ -59,8 +59,8 @@
             "au-US",
             "free-nodes"
           ],
-          "rank": 11,
-          "seen": 1
+          "rank": 13,
+          "seen": 2
         },
         {
           "id": "e46ea5412e61ecbed8727ff7",
@@ -71,20 +71,8 @@
             "au-US",
             "free-nodes"
           ],
-          "rank": 14,
-          "seen": 1
-        },
-        {
-          "id": "bfece6d56f17779fac98534a",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.232.182.160:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2178133232",
-          "host": "173.232.182.160",
-          "sources": [
-            "au-US",
-            "free-nodes"
-          ],
-          "rank": 31,
-          "seen": 1
+          "rank": 16,
+          "seen": 2
         },
         {
           "id": "4faf283ab3189ec696768e96",
@@ -95,80 +83,8 @@
             "au-US",
             "free-nodes"
           ],
-          "rank": 40,
-          "seen": 1
-        },
-        {
-          "id": "9bc5e407d36e939a486f1cf6",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.52:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2178548759",
-          "host": "40.27.216.52",
-          "sources": [
-            "au-US",
-            "free-nodes"
-          ],
-          "rank": 49,
-          "seen": 1
-        },
-        {
-          "id": "a82952e71db24d562c94fa33",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.79:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2180858570",
-          "host": "40.27.216.79",
-          "sources": [
-            "au-US",
-            "free-nodes"
-          ],
-          "rank": 53,
-          "seen": 1
-        },
-        {
-          "id": "d2f19b3350ee7bd762205ec1",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@76.9.109.79:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=raw#vless-2176854592",
-          "host": "76.9.109.79",
-          "sources": [
-            "au-US",
-            "free-nodes"
-          ],
-          "rank": 54,
-          "seen": 1
-        },
-        {
-          "id": "ef959635cae957aafa9e1bbd",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.16:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176494696",
-          "host": "176.126.194.16",
-          "sources": [
-            "au-US",
-            "free-nodes"
-          ],
-          "rank": 57,
-          "seen": 1
-        },
-        {
-          "id": "7f56373c844a622905ecf507",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.34:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2179659224",
-          "host": "176.126.194.34",
-          "sources": [
-            "au-US",
-            "free-nodes"
-          ],
-          "rank": 64,
-          "seen": 1
-        },
-        {
-          "id": "f99f9590398a12f17b2642d9",
-          "region": "US",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.9:19999#shadowsocks-2174233268",
-          "host": "76.9.109.9",
-          "sources": [
-            "au-US",
-            "free-nodes"
-          ],
-          "rank": 65,
-          "seen": 1
+          "rank": 34,
+          "seen": 2
         },
         {
           "id": "150950864a085a938129471b",
@@ -179,11 +95,95 @@
             "au-US",
             "free-nodes"
           ],
-          "rank": 69,
+          "rank": 72,
+          "seen": 2
+        },
+        {
+          "id": "ef959635cae957aafa9e1bbd",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.16:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176494696",
+          "host": "176.126.194.16",
+          "sources": [
+            "au-US",
+            "free-nodes"
+          ],
+          "rank": 73,
+          "seen": 2
+        },
+        {
+          "id": "a82952e71db24d562c94fa33",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@40.27.216.79:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2180858570",
+          "host": "40.27.216.79",
+          "sources": [
+            "au-US",
+            "free-nodes"
+          ],
+          "rank": 168,
+          "seen": 2
+        },
+        {
+          "id": "d2f19b3350ee7bd762205ec1",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@76.9.109.79:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=raw#vless-2176854592",
+          "host": "76.9.109.79",
+          "sources": [
+            "au-US",
+            "free-nodes"
+          ],
+          "rank": 181,
+          "seen": 2
+        },
+        {
+          "id": "7f56373c844a622905ecf507",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.34:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2179659224",
+          "host": "176.126.194.34",
+          "sources": [
+            "au-US",
+            "free-nodes"
+          ],
+          "rank": 183,
+          "seen": 2
+        },
+        {
+          "id": "4bbd579fc2f7109d450ccac4",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@76.9.109.79:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176874602",
+          "host": "76.9.109.79",
+          "sources": [
+            "au-US",
+            "free-nodes"
+          ],
+          "rank": 201,
+          "seen": 2
+        },
+        {
+          "id": "65bd444e2f03ded49c821792",
+          "region": "US",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.18:19999#shadowsocks-2174233262",
+          "host": "76.9.109.18",
+          "sources": [
+            "au-US",
+            "free-nodes"
+          ],
+          "rank": 1,
+          "seen": 1
+        },
+        {
+          "id": "59576540cebc4d84266a0a9e",
+          "region": "US",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@40.27.216.9:19999#shadowsocks-2178649106",
+          "host": "40.27.216.9",
+          "sources": [
+            "au-US",
+            "free-nodes"
+          ],
+          "rank": 9,
           "seen": 1
         }
       ],
-      "last_good": "2026-12-18T14:04:33+00:00"
+      "last_good": "2026-12-18T19:03:24+00:00"
     },
     "CA": {
       "nodes": [
@@ -196,44 +196,8 @@
             "au-CA",
             "free-nodes"
           ],
-          "rank": 97,
-          "seen": 6
-        },
-        {
-          "id": "c8b1c38b3ab843c4b212d9a4",
-          "region": "CA",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.162:19999#shadowsocks-2175423710",
-          "host": "178.93.212.162",
-          "sources": [
-            "au-CA",
-            "free-nodes"
-          ],
-          "rank": 98,
-          "seen": 5
-        },
-        {
-          "id": "61748f961b37e45807de98e1",
-          "region": "CA",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.124:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2177314655",
-          "host": "178.93.212.124",
-          "sources": [
-            "au-CA",
-            "free-nodes"
-          ],
-          "rank": 4,
-          "seen": 2
-        },
-        {
-          "id": "c9a96ca89a2be5e00686b606",
-          "region": "CA",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.52:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176747095",
-          "host": "178.93.212.52",
-          "sources": [
-            "au-CA",
-            "free-nodes"
-          ],
-          "rank": 17,
-          "seen": 2
+          "rank": 0,
+          "seen": 7
         },
         {
           "id": "212f2bd413112ab3bd33c0dc",
@@ -244,8 +208,8 @@
             "au-CA",
             "free-nodes"
           ],
-          "rank": 94,
-          "seen": 2
+          "rank": 1,
+          "seen": 3
         },
         {
           "id": "726eadb2ac6013e565116fe1",
@@ -256,92 +220,32 @@
             "au-CA",
             "free-nodes"
           ],
-          "rank": 96,
-          "seen": 2
+          "rank": 5,
+          "seen": 3
         },
         {
-          "id": "02350c359e3a2113907ca2df",
+          "id": "61748f961b37e45807de98e1",
           "region": "CA",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.207:19999#shadowsocks-2178649116",
-          "host": "178.93.212.207",
-          "sources": [
-            "au-CA",
-            "free-nodes"
-          ],
-          "rank": 2,
-          "seen": 1
-        },
-        {
-          "id": "17bc6c3a58b28a6fe427e42e",
-          "region": "CA",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.45:19999#shadowsocks-2178649096",
-          "host": "178.93.212.45",
-          "sources": [
-            "au-CA",
-            "free-nodes"
-          ],
-          "rank": 3,
-          "seen": 1
-        },
-        {
-          "id": "418b5848a0c2b3da1326902f",
-          "region": "CA",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.187:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2179118280",
-          "host": "178.93.212.187",
-          "sources": [
-            "au-CA",
-            "free-nodes"
-          ],
-          "rank": 6,
-          "seen": 1
-        },
-        {
-          "id": "8ed6eaf21f27a5d4c379a112",
-          "region": "CA",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.52:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176836276",
-          "host": "178.93.212.52",
-          "sources": [
-            "au-CA",
-            "free-nodes"
-          ],
-          "rank": 7,
-          "seen": 1
-        },
-        {
-          "id": "e5e08d751055eb786aad7958",
-          "region": "CA",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.142:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2180369826",
-          "host": "178.93.212.142",
-          "sources": [
-            "au-CA",
-            "free-nodes"
-          ],
-          "rank": 8,
-          "seen": 1
-        },
-        {
-          "id": "71ceb9ca16bdff8dff94d033",
-          "region": "CA",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.124:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2178548761",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.124:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2177314655",
           "host": "178.93.212.124",
           "sources": [
             "au-CA",
             "free-nodes"
           ],
-          "rank": 20,
-          "seen": 1
+          "rank": 9,
+          "seen": 3
         },
         {
-          "id": "4c2dc0cc2c8944707177952e",
+          "id": "c9a96ca89a2be5e00686b606",
           "region": "CA",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.108:19999#shadowsocks-2175422990",
-          "host": "178.93.212.108",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.52:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176747095",
+          "host": "178.93.212.52",
           "sources": [
             "au-CA",
             "free-nodes"
           ],
-          "rank": 39,
-          "seen": 1
+          "rank": 30,
+          "seen": 3
         },
         {
           "id": "37dca17cf618ec7b840686de",
@@ -352,25 +256,134 @@
             "au-CA",
             "free-nodes"
           ],
-          "rank": 95,
+          "rank": 11,
+          "seen": 2
+        },
+        {
+          "id": "4c2dc0cc2c8944707177952e",
+          "region": "CA",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.108:19999#shadowsocks-2175422990",
+          "host": "178.93.212.108",
+          "sources": [
+            "au-CA",
+            "free-nodes"
+          ],
+          "rank": 21,
+          "seen": 2
+        },
+        {
+          "id": "71ceb9ca16bdff8dff94d033",
+          "region": "CA",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.124:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2178548761",
+          "host": "178.93.212.124",
+          "sources": [
+            "au-CA",
+            "free-nodes"
+          ],
+          "rank": 24,
+          "seen": 2
+        },
+        {
+          "id": "0e46d3c4445b05abb8fc6427",
+          "region": "CA",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.81:19999#shadowsocks-2178649028",
+          "host": "178.93.212.81",
+          "sources": [
+            "au-CA",
+            "free-nodes"
+          ],
+          "rank": 3,
           "seen": 1
         },
         {
-          "id": "b980fea78fd7f04bdcf7b4fc",
+          "id": "17877acff962a6b969a925ca",
           "region": "CA",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.52:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176839721",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.171:19999#shadowsocks-2175423041",
+          "host": "178.93.212.171",
+          "sources": [
+            "au-CA",
+            "free-nodes"
+          ],
+          "rank": 4,
+          "seen": 1
+        },
+        {
+          "id": "8774a65b72087d65cffb22f2",
+          "region": "CA",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.27:19999#shadowsocks-2181578554",
+          "host": "178.93.212.27",
+          "sources": [
+            "au-CA",
+            "free-nodes"
+          ],
+          "rank": 4,
+          "seen": 1
+        },
+        {
+          "id": "7ca5af29bb1e1d7fd5ca6f2f",
+          "region": "CA",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.232:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2180369011",
+          "host": "178.93.212.232",
+          "sources": [
+            "au-CA",
+            "free-nodes"
+          ],
+          "rank": 5,
+          "seen": 1
+        },
+        {
+          "id": "d8fbd9f76ce5c3bf402c0c27",
+          "region": "CA",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.160:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2180368960",
+          "host": "178.93.212.160",
+          "sources": [
+            "au-CA",
+            "free-nodes"
+          ],
+          "rank": 7,
+          "seen": 1
+        },
+        {
+          "id": "0bf6e9eb2f1798834918a59b",
+          "region": "CA",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.52:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176678184",
           "host": "178.93.212.52",
           "sources": [
-            "au-CA"
+            "au-CA",
+            "free-nodes"
           ],
-          "rank": 42,
-          "seen": 5
+          "rank": 8,
+          "seen": 1
+        },
+        {
+          "id": "52673a4d47982fbab87a8884",
+          "region": "CA",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.216:19999#shadowsocks-2175423709",
+          "host": "178.93.212.216",
+          "sources": [
+            "au-CA",
+            "free-nodes"
+          ],
+          "rank": 20,
+          "seen": 1
         }
       ],
-      "last_good": "2026-12-18T14:04:33+00:00"
+      "last_good": "2026-12-18T19:03:24+00:00"
     },
     "SG": {
       "nodes": [
+        {
+          "id": "7313aec4ea9a6eebeb6df312",
+          "region": "SG",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.142.9:19999#shadowsocks-2174909790",
+          "host": "158.173.142.9",
+          "sources": [
+            "au-SG",
+            "free-nodes"
+          ],
+          "rank": 44,
+          "seen": 6
+        },
         {
           "id": "fd9c3ee025e605e518b66a4c",
           "region": "SG",
@@ -380,30 +393,30 @@
             "au-SG",
             "free-nodes"
           ],
-          "rank": 1,
-          "seen": 1
-        },
-        {
-          "id": "6c95b5c5e2e0fc017b9f89b5",
-          "region": "SG",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.247.130:19999#shadowsocks-2169848532",
-          "host": "158.173.247.130",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 2,
-          "seen": 6
+          "rank": 0,
+          "seen": 2
         },
         {
           "id": "066dd38b06d9c2d70111e3be",
           "region": "SG",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.141.7:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2170487004",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.141.7:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2170337389",
           "host": "155.117.141.7",
           "sources": [
             "au-SG"
           ],
-          "rank": 3,
-          "seen": 6
+          "rank": 1,
+          "seen": 7
+        },
+        {
+          "id": "c97d4b416e7ac0c0c4b92448",
+          "region": "SG",
+          "uri": "vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=tcp#vless-2150166777",
+          "host": "66.90.116.135",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 11,
+          "seen": 5
         },
         {
           "id": "715daa7bb4971de853454bba",
@@ -414,95 +427,7 @@
             "au-SG"
           ],
           "rank": 13,
-          "seen": 6
-        },
-        {
-          "id": "24a08131d22e4868d22fcf48",
-          "region": "SG",
-          "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=firefox&host=%2F%3Ftelegram---marambashi---marambashi---marambashi---marambashi&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#vless-2149923003",
-          "host": "66.90.116.78",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 20,
-          "seen": 6
-        },
-        {
-          "id": "7313aec4ea9a6eebeb6df312",
-          "region": "SG",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.142.9:19999#shadowsocks-2174909790",
-          "host": "158.173.142.9",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 42,
-          "seen": 5
-        },
-        {
-          "id": "c97d4b416e7ac0c0c4b92448",
-          "region": "SG",
-          "uri": "vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=tcp#vless-2150166777",
-          "host": "66.90.116.135",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 49,
-          "seen": 4
-        },
-        {
-          "id": "dc19a0c4e534c4b52f2302af",
-          "region": "SG",
-          "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=chrome&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=raw#vless-2153450745",
-          "host": "66.90.116.78",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 50,
-          "seen": 6
-        },
-        {
-          "id": "ecf2e949ccdb9a3216ceae2a",
-          "region": "SG",
-          "uri": "vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=firefox&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=tcp#vless-2162839077",
-          "host": "66.90.116.135",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 52,
-          "seen": 6
-        },
-        {
-          "id": "3f0181ed640e50260366bd49",
-          "region": "SG",
-          "uri": "vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?flow=xtls-rprx-vision&fp=firefox&host=www.apple.com&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&security=reality&sid=52cec7b7cc6880ad&sni=www.apple.com&type=tcp#vless-2149442581",
-          "host": "163.128.99.186",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 55,
-          "seen": 6
-        },
-        {
-          "id": "8695477c8c82000e19c59929",
-          "region": "SG",
-          "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=firefox&host=%2F%3Ftelegram---planb_net---planb_net---planb_net---planb_net&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#vless-2149358498",
-          "host": "66.90.116.78",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 136,
-          "seen": 6
-        },
-        {
-          "id": "4aef69aeda4edc6700d9431a",
-          "region": "SG",
-          "uri": "vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=raw#vless-2150323701",
-          "host": "66.90.116.135",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 9,
-          "seen": 2
+          "seen": 7
         },
         {
           "id": "f1bb2054169fc04a08bd13a5",
@@ -513,7 +438,29 @@
             "au-SG"
           ],
           "rank": 17,
-          "seen": 2
+          "seen": 3
+        },
+        {
+          "id": "8695477c8c82000e19c59929",
+          "region": "SG",
+          "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=firefox&host=%2F%3Ftelegram---planb_net---planb_net---planb_net---planb_net&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#vless-2149358498",
+          "host": "66.90.116.78",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 19,
+          "seen": 7
+        },
+        {
+          "id": "ecf2e949ccdb9a3216ceae2a",
+          "region": "SG",
+          "uri": "vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=firefox&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=tcp#vless-2162839077",
+          "host": "66.90.116.135",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 46,
+          "seen": 7
         },
         {
           "id": "66b143807e4d19aa094fc051",
@@ -524,7 +471,62 @@
             "au-SG"
           ],
           "rank": 47,
-          "seen": 2
+          "seen": 3
+        },
+        {
+          "id": "4aef69aeda4edc6700d9431a",
+          "region": "SG",
+          "uri": "vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=raw#vless-2150323701",
+          "host": "66.90.116.135",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 51,
+          "seen": 3
+        },
+        {
+          "id": "24a08131d22e4868d22fcf48",
+          "region": "SG",
+          "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=firefox&host=%2F%3Ftelegram---marambashi---marambashi---marambashi---marambashi&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#vless-2149923003",
+          "host": "66.90.116.78",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 53,
+          "seen": 7
+        },
+        {
+          "id": "3f0181ed640e50260366bd49",
+          "region": "SG",
+          "uri": "vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?flow=xtls-rprx-vision&fp=firefox&host=www.apple.com&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&security=reality&sid=52cec7b7cc6880ad&sni=www.apple.com&type=tcp#vless-2149442581",
+          "host": "163.128.99.186",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 56,
+          "seen": 7
+        },
+        {
+          "id": "dc19a0c4e534c4b52f2302af",
+          "region": "SG",
+          "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=chrome&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=raw#vless-2153450745",
+          "host": "66.90.116.78",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 58,
+          "seen": 7
+        },
+        {
+          "id": "6c95b5c5e2e0fc017b9f89b5",
+          "region": "SG",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.247.130:19999#shadowsocks-2169848532",
+          "host": "158.173.247.130",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 142,
+          "seen": 7
         },
         {
           "id": "61f718f43b94a1591ee1cc44",
@@ -534,11 +536,11 @@
           "sources": [
             "au-SG"
           ],
-          "rank": 0,
-          "seen": 1
+          "rank": 143,
+          "seen": 2
         }
       ],
-      "last_good": "2026-12-18T14:04:33+00:00"
+      "last_good": "2026-12-18T19:03:24+00:00"
     },
     "JP": {
       "nodes": [
@@ -550,52 +552,8 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 0,
-          "seen": 6
-        },
-        {
-          "id": "e88c28beb6c0ec63f033be94",
-          "region": "JP",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.200.18:19999#shadowsocks-2174909785",
-          "host": "136.176.200.18",
-          "sources": [
-            "au-JP"
-          ],
           "rank": 1,
-          "seen": 5
-        },
-        {
-          "id": "a4c51e19db0693a63c864968",
-          "region": "JP",
-          "uri": "trojan://UX82473651@logical-kodiak.otter826.click:443?sni=logical-kodiak.otter826.click&type=tcp#trojan-2152878351",
-          "host": "logical-kodiak.otter826.click",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 2,
-          "seen": 6
-        },
-        {
-          "id": "1fe2c5859732ba1e00e11be9",
-          "region": "JP",
-          "uri": "trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#trojan-2152930221",
-          "host": "94.177.131.173",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 3,
-          "seen": 6
-        },
-        {
-          "id": "d3ed02fa276f3f899d62cff9",
-          "region": "JP",
-          "uri": "vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=raw#vless-2166444290",
-          "host": "103.137.215.121",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 7,
-          "seen": 6
+          "seen": 7
         },
         {
           "id": "53f6c73b9c4602644e9d9244",
@@ -605,7 +563,73 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 34,
+          "rank": 2,
+          "seen": 7
+        },
+        {
+          "id": "f0e55262b6efc55feed38e6a",
+          "region": "JP",
+          "uri": "trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#trojan-2155272501",
+          "host": "logical-kodiak.otter826.click",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 3,
+          "seen": 3
+        },
+        {
+          "id": "a4c51e19db0693a63c864968",
+          "region": "JP",
+          "uri": "trojan://UX82473651@logical-kodiak.otter826.click:443?sni=logical-kodiak.otter826.click&type=tcp#trojan-2161100465",
+          "host": "logical-kodiak.otter826.click",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 4,
+          "seen": 7
+        },
+        {
+          "id": "1fe2c5859732ba1e00e11be9",
+          "region": "JP",
+          "uri": "trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#trojan-2158596865",
+          "host": "94.177.131.173",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 5,
+          "seen": 7
+        },
+        {
+          "id": "d50c7b48c5b785cbf4ffd6c7",
+          "region": "JP",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2181581207",
+          "host": "82.47.148.16",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 7,
+          "seen": 3
+        },
+        {
+          "id": "d3ed02fa276f3f899d62cff9",
+          "region": "JP",
+          "uri": "vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=raw#vless-2166444290",
+          "host": "103.137.215.121",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 11,
+          "seen": 7
+        },
+        {
+          "id": "e88c28beb6c0ec63f033be94",
+          "region": "JP",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.200.18:19999#shadowsocks-2174909785",
+          "host": "136.176.200.18",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 41,
           "seen": 6
         },
         {
@@ -616,8 +640,8 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 40,
-          "seen": 6
+          "rank": 49,
+          "seen": 7
         },
         {
           "id": "660ba35ae314fd67537a07eb",
@@ -627,8 +651,8 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 49,
-          "seen": 6
+          "rank": 59,
+          "seen": 7
         },
         {
           "id": "4641272d0dd1ceb76ea94e2f",
@@ -638,30 +662,8 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 61,
-          "seen": 6
-        },
-        {
-          "id": "d50c7b48c5b785cbf4ffd6c7",
-          "region": "JP",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2181581207",
-          "host": "82.47.148.16",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 8,
-          "seen": 2
-        },
-        {
-          "id": "f0e55262b6efc55feed38e6a",
-          "region": "JP",
-          "uri": "trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#trojan-2155272501",
-          "host": "logical-kodiak.otter826.click",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 47,
-          "seen": 2
+          "rank": 81,
+          "seen": 7
         },
         {
           "id": "e44416d07cb5208c44372880",
@@ -671,7 +673,29 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 66,
+          "rank": 91,
+          "seen": 3
+        },
+        {
+          "id": "22e6af35a916d9673f6d0d10",
+          "region": "JP",
+          "uri": "vless://5ace207a-c6e5-4d76-9341-c0726e628fe1@177.3.88.104:46977?flow=xtls-rprx-vision&fp=chrome&pbk=RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0&security=reality&sni=www.amazon.com&type=tcp#vless-2181972857",
+          "host": "177.3.88.104",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 8,
+          "seen": 2
+        },
+        {
+          "id": "95d49ab33fd60dc85fc276dc",
+          "region": "JP",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.16:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2181821069",
+          "host": "82.47.148.16",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 9,
           "seen": 2
         },
         {
@@ -682,33 +706,11 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 4,
-          "seen": 1
-        },
-        {
-          "id": "95d49ab33fd60dc85fc276dc",
-          "region": "JP",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.16:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2181821069",
-          "host": "82.47.148.16",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 5,
-          "seen": 1
-        },
-        {
-          "id": "22e6af35a916d9673f6d0d10",
-          "region": "JP",
-          "uri": "vless://5ace207a-c6e5-4d76-9341-c0726e628fe1@177.3.88.104:46977?flow=xtls-rprx-vision&fp=chrome&pbk=RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0&security=reality&sni=www.amazon.com&type=tcp#vless-2181972857",
-          "host": "177.3.88.104",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 6,
-          "seen": 1
+          "rank": 13,
+          "seen": 2
         }
       ],
-      "last_good": "2026-12-18T14:04:33+00:00"
+      "last_good": "2026-12-18T19:03:24+00:00"
     }
   }
 }
