@@ -20,7 +20,7 @@ class Tests(unittest.TestCase):
     def test_outage(self):
         rows=[parse(make(i,host=f'n{i}.example.org')) for i in range(5)]; old,_=select([('a',rows,None)],{},'first'); new,report=select([('a',[],'Timeout')],old,'second'); self.assertEqual(old,new); self.assertTrue(report['regions']['US']['retained'])
     def test_cap(self):
-        rows=[parse(make(i,host=f'n{i}.example.org')) for i in range(25)]; state,_=select([('a',rows,None)],{},'now'); self.assertEqual(len(state['regions']['US']['nodes']),15)
+        rows=[parse(make(i,host=f'n{i}.example.org')) for i in range(25)]; state,_=select([('a',rows,None)],{},'now'); self.assertEqual(len(state['regions']['US']['nodes']),10)
     def test_host_cap(self):
         rows=[parse(make(i)) for i in range(10)]; state,_=select([('a',rows,None)],{},'now'); self.assertEqual(len(state['regions']['US']['nodes']),3)
 if __name__=='__main__': unittest.main()

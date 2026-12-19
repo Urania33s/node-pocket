@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'update.py'
+      - 'probe.py'
       - 'tests/**'
       - '.github/workflows/update.yml'
   schedule:
@@ -17,7 +18,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,6 +26,17 @@ jobs:
           python-version: '3.12'
       - name: Test
         run: python -m unittest discover -s tests -v
+      - name: Install pinned sing-box
+        run: |
+          set -euo pipefail
+          version=1.14.10
+          asset="sing-box-${version}-linux-amd64.tar.gz"
+          echo "735c69efe07748af75f29ab5cb6c75b233980cc8591cb8439b037e2d1d1d00ef  /tmp/sing-box.tar.gz" > /tmp/sing-box.sha256
+          curl -fsSL --retry 2 "https://github.com/SagerNet/sing-box/releases/download/v${version}/${asset}" -o /tmp/sing-box.tar.gz
+          sha256sum -c /tmp/sing-box.sha256
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp
+          install -m 755 "/tmp/sing-box-${version}-linux-amd64/sing-box" "$RUNNER_TEMP/sing-box"
+          echo "SING_BOX=$RUNNER_TEMP/sing-box" >> "$GITHUB_ENV"
       - name: Update
         run: python update.py
       - name: Publish

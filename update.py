@@ -1,13 +1,13 @@
 """Node Pocket: aggregate explicitly public subscriptions."""
 import base64, collections, concurrent.futures, datetime as dt, hashlib, ipaddress, json, os, pathlib, re, urllib.parse as url, urllib.request
 
-REGIONS = ('US','CA','SG','JP')
-LIMIT = 15
+REGIONS = ('US','CA','SG','JP','TW','KR')
+LIMIT = 10
 MAX_BYTES = 4 * 1024 * 1024
 SCHEMES = ('vless','vmess','trojan','ss')
 SOURCES = {**{f'au-{r}': (r, f'https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-{r}.txt') for r in REGIONS}, 'free-nodes': (None, 'https://735754647.github.io/Free-Nodes/v2ray-raw.txt')}
-FLAGS = {'🇺🇸':'US','🇨🇦':'CA','🇸🇬':'SG','🇯🇵':'JP'}
-NAMES = {'美国':'US','加拿大':'CA','新加坡':'SG','日本':'JP'}
+FLAGS = {'🇺🇸':'US','🇨🇦':'CA','🇸🇬':'SG','🇯🇵':'JP','🇹🇼':'TW','🇰🇷':'KR'}
+NAMES = {'美国':'US','加拿大':'CA','新加坡':'SG','日本':'JP','台湾':'TW','臺灣':'TW','韩国':'KR','韓國':'KR'}
 
 def decode64(s):
     s = ''.join(s.split()); return base64.b64decode(s + '=' * (-len(s)%4), altchars=b'-_', validate=True).decode('utf-8')
@@ -42,7 +42,7 @@ def parse(line, region=None):
             for token,r in {**FLAGS,**NAMES}.items():
                 if token in name: region=r; break
             if not region:
-                m=re.match(r'^(US|CA|SG|JP)(?:\b|[_-])',name,re.I); region=m.group(1).upper() if m else None
+                m=re.match(r'^(US|CA|SG|JP|TW|KR)(?:\b|[_-])',name,re.I); region=m.group(1).upper() if m else None
         if region not in REGIONS: return None
         return {'id':hashlib.sha256(key.encode()).hexdigest()[:24], 'region':region,'uri':line,'host':host.lower()}
     except (ValueError, KeyError, TypeError, UnicodeError, AttributeError): return None
@@ -96,10 +96,18 @@ def main():
     prev=json.loads(state.read_text(encoding='utf-8')) if state.exists() else {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         results=list(pool.map(lambda item:fetch(*item),SOURCES.items()))
-    current, report=select(results,prev,now)
-    nodes=[n['uri'] for r in REGIONS for n in current['regions'][r]['nodes']]
+    from probe import verified_candidates, rank_verified, relabel
+    import shutil
+    binary=os.environ.get('SING_BOX') or shutil.which('sing-box')
+    if not binary: print('sing-box required for real verification'); return 1
+    verified, checks=verified_candidates(results,REGIONS,prev,binary,per_region=int(os.environ.get('NODE_POCKET_PROBE_LIMIT','24')))
+    current=rank_verified(verified,REGIONS,LIMIT,now)
+    nodes=[relabel(n) for r in REGIONS for n in current['regions'][r]['nodes']]
+    report={'checked_at':now,'sources':{name:{'accepted':len(rows),'error':err} for name,rows,err in results},'probe':checks,
+            'regions':{r:{'count':len(current['regions'][r]['nodes']),'udp_dns_ok':sum(n['udp_dns_ok'] for n in current['regions'][r]['nodes'])} for r in REGIONS},
+            'quality':'Two HTTPS exit observations and explicit country database lookup; same IP and country required; global exit IP dedupe; UDP DNS test only; CI latency not phone latency.'}
     if not nodes:
-        atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2)); print('No valid nodes; no subscription published'); return 1
+        report['retained_previous_subscription']=True; atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2)); print(json.dumps(report,ensure_ascii=True)); print('No verified nodes; previous subscription preserved'); return 0
     encoded=base64.b64encode(('\n'.join(nodes)+'\n').encode()).decode()
     atomic(out/'subscription.txt',encoded+'\n'); atomic(state,json.dumps(current,ensure_ascii=False,indent=2)); atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2))
     print(json.dumps(report,ensure_ascii=True)); return 0
