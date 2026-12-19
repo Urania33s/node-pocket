@@ -1,20 +1,28 @@
 {
-  "checked_at": "2026-12-19T08:13:59+00:00",
+  "checked_at": "2026-12-19T09:43:44+00:00",
   "sources": {
     "au-US": {
-      "accepted": 967,
+      "accepted": 990,
       "error": null
     },
     "au-CA": {
-      "accepted": 84,
+      "accepted": 93,
       "error": null
     },
     "au-SG": {
-      "accepted": 260,
+      "accepted": 254,
       "error": null
     },
     "au-JP": {
-      "accepted": 128,
+      "accepted": 117,
+      "error": null
+    },
+    "au-TW": {
+      "accepted": 0,
+      "error": "ValueError"
+    },
+    "au-KR": {
+      "accepted": 27,
       "error": null
     },
     "free-nodes": {
@@ -22,27 +30,39 @@
       "error": null
     }
   },
-  "regions": {
-    "US": {
-      "count": 15,
-      "retained": false,
-      "last_good": "2026-12-19T08:13:59+00:00"
-    },
-    "CA": {
-      "count": 15,
-      "retained": false,
-      "last_good": "2026-12-19T08:13:59+00:00"
-    },
-    "SG": {
-      "count": 15,
-      "retained": false,
-      "last_good": "2026-12-19T08:13:59+00:00"
-    },
-    "JP": {
-      "count": 15,
-      "retained": false,
-      "last_good": "2026-12-19T08:13:59+00:00"
+  "probe": {
+    "attempted": 109,
+    "passed": 97,
+    "failures": {
+      "https_unstable": 3,
+      "exit_disagreement": 9
     }
   },
-  "quality": "upstream tested only; phone reachability unknown; seen = feed persistence, not measured uptime"
+  "regions": {
+    "US": {
+      "count": 10,
+      "udp_dns_ok": 10
+    },
+    "CA": {
+      "count": 10,
+      "udp_dns_ok": 10
+    },
+    "SG": {
+      "count": 10,
+      "udp_dns_ok": 10
+    },
+    "JP": {
+      "count": 9,
+      "udp_dns_ok": 9
+    },
+    "TW": {
+      "count": 0,
+      "udp_dns_ok": 0
+    },
+    "KR": {
+      "count": 7,
+      "udp_dns_ok": 7
+    }
+  },
+  "quality": "Two HTTPS exit observations and explicit country database lookup; same IP and country required; global exit IP dedupe; UDP DNS test only; CI latency not phone latency."
 }
