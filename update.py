@@ -91,6 +91,47 @@ def select(results, previous, now):
             regions[r]={'nodes':selected,'last_good':now if selected else None}; summary[r]={'count':len(selected),'retained':False,'last_good':now if selected else None}
     return {'regions':regions}, {'checked_at':now,'sources':source_stats,'regions':summary,'quality':'upstream tested only; phone reachability unknown; seen = feed persistence, not measured uptime'}
 
+
+def configuration_fingerprint(uri):
+    """Exact configuration identity, excluding only a display label."""
+    scheme, body = uri.split('://', 1)
+    if scheme == 'vmess':
+        cfg = json.loads(decode64(body))
+        cfg.pop('ps', None)
+        key = 'vmess://' + json.dumps(cfg, sort_keys=True, separators=(',', ':'), ensure_ascii=False)
+    else:
+        # Preserve raw connection fields, including query order and repeated keys.
+        key = uri.split('#', 1)[0]
+    return hashlib.sha256(key.encode('utf-8')).hexdigest()
+
+
+def deduplicate_publication(current):
+    """Rebuild the publication-wide identity set on every refresh.
+
+    Never use previous fingerprints as a blacklist: one existing copy must
+    survive each refresh, including after local state is removed.
+    """
+    seen = set()
+    regions = {}
+    total = 0
+    for region, group in current['regions'].items():
+        nodes = []
+        for node in group['nodes']:
+            total += 1
+            fingerprint = configuration_fingerprint(node['uri'])
+            if fingerprint in seen:
+                continue
+            seen.add(fingerprint)
+            nodes.append(node)
+        regions[region] = {**group, 'nodes': nodes,
+                           'last_good': group.get('last_good') if nodes else None}
+    audit = {'version': 1, 'input_count': total, 'retained_count': len(seen),
+             'duplicates_removed': total - len(seen)}
+    # Store only hashes and counts in the audit, never additional node URIs.
+    return {**current, 'regions': regions, 'deduplication': {
+        **audit, 'fingerprints': sorted(seen)}}, audit
+
+
 def main():
     out=pathlib.Path('public'); state=pathlib.Path('state.json'); now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
     prev=json.loads(state.read_text(encoding='utf-8')) if state.exists() else {}
@@ -102,8 +143,9 @@ def main():
     if not binary: print('sing-box required for real verification'); return 1
     verified, checks=verified_candidates(results,REGIONS,prev,binary,per_region=int(os.environ.get('NODE_POCKET_PROBE_LIMIT','24')))
     current=rank_verified(verified,REGIONS,LIMIT,now)
+    current, dedup_audit = deduplicate_publication(current)
     nodes=[relabel(n) for r in REGIONS for n in current['regions'][r]['nodes']]
-    report={'checked_at':now,'sources':{name:{'accepted':len(rows),'error':err} for name,rows,err in results},'probe':checks,
+    report={'checked_at':now,'sources':{name:{'accepted':len(rows),'error':err} for name,rows,err in results},'probe':checks, 'deduplication':dedup_audit,
             'regions':{r:{'count':len(current['regions'][r]['nodes']),'udp_dns_ok':sum(n['udp_dns_ok'] for n in current['regions'][r]['nodes'])} for r in REGIONS},
             'quality':'Two HTTPS exit observations and explicit country database lookup; same IP and country required; global exit IP dedupe; UDP DNS test only; CI latency not phone latency.'}
     if not nodes:
