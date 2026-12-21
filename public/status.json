@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-20T22:34:55+00:00",
+  "checked_at": "2026-12-21T02:21:34+00:00",
   "sources": {
     "au-US": {
-      "accepted": 1066,
+      "accepted": 1064,
       "error": null
     },
     "au-CA": {
-      "accepted": 52,
+      "accepted": 63,
       "error": null
     },
     "au-SG": {
-      "accepted": 276,
+      "accepted": 277,
       "error": null
     },
     "au-JP": {
@@ -22,7 +22,7 @@
       "error": "ValueError"
     },
     "au-KR": {
-      "accepted": 26,
+      "accepted": 23,
       "error": null
     },
     "free-nodes": {
@@ -32,16 +32,17 @@
   },
   "probe": {
     "attempted": 109,
-    "passed": 102,
+    "passed": 96,
     "failures": {
-      "exit_disagreement": 4,
-      "https_unstable": 3
+      "exit_disagreement": 6,
+      "https_unstable": 6,
+      "region_excluded": 1
     }
   },
   "deduplication": {
     "version": 1,
-    "input_count": 46,
-    "retained_count": 46,
+    "input_count": 47,
+    "retained_count": 47,
     "duplicates_removed": 0
   },
   "regions": {
@@ -66,8 +67,8 @@
       "udp_dns_ok": 0
     },
     "KR": {
-      "count": 6,
-      "udp_dns_ok": 6
+      "count": 7,
+      "udp_dns_ok": 7
     }
   },
   "quality": "Two HTTPS exit observations and explicit country database lookup; same IP and country required; global exit IP dedupe; UDP DNS test only; CI latency not phone latency."
