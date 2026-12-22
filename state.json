@@ -3,21 +3,6 @@
     "US": {
       "nodes": [
         {
-          "id": "58f85025eb44e28def9eefcf",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.7:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=raw#vless-2175263151",
-          "host": "176.126.194.7",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 32,
-          "exit_ip": "176.126.193.6",
-          "https_median_ms": 148,
-          "https_spread_ms": 9,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
           "id": "1ac8cbc41e24cb77a487b91e",
           "region": "US",
           "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.110.53.18:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2177093873",
@@ -25,25 +10,40 @@
           "sources": [
             "au-US"
           ],
-          "rank": 41,
+          "rank": 517,
           "exit_ip": "79.110.53.18",
-          "https_median_ms": 148,
-          "https_spread_ms": 20,
+          "https_median_ms": 130,
+          "https_spread_ms": 21,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "fc6606a12969ae4b6ee9f200",
+          "id": "369dd7a63f09522a7a5795a0",
           "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.116.34.7:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2196135776",
-          "host": "176.116.34.7",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.106:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2190238326",
+          "host": "45.43.206.106",
           "sources": [
             "au-US"
           ],
-          "rank": 37,
-          "exit_ip": "176.116.34.133",
-          "https_median_ms": 114,
-          "https_spread_ms": 144,
+          "rank": 238,
+          "exit_ip": "104.166.69.105",
+          "https_median_ms": 126,
+          "https_spread_ms": 41,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "dd61567a6cfa7e540a1cb470",
+          "region": "US",
+          "uri": "vless://5d35fcae-4237-4793-a486-9d10288e2e88@173.249.207.201:443?flow=xtls-rprx-vision&fp=firefox&pbk=0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E&security=reality&sid=d1c51c91c8878dc1&sni=aws.amazon.com&type=tcp#vless-2171424429",
+          "host": "173.249.207.201",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 239,
+          "exit_ip": "173.249.207.201",
+          "https_median_ms": 123,
+          "https_spread_ms": 52,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -55,85 +55,10 @@
           "sources": [
             "au-US"
           ],
-          "rank": 995,
+          "rank": 996,
           "exit_ip": "139.64.164.78",
           "https_median_ms": 111,
-          "https_spread_ms": 185,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "ef6e23a0618db0a1daa9d527",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.122.130.25:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2196892213",
-          "host": "185.122.130.25",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 27,
-          "exit_ip": "185.122.131.24",
-          "https_median_ms": 114,
-          "https_spread_ms": 210,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "644473763649ab14e33cd9af",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.204.92.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2191183430",
-          "host": "185.204.92.16",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 34,
-          "exit_ip": "185.204.92.142",
-          "https_median_ms": 112,
-          "https_spread_ms": 233,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "7f8475c1f2b85b9b87a0619b",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.106:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2189698388",
-          "host": "45.43.206.106",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 43,
-          "exit_ip": "104.166.69.105",
-          "https_median_ms": 128,
-          "https_spread_ms": 203,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "cf948e6629eea664142d0de2",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.34:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2176494017",
-          "host": "176.126.194.34",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 31,
-          "exit_ip": "176.126.193.33",
-          "https_median_ms": 144,
-          "https_spread_ms": 186,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "a8cf88204d550acddb4f55c7",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.25:52014?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2183401072",
-          "host": "176.126.194.25",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 25,
-          "exit_ip": "176.126.193.24",
-          "https_median_ms": 145,
-          "https_spread_ms": 194,
+          "https_spread_ms": 208,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -145,75 +70,195 @@
           "sources": [
             "au-US"
           ],
-          "rank": 29,
+          "rank": 153,
           "exit_ip": "185.122.131.15",
-          "https_median_ms": 140,
-          "https_spread_ms": 214,
+          "https_median_ms": 125,
+          "https_spread_ms": 211,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "f3bd173d68ee22ce67a6c723",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@45.43.206.16:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=raw#vless-2182112158",
+          "host": "45.43.206.16",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 228,
+          "exit_ip": "104.166.69.15",
+          "https_median_ms": 139,
+          "https_spread_ms": 192,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "ab915a7316191d5b5e62b7e8",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.116.32.16:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&spx=%2F&type=tcp#vless-2180458805",
+          "host": "176.116.32.16",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 233,
+          "exit_ip": "176.116.32.142",
+          "https_median_ms": 236,
+          "https_spread_ms": 14,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "ef6e23a0618db0a1daa9d527",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@185.122.130.25:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2191158520",
+          "host": "185.122.130.25",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 150,
+          "exit_ip": "185.122.131.24",
+          "https_median_ms": 122,
+          "https_spread_ms": 242,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "cf948e6629eea664142d0de2",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.34:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2188048470",
+          "host": "176.126.194.34",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 31,
+          "exit_ip": "176.126.193.33",
+          "https_median_ms": 155,
+          "https_spread_ms": 184,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "58f85025eb44e28def9eefcf",
+          "region": "US",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.7:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=raw#vless-2175263151",
+          "host": "176.126.194.7",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 30,
+          "exit_ip": "176.126.193.6",
+          "https_median_ms": 152,
+          "https_spread_ms": 197,
           "https_samples": 3,
           "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-21T19:14:40+00:00"
+      "last_good": "2026-12-22T01:39:05+00:00"
     },
     "CA": {
       "nodes": [
         {
-          "id": "c68f067d4d27b1a77ad1759e",
+          "id": "e8aa4974a071e7acf06602de",
           "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6MCwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoidm1lc3MtMjE3MTIxNzQ1NCIsInNuaSI6ImF2Z29iZWF0Lm9yZyIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "23.162.200.198",
-          "sources": [
-            "au-CA"
-          ],
-          "rank": 25,
-          "exit_ip": "23.162.200.198",
-          "https_median_ms": 189,
-          "https_spread_ms": 6,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "003b0bd371bd0c08a234c1d2",
-          "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6InZtZXNzLTE4MzczODYyNDciLCJzbmkiOiIxMzQuMTk1LjE5Ni4yMTEiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "uri": "vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOjAsImhvc3QiOiIvP3RlbGVncmFtLS0tcGxhbmJfbmV0LS0tcGxhbmJfbmV0LS0tcGxhbmJfbmV0LS0tcGxhbmJfbmV0IiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJyYXciLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJ2bWVzcy0yMTcwNzA0Mzg4Iiwic25pIjoiLz90ZWxlZ3JhbS0tLXBsYW5iX25ldC0tLXBsYW5iX25ldC0tLXBsYW5iX25ldC0tLXBsYW5iX25ldCIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
           "host": "134.195.196.211",
           "sources": [
             "au-CA"
           ],
-          "rank": 24,
+          "rank": 33,
           "exit_ip": "134.195.196.211",
-          "https_median_ms": 184,
-          "https_spread_ms": 150,
+          "https_median_ms": 186,
+          "https_spread_ms": 4,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "2e2a66bbaf1842012e064c0a",
+          "id": "02350c359e3a2113907ca2df",
           "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjE2OCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtMjE3MDQ4Njk4MyIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-          "host": "178.93.212.168",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.207:19999#shadowsocks-2178649116",
+          "host": "178.93.212.207",
           "sources": [
             "au-CA"
           ],
-          "rank": 31,
-          "exit_ip": "198.1.233.168",
-          "https_median_ms": 256,
-          "https_spread_ms": 6,
+          "rank": 12,
+          "exit_ip": "198.1.233.204",
+          "https_median_ms": 189,
+          "https_spread_ms": 10,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "c16a2790393c7bdf0ace9793",
+          "id": "6f1f3347f8ac2fd912fbe305",
           "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjMzIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy0yMTkwMDIxMzA2Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "178.93.212.33",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.16.9:19999#shadowsocks-2198289836",
+          "host": "158.173.16.9",
           "sources": [
             "au-CA"
           ],
-          "rank": 39,
-          "exit_ip": "198.1.233.33",
+          "rank": 10,
+          "exit_ip": "158.173.17.6",
+          "https_median_ms": 182,
+          "https_spread_ms": 142,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "f9b59025be6009ae1bb23550",
+          "region": "CA",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.160:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2180531877",
+          "host": "178.93.212.160",
+          "sources": [
+            "au-CA"
+          ],
+          "rank": 27,
+          "exit_ip": "198.1.233.159",
+          "https_median_ms": 246,
+          "https_spread_ms": 14,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "c9a96ca89a2be5e00686b606",
+          "region": "CA",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.52:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2178810327",
+          "host": "178.93.212.52",
+          "sources": [
+            "au-CA"
+          ],
+          "rank": 22,
+          "exit_ip": "198.1.233.51",
           "https_median_ms": 253,
-          "https_spread_ms": 13,
+          "https_spread_ms": 11,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "1d20e1828876ca235edecb62",
+          "region": "CA",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.117:19999#shadowsocks-2186688386",
+          "host": "178.93.212.117",
+          "sources": [
+            "au-CA"
+          ],
+          "rank": 13,
+          "exit_ip": "198.1.233.114",
+          "https_median_ms": 185,
+          "https_spread_ms": 148,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "ffdfdbb76e5d12aa3504d4c5",
+          "region": "CA",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.7:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2200547340",
+          "host": "178.93.212.7",
+          "sources": [
+            "au-CA"
+          ],
+          "rank": 20,
+          "exit_ip": "198.1.233.6",
+          "https_median_ms": 254,
+          "https_spread_ms": 16,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -225,90 +270,45 @@
           "sources": [
             "au-CA"
           ],
-          "rank": 9,
+          "rank": 11,
           "exit_ip": "198.1.233.78",
-          "https_median_ms": 193,
-          "https_spread_ms": 172,
+          "https_median_ms": 187,
+          "https_spread_ms": 166,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "320bb94ca0ac8a40238e3e60",
+          "id": "1da15d58ae016e3502adc531",
           "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjE2MSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtMjE3MTQzMzMyNCIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-          "host": "178.93.212.161",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.232:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2178649041",
+          "host": "178.93.212.232",
           "sources": [
             "au-CA"
           ],
-          "rank": 40,
-          "exit_ip": "198.1.233.159",
-          "https_median_ms": 257,
-          "https_spread_ms": 138,
+          "rank": 17,
+          "exit_ip": "198.1.233.231",
+          "https_median_ms": 254,
+          "https_spread_ms": 97,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "c602f4b21af1db763512fa94",
+          "id": "61bbad8a221df4d6abc52560",
           "region": "CA",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.97:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2201350120",
-          "host": "178.93.212.97",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.106:52014?flow=xtls-rprx-vision&fp=random&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2203626911",
+          "host": "178.93.212.106",
           "sources": [
             "au-CA"
           ],
-          "rank": 23,
-          "exit_ip": "198.1.233.96",
-          "https_median_ms": 256,
-          "https_spread_ms": 142,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "d5c4c8e85c7cb096147880ae",
-          "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjEyNSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTcwNDg3MDA5Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "178.93.212.125",
-          "sources": [
-            "au-CA"
-          ],
-          "rank": 35,
-          "exit_ip": "198.1.233.123",
-          "https_median_ms": 253,
-          "https_spread_ms": 157,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "fa5f3b4b1e5382ea876b59c9",
-          "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjEwNyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTcwMTE2MDU3Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "178.93.212.107",
-          "sources": [
-            "au-CA"
-          ],
-          "rank": 34,
+          "rank": 31,
           "exit_ip": "198.1.233.105",
-          "https_median_ms": 256,
-          "https_spread_ms": 154,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "15509429573100113b44b877",
-          "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjI0IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy0yMTcwNDg2OTcwIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "178.93.212.24",
-          "sources": [
-            "au-CA"
-          ],
-          "rank": 29,
-          "exit_ip": "198.1.233.24",
-          "https_median_ms": 260,
-          "https_spread_ms": 151,
+          "https_median_ms": 253,
+          "https_spread_ms": 135,
           "https_samples": 3,
           "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-21T19:14:40+00:00"
+      "last_good": "2026-12-22T01:39:05+00:00"
     },
     "SG": {
       "nodes": [
@@ -320,10 +320,10 @@
           "sources": [
             "au-SG"
           ],
-          "rank": 218,
+          "rank": 233,
           "exit_ip": "149.88.23.202",
-          "https_median_ms": 607,
-          "https_spread_ms": 51,
+          "https_median_ms": 613,
+          "https_spread_ms": 76,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -335,10 +335,10 @@
           "sources": [
             "au-SG"
           ],
-          "rank": 2,
+          "rank": 91,
           "exit_ip": "158.173.143.6",
-          "https_median_ms": 579,
-          "https_spread_ms": 224,
+          "https_median_ms": 568,
+          "https_spread_ms": 208,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -350,70 +350,70 @@
           "sources": [
             "au-SG"
           ],
-          "rank": 186,
+          "rank": 93,
           "exit_ip": "158.173.143.206",
-          "https_median_ms": 597,
-          "https_spread_ms": 210,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "829096e3fd291de90a64bbd3",
-          "region": "SG",
-          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjY5IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJyYXciLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy0yMTcwMTk0NTk1Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "178.83.114.69",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 156,
-          "exit_ip": "178.93.171.69",
-          "https_median_ms": 747,
-          "https_spread_ms": 28,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "3bd9c04c24e43a44ef95ba25",
-          "region": "SG",
-          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0Ljg5IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTcxMDQ1MjY3Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "178.83.114.89",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 149,
-          "exit_ip": "178.93.171.87",
-          "https_median_ms": 763,
-          "https_spread_ms": 14,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "cad3f9828cf098f10031d523",
-          "region": "SG",
-          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjQ0IiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIxNzM4NzE3NTUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "178.83.114.44",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 159,
-          "exit_ip": "178.93.171.42",
-          "https_median_ms": 774,
-          "https_spread_ms": 25,
+          "https_median_ms": 575,
+          "https_spread_ms": 197,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
           "id": "16592f09c5ebb2c2406bd335",
           "region": "SG",
-          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjM1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJyYXciLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIxNzAxOTQ2MTYiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjM1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJyYXciLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIxNzE1NTQ0NTQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
           "host": "178.83.114.35",
           "sources": [
             "au-SG"
           ],
-          "rank": 158,
+          "rank": 63,
           "exit_ip": "178.93.171.33",
-          "https_median_ms": 766,
-          "https_spread_ms": 67,
+          "https_median_ms": 751,
+          "https_spread_ms": 5,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "f9bc2e7e7122c157fde50148",
+          "region": "SG",
+          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjQyIiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy0yMTczODcxNzc2Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "178.83.114.42",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 145,
+          "exit_ip": "178.93.171.42",
+          "https_median_ms": 759,
+          "https_spread_ms": 16,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "d0eaf7661d6270c7ed5d36bf",
+          "region": "SG",
+          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjYyIiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtMjE3MDQzNTU2MyIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+          "host": "178.83.114.62",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 140,
+          "exit_ip": "178.93.171.60",
+          "https_median_ms": 768,
+          "https_spread_ms": 10,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "9fb0a84b3a1332569cefa966",
+          "region": "SG",
+          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0Ljg3IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtMjE3MTA0NTIzMCIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+          "host": "178.83.114.87",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 150,
+          "exit_ip": "178.93.171.87",
+          "https_median_ms": 768,
+          "https_spread_ms": 30,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -425,135 +425,150 @@
           "sources": [
             "au-SG"
           ],
-          "rank": 150,
+          "rank": 156,
           "exit_ip": "178.93.171.24",
-          "https_median_ms": 804,
-          "https_spread_ms": 25,
+          "https_median_ms": 743,
+          "https_spread_ms": 174,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "b29ec2a32ae01dadf2233f46",
+          "id": "1d58aab557e11df9561fefc5",
           "region": "SG",
-          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjYyIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIxNjkzMTEwMTciLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "178.83.114.62",
+          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjgwIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJyYXciLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIxNzAxOTQ1ODkiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "host": "178.83.114.80",
           "sources": [
             "au-SG"
           ],
-          "rank": 152,
-          "exit_ip": "178.93.171.60",
-          "https_median_ms": 797,
-          "https_spread_ms": 70,
+          "rank": 147,
+          "exit_ip": "178.93.171.78",
+          "https_median_ms": 770,
+          "https_spread_ms": 184,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "854efa1b66630b6a5ea20e03",
+          "id": "8f9533f3d4ade98669ffb707",
           "region": "SG",
-          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjExNCIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtMjE3Mzg3MTgxNiIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-          "host": "178.83.114.114",
+          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjUxIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJyYXciLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy0yMTcwMTk0NjEyIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "178.83.114.51",
           "sources": [
             "au-SG"
           ],
-          "rank": 155,
-          "exit_ip": "178.93.171.114",
-          "https_median_ms": 761,
-          "https_spread_ms": 191,
+          "rank": 143,
+          "exit_ip": "178.93.171.51",
+          "https_median_ms": 784,
+          "https_spread_ms": 163,
           "https_samples": 3,
           "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-21T19:14:40+00:00"
+      "last_good": "2026-12-22T01:39:05+00:00"
     },
     "JP": {
       "nodes": [
         {
-          "id": "8220b4772c9043014ce58b31",
+          "id": "e23fd9d853dbbe94818235c6",
           "region": "JP",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@163.8.44.18:19999#shadowsocks-2178648967",
-          "host": "163.8.44.18",
+          "uri": "vmess://eyJhZGQiOiI4Mi40Ny4xNDguMzMiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLTIxODA4NDQyNjUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "host": "82.47.148.33",
           "sources": [
             "au-JP"
           ],
-          "rank": 61,
-          "exit_ip": "163.8.44.141",
-          "https_median_ms": 392,
-          "https_spread_ms": 15,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "32228adf0277cd7d381a8211",
-          "region": "JP",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.25:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2179880793",
-          "host": "82.47.148.25",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 62,
-          "exit_ip": "82.47.148.151",
-          "https_median_ms": 511,
-          "https_spread_ms": 18,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "0069402d2ac85d768ee52535",
-          "region": "JP",
-          "uri": "vmess://eyJhZGQiOiI4Mi40Ny4xNDguNiIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtMjE5Mzc1NzcxOSIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-          "host": "82.47.148.6",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 51,
-          "exit_ip": "82.47.148.133",
-          "https_median_ms": 508,
-          "https_spread_ms": 33,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "89a74e202696eb3cb8016942",
-          "region": "JP",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.34:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2183558657",
-          "host": "82.47.148.34",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 66,
+          "rank": 27,
           "exit_ip": "82.47.148.160",
-          "https_median_ms": 529,
-          "https_spread_ms": 17,
+          "https_median_ms": 519,
+          "https_spread_ms": 8,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "d50c7b48c5b785cbf4ffd6c7",
+          "id": "cc18a7349f12d44cbe1b513b",
           "region": "JP",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2181581207",
-          "host": "82.47.148.16",
+          "uri": "vmess://eyJhZGQiOiI4Mi40Ny4xNDguMTUiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLTIxODI3MDk2NTUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "host": "82.47.148.15",
           "sources": [
             "au-JP"
           ],
-          "rank": 64,
+          "rank": 39,
           "exit_ip": "82.47.148.142",
-          "https_median_ms": 527,
-          "https_spread_ms": 41,
+          "https_median_ms": 522,
+          "https_spread_ms": 11,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "47ce622eddeea0dde5779060",
+          "region": "JP",
+          "uri": "vmess://eyJhZGQiOiI4Mi40Ny4xNDguMjQiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLTIxNzQ3MzExMjAiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "host": "82.47.148.24",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 30,
+          "exit_ip": "82.47.148.151",
+          "https_median_ms": 522,
+          "https_spread_ms": 21,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "9e2e83910a760711102a5d5f",
+          "region": "JP",
+          "uri": "vmess://eyJhZGQiOiI4Mi40Ny4xNDguOCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTgxOTcyOTA0Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "82.47.148.8",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 40,
+          "exit_ip": "82.47.148.133",
+          "https_median_ms": 526,
+          "https_spread_ms": 20,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "dd0ffa018322a96b73376d87",
+          "region": "JP",
+          "uri": "vmess://eyJhZGQiOiIxNjMuOC40NC44IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIxNzQ1OTMyNjYiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "host": "163.8.44.8",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 35,
+          "exit_ip": "163.8.44.132",
+          "https_median_ms": 533,
+          "https_spread_ms": 35,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "fc8765b2e84c5fe76d9a9ee4",
+          "region": "JP",
+          "uri": "vmess://eyJhZGQiOiIxNjMuOC40NC4xNyIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIxODE5MTcxNTEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "host": "163.8.44.17",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 29,
+          "exit_ip": "163.8.44.141",
+          "https_median_ms": 541,
+          "https_spread_ms": 29,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
           "id": "f0e55262b6efc55feed38e6a",
           "region": "JP",
-          "uri": "trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#trojan-2155272501",
+          "uri": "trojan://UX82473651@logical-kodiak.otter826.click:443?type=tcp#trojan-2184803310",
           "host": "logical-kodiak.otter826.click",
           "sources": [
             "au-JP"
           ],
-          "rank": 105,
+          "rank": 61,
           "exit_ip": "94.177.131.173",
-          "https_median_ms": 466,
-          "https_spread_ms": 231,
+          "https_median_ms": 462,
+          "https_spread_ms": 242,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -565,10 +580,10 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 21,
+          "rank": 66,
           "exit_ip": "38.207.136.179",
-          "https_median_ms": 472,
-          "https_spread_ms": 268,
+          "https_median_ms": 482,
+          "https_spread_ms": 244,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -580,10 +595,10 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 99,
+          "rank": 96,
           "exit_ip": "161.33.20.255",
-          "https_median_ms": 480,
-          "https_spread_ms": 290,
+          "https_median_ms": 470,
+          "https_spread_ms": 327,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -595,30 +610,15 @@
           "sources": [
             "au-JP"
           ],
-          "rank": 79,
+          "rank": 87,
           "exit_ip": "158.101.151.157",
-          "https_median_ms": 482,
-          "https_spread_ms": 542,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "018ab52eb17530287e4bf399",
-          "region": "JP",
-          "uri": "vless://5e6575a1-459c-4077-ac3d-92dea966ad7c@139.162.91.137:443?host=itunes.apple.com&path=%2Fws&pbk=4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw&security=reality&sid=0c0c806b&sni=itunes.apple.com&type=ws#vless-2183559412",
-          "host": "139.162.91.137",
-          "sources": [
-            "au-JP"
-          ],
-          "rank": 63,
-          "exit_ip": "139.162.91.137",
-          "https_median_ms": 623,
-          "https_spread_ms": 290,
+          "https_median_ms": 534,
+          "https_spread_ms": 245,
           "https_samples": 3,
           "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-21T19:14:40+00:00"
+      "last_good": "2026-12-22T01:39:05+00:00"
     },
     "TW": {
       "nodes": [],
@@ -627,6 +627,21 @@
     "KR": {
       "nodes": [
         {
+          "id": "2ce5c8a0dc44b7058d08c119",
+          "region": "KR",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@141.164.54.56:19999#shadowsocks-2205943007",
+          "host": "141.164.54.56",
+          "sources": [
+            "au-KR"
+          ],
+          "rank": 0,
+          "exit_ip": "141.164.54.56",
+          "https_median_ms": 497,
+          "https_spread_ms": 27,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
           "id": "9e31e89c04d04da16aac34be",
           "region": "KR",
           "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@141.164.37.134:19999#shadowsocks-2175252826",
@@ -634,25 +649,10 @@
           "sources": [
             "au-KR"
           ],
-          "rank": 13,
+          "rank": 19,
           "exit_ip": "141.164.37.134",
-          "https_median_ms": 535,
-          "https_spread_ms": 102,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "0a4db2a942e1bb59d52dc806",
-          "region": "KR",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.247.233.85:19999#shadowsocks-2175252771",
-          "host": "158.247.233.85",
-          "sources": [
-            "au-KR"
-          ],
-          "rank": 0,
-          "exit_ip": "158.247.233.85",
-          "https_median_ms": 501,
-          "https_spread_ms": 227,
+          "https_median_ms": 490,
+          "https_spread_ms": 221,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -664,55 +664,70 @@
           "sources": [
             "au-KR"
           ],
-          "rank": 18,
+          "rank": 1,
           "exit_ip": "141.164.34.105",
-          "https_median_ms": 494,
-          "https_spread_ms": 266,
+          "https_median_ms": 492,
+          "https_spread_ms": 259,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "da4290742cc7bcf9b5d1a5f8",
+          "id": "24e731f8832dcc8e42f52437",
           "region": "KR",
-          "uri": "vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?fp=chrome&host=152.69.226.63&path=%2F&security=none&type=ws#vless-2150513212",
+          "uri": "vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?security=none&sni=152.69.226.63&type=ws#vless-1947361111",
           "host": "152.69.226.63",
           "sources": [
             "au-KR"
           ],
-          "rank": 3,
+          "rank": 28,
           "exit_ip": "152.69.226.63",
-          "https_median_ms": 612,
-          "https_spread_ms": 53,
+          "https_median_ms": 598,
+          "https_spread_ms": 49,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "c3e9d7d07d97548a875dd9ee",
+          "id": "892986ee640ead284df4d393",
           "region": "KR",
-          "uri": "vmess://eyJhZGQiOiIxNTguMjQ3LjIyNS4yMDYiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIxNzgzNDQ1NDciLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "158.247.225.206",
+          "uri": "vmess://eyJhZGQiOiIxNTguMjQ3LjIzMy44NSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtMjE3Njc3NDA4OSIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+          "host": "158.247.233.85",
           "sources": [
             "au-KR"
           ],
-          "rank": 7,
-          "exit_ip": "2401:c080:1c02:10d5:5400:4ff:fe40:799c",
+          "rank": 6,
+          "exit_ip": "158.247.233.85",
+          "https_median_ms": 660,
+          "https_spread_ms": 29,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "87c12e2d4109abb8c8269312",
+          "region": "KR",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.247.239.153:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2207879745",
+          "host": "158.247.239.153",
+          "sources": [
+            "au-KR"
+          ],
+          "rank": 25,
+          "exit_ip": "158.247.239.153",
           "https_median_ms": 659,
-          "https_spread_ms": 15,
+          "https_spread_ms": 214,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "13fa719194420acdf313a31f",
+          "id": "7a9af6343ff0fc53e06b6f1c",
           "region": "KR",
-          "uri": "vmess://eyJhZGQiOiIxNDEuMTY0LjU0LjU2IiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLTIxNzk0NzU3MTQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "141.164.54.56",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.247.218.240:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2207879645",
+          "host": "158.247.218.240",
           "sources": [
             "au-KR"
           ],
-          "rank": 12,
-          "exit_ip": "141.164.54.56",
-          "https_median_ms": 666,
-          "https_spread_ms": 53,
+          "rank": 24,
+          "exit_ip": "158.247.218.240",
+          "https_median_ms": 662,
+          "https_spread_ms": 217,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -724,70 +739,103 @@
           "sources": [
             "au-KR"
           ],
-          "rank": 27,
+          "rank": 13,
           "exit_ip": "2401:c080:1c02:c34:5400:4ff:fe40:799d",
-          "https_median_ms": 666,
-          "https_spread_ms": 332,
+          "https_median_ms": 656,
+          "https_spread_ms": 237,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "0a7723ca25cdfece50c6946e",
+          "region": "KR",
+          "uri": "vmess://eyJhZGQiOiIxNTguMjQ3LjIyNS4yMDYiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtMjE3NTI1MjcxNiIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+          "host": "158.247.225.206",
+          "sources": [
+            "au-KR"
+          ],
+          "rank": 7,
+          "exit_ip": "2401:c080:1c02:10d5:5400:4ff:fe40:799c",
+          "https_median_ms": 663,
+          "https_spread_ms": 289,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "60b24a888c7788af46b8ebeb",
+          "region": "KR",
+          "uri": "vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443?flow=xtls-rprx-vision&fp=chrome&host=www.apple.com&path=%2F&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&security=reality&sid=48a23b8e56c6a285&sni=www.apple.com&type=tcp#vless-2137454636",
+          "host": "203.227.191.97",
+          "sources": [
+            "au-KR"
+          ],
+          "rank": 29,
+          "exit_ip": "203.227.191.97",
+          "https_median_ms": 1054,
+          "https_spread_ms": 1171,
           "https_samples": 3,
           "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-21T19:14:40+00:00"
+      "last_good": "2026-12-22T01:39:05+00:00"
     }
   },
   "deduplication": {
     "version": 1,
-    "input_count": 47,
-    "retained_count": 47,
+    "input_count": 50,
+    "retained_count": 50,
     "duplicates_removed": 0,
     "fingerprints": [
-      "018ab52eb17530287e4bf399ff2cf31fdd405e3337595255aa81a5c186b64821",
-      "0a4db2a942e1bb59d52dc806badbb52c7817f828d67d037c06fe4160d30d0721",
+      "02350c359e3a2113907ca2dfd7e03000093edc8d9aa957d9c040ee1d6c0626d5",
       "0e46d3c4445b05abb8fc642751bde31fdc20f933e6b510448ed87a8c63ce0b3b",
+      "0e8636ff98648e4f94a047b962bd6d9819e47fd518bd2ad134c2ede4a0689aba",
       "0ef6cc6b84fc6da32f334790a608749d12823bac6eea13399a690ad20b08ae3a",
-      "110025d9804bda6a1a02223d62c134b9369fe193396253910aca08b1ef429f45",
+      "129453015b5dd0c572fac21aff774553e9d4d6f9b640f19f2911150fe59eea36",
       "1ac8cbc41e24cb77a487b91e5ee89cb2ab402f42b6fb2565b783310e47328bba",
-      "205d15b3cee4669bde898f40de4b84105dc485c3493c52f301ed064bae19f4c0",
+      "1d20e1828876ca235edecb6233873b50e639f2e0044de036b594b0d3e83861de",
+      "1da15d58ae016e3502adc5313091d9fbad12cd521eead86b6a26e3bf54b4205e",
       "2242a6d12aff03124a29e5eda2756e2f3ff795c3da990e3771af7c4baa882bbd",
-      "2ad902d99cefb7483854691b592edb8951c7c1f6f07b3ed67820caede9d883f3",
-      "2ede5c938327804d48c37ec357aed92316f670a5e7585d1542604d0bcf1d4da6",
+      "24e731f8832dcc8e42f52437a5c624d474c7cdf48e48e083e818dff073c1314a",
+      "26cf94006de0ee2960b3bc533bf1bc5787f4ce0add4e7c92ca33a1619931aaec",
+      "2ce5c8a0dc44b7058d08c1191a4e6bf37c7681c34d0a302517b9c6b53426e3ed",
       "3010d2015732f7f0ab2691ee6e587439c28a8511bbbe6ac4566efd39d537bcc6",
-      "32228adf0277cd7d381a821101daf4e0f615327c1eb297ae1ffb19a1b1dc3346",
+      "369dd7a63f09522a7a5795a01aff1e80f7b27383c2212f816162498e2500a826",
       "3b4f7ae99c1068c91f48bea5257fdb589208776b8e48b7cdd2f747fd44e634f6",
-      "403ac5ca9a4346ebbbceee505b6e9f100cc420a80a7921b6be2d7371f751abae",
+      "4218e59268e3284839c2b97c3fa5020fb5523836bb2226ce723d5a566c754113",
       "443aa02ebe59145346bf1244dd8b583ed7ef43c2e6068173df28e5ed26628095",
-      "51a5d9fcb3a332e546fe36e723cdf2ef0c39c28d1c1b0f647156153702215e0b",
-      "523571a2f8d5072e590324465cb10670537481a820bd266aebd4d486791964b9",
-      "559f14e97fac6dc633e2663809cea4e13cfd8664bf37d0736b752d88a1dc7f5f",
       "58f85025eb44e28def9eefcf7c77bed6c4caf9508afc19b56eebc57fe0ec9cbd",
       "5e57f132111d13747d3a455026cd0d6068d2dd6f4ce117efd5dc594e1c9e3e0c",
-      "644473763649ab14e33cd9afa3089fa01f31e9ab859bb2011c40d277a4df46d6",
-      "6791ebd910260e023bac178196b86d5b4fd1db5233e94df3fe7827f65f996da9",
-      "6a873188412b28bc672a2e18a0722e833c8bbfdbbdf1627d95f6ded3eeb954d5",
+      "60b24a888c7788af46b8ebeb07e51d850fd7f4623b687ed7a689840900123bce",
+      "61bbad8a221df4d6abc52560f4e29d1c72d96f69cb4fd809de8512da0925c7e1",
+      "6f1f3347f8ac2fd912fbe305aa0c30d951267b367506d815db5e6bf8a7097e21",
       "7313aec4ea9a6eebeb6df3125e2b66e7c847b1640c495ac133ab1d4bfa65e332",
-      "7f8475c1f2b85b9b87a0619bd48a4daece17e6989d6dfb852ad03b897887304e",
-      "8220b4772c9043014ce58b31b952749cd3f28760f2eb15ebd08b6bb9aef49f30",
-      "89a74e202696eb3cb801694279f124c4010ccfed5774211ba706777b53b734d4",
+      "7a9af6343ff0fc53e06b6f1ce833de28a928acbb67fe858659ca8b99683d3cfd",
+      "87c12e2d4109abb8c8269312ade2bdcdf3d43a84493b2eee9629a1dd9dc1a752",
       "8cbf8980190ae6dff9863b7faf6f135a6b8efdfa6a377626e80d6db988d4e002",
+      "953f46bd2d6ea4625097429496348442eb8a53f6f8d83a8e696c85feae83eead",
+      "9574adca9356188be13300473d3e82584ae65aae752c043c9e4f1396dda42bad",
+      "9707666873aaf248e3e604d4c9825bf5de4d7a856f72597a0caa5e088b077cf7",
       "9e31e89c04d04da16aac34bee79a46be05ad26a64c5c3413b4dd86def4677317",
+      "a0e3094cf99730c65a6771a98a0b5c72a828b65e0d39e68e4550bf66b43f8e5d",
       "a3ce0265a57c96d58ae28ded22f312e93f855e92302260ff1191fcfb89b1cd7d",
+      "a5cf5dda7a9447900a0d82e428899fda5b72fa1ab093464a9a43e93bc8934875",
       "a76773effcef2cef48663243b558901ff570fd6098b101d332f2ac9ae19a3fde",
-      "a8cf88204d550acddb4f55c7c7465dad222026b7028cca61e1702666f0c66764",
-      "a92cec6620c74173094f4ae468313ca4e5fffbf255394bba9691cb41ef9769e6",
-      "bc1c5f53f3151fe855a3a8a98cd0ddb4f2cef9ec26a90af9db20242c48d6d5b2",
-      "c602f4b21af1db763512fa94ebe95d433d18cee7e814e0fcb29fe9440d9783c4",
-      "cd4e862660740c310e97de1ad34bf1d73fdff9f34f0d64a3ac98054da154f28d",
+      "ab247e64dc303e8a7d1c7d6d22ed74e8933569fc13023a749e5215644277d5b8",
+      "ab915a7316191d5b5e62b7e8cfaceb84b0915e821330f9599745e163354af541",
+      "c9a96ca89a2be5e00686b6069bd84cee491057d36ecab080db76a9d3ce52b066",
       "cf948e6629eea664142d0de2dd8a2ff733a6bffe593a2015683409626936c8e8",
-      "d50c7b48c5b785cbf4ffd6c7e81666f5ef19e9d611d3a6928bb843e356fbc07d",
-      "da4290742cc7bcf9b5d1a5f86faa97db8a318f4f5c01a1930502b761628cfcd6",
-      "dadd3f8f0b78df726a76dc30a6d2651ce26af01b37e6061cecbeb348ab0cf61a",
-      "e34e52a697461eeeb3e75676b289ece07a7b7b44c87a3ad94ddddeba4bab020d",
-      "e56d5f94bc27cd96dad5483d2fff97ea4814a7769298a8e9450daa0a55f24547",
+      "d7cf617a64421924593ae5c477b606e4a1ab7c88d3edc39b9aa8a74a3dde8aff",
+      "dc25b311ee7513d8909d29b158e9efa684ac708f99c497a25ce2d04c5beb1219",
+      "dd61567a6cfa7e540a1cb470d2ef864c8faa4cad79bb31730c56b975e4d92de0",
       "e5e63768923a71b44a956e8d0cc0324d9568b3c8037339cc6da2565411ac3c8b",
       "ef6e23a0618db0a1daa9d52758b7e418c99ab198d7f55612eacc385144f9f1de",
       "f0e55262b6efc55feed38e6a35e6b556fbc9dd0f706ee96ffbcee91888f70f33",
-      "fc6606a12969ae4b6ee9f20000fb57c040eaedc8d82e1306e40378db77adefa8",
-      "fd9c3ee025e605e518b66a4cbf43aeb34d23815c00924c5043945baa9782aac6"
+      "f3bd173d68ee22ce67a6c723818f8e5f4490417ff6227af5ea6f54043669973f",
+      "f537db3100fe6064da7ee16178dc7cdb8051203ab6433c27c3cf47d0e3a8e6b0",
+      "f9b59025be6009ae1bb23550c75965cf116bdfbd4c4b82e8c4c5a378f49b5076",
+      "fd5fe80c30d0def75015e24e4f36977619c6fe58d81baae6143079c316db8e2a",
+      "fd9c3ee025e605e518b66a4cbf43aeb34d23815c00924c5043945baa9782aac6",
+      "ffdfdbb76e5d12aa3504d4c5a48f305e37528177efbeee26f8165caccb4cf303"
     ]
   }
 }
