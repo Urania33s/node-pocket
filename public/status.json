@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-22T01:39:05+00:00",
+  "checked_at": "2026-12-22T09:12:03+00:00",
   "sources": {
     "au-US": {
-      "accepted": 1094,
+      "accepted": 1131,
       "error": null
     },
     "au-CA": {
-      "accepted": 53,
+      "accepted": 38,
       "error": null
     },
     "au-SG": {
-      "accepted": 289,
+      "accepted": 269,
       "error": null
     },
     "au-JP": {
-      "accepted": 120,
+      "accepted": 122,
       "error": null
     },
     "au-TW": {
@@ -22,25 +22,25 @@
       "error": "ValueError"
     },
     "au-KR": {
-      "accepted": 30,
+      "accepted": 28,
       "error": null
     },
     "free-nodes": {
-      "accepted": 24,
+      "accepted": 3132,
       "error": null
     }
   },
   "probe": {
-    "attempted": 111,
-    "passed": 98,
+    "attempted": 121,
+    "passed": 110,
     "failures": {
-      "exit_disagreement": 13
+      "exit_disagreement": 11
     }
   },
   "deduplication": {
     "version": 1,
-    "input_count": 50,
-    "retained_count": 50,
+    "input_count": 51,
+    "retained_count": 51,
     "duplicates_removed": 0
   },
   "regions": {
@@ -61,8 +61,8 @@
       "udp_dns_ok": 10
     },
     "TW": {
-      "count": 0,
-      "udp_dns_ok": 0
+      "count": 1,
+      "udp_dns_ok": 1
     },
     "KR": {
       "count": 10,
