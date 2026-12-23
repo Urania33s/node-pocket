@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-22T22:12:10+00:00",
+  "checked_at": "2026-12-23T02:37:28+00:00",
   "sources": {
     "au-US": {
-      "accepted": 1144,
+      "accepted": 1133,
       "error": null
     },
     "au-CA": {
-      "accepted": 43,
+      "accepted": 28,
       "error": null
     },
     "au-SG": {
-      "accepted": 270,
+      "accepted": 293,
       "error": null
     },
     "au-JP": {
-      "accepted": 113,
+      "accepted": 116,
       "error": null
     },
     "au-TW": {
@@ -22,7 +22,7 @@
       "error": "ValueError"
     },
     "au-KR": {
-      "accepted": 25,
+      "accepted": 29,
       "error": null
     },
     "free-nodes": {
@@ -31,17 +31,17 @@
     }
   },
   "probe": {
-    "attempted": 111,
+    "attempted": 113,
     "passed": 103,
     "failures": {
-      "exit_disagreement": 7,
-      "region_excluded": 1
+      "https_unstable": 2,
+      "exit_disagreement": 8
     }
   },
   "deduplication": {
     "version": 1,
-    "input_count": 49,
-    "retained_count": 49,
+    "input_count": 50,
+    "retained_count": 50,
     "duplicates_removed": 0
   },
   "regions": {
@@ -66,8 +66,8 @@
       "udp_dns_ok": 0
     },
     "KR": {
-      "count": 9,
-      "udp_dns_ok": 9
+      "count": 10,
+      "udp_dns_ok": 10
     }
   },
   "quality": "Two HTTPS exit observations and explicit country database lookup; same IP and country required; global exit IP dedupe; UDP DNS test only; CI latency not phone latency."
