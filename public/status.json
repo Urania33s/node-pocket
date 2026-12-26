@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-26T08:48:39+00:00",
+  "checked_at": "2026-12-26T15:46:13+00:00",
   "sources": {
     "au-US": {
-      "accepted": 1138,
+      "accepted": 1155,
       "error": null
     },
     "au-CA": {
-      "accepted": 55,
+      "accepted": 56,
       "error": null
     },
     "au-SG": {
-      "accepted": 297,
+      "accepted": 330,
       "error": null
     },
     "au-JP": {
-      "accepted": 124,
+      "accepted": 114,
       "error": null
     },
     "au-TW": {
@@ -22,20 +22,20 @@
       "error": "ValueError"
     },
     "au-KR": {
-      "accepted": 30,
+      "accepted": 27,
       "error": null
     },
     "free-nodes": {
-      "accepted": 4,
+      "accepted": 3235,
       "error": null
     }
   },
   "probe": {
-    "attempted": 116,
-    "passed": 96,
+    "attempted": 120,
+    "passed": 116,
     "failures": {
-      "https_unstable": 11,
-      "exit_disagreement": 9
+      "https_unstable": 3,
+      "exit_disagreement": 1
     }
   },
   "deduplication": {
