@@ -1,28 +1,28 @@
 {
-  "checked_at": "2026-12-27T09:55:01+00:00",
+  "checked_at": "2026-12-27T13:40:20+00:00",
   "sources": {
     "au-US": {
-      "accepted": 1175,
+      "accepted": 1210,
       "error": null
     },
     "au-CA": {
-      "accepted": 41,
+      "accepted": 42,
       "error": null
     },
     "au-SG": {
-      "accepted": 292,
+      "accepted": 290,
       "error": null
     },
     "au-JP": {
-      "accepted": 111,
+      "accepted": 107,
       "error": null
     },
     "au-TW": {
-      "accepted": 0,
-      "error": "feed_no_eligible_entries"
+      "accepted": 1,
+      "error": null
     },
     "au-KR": {
-      "accepted": 36,
+      "accepted": 30,
       "error": null
     },
     "free-nodes": {
@@ -31,20 +31,22 @@
     }
   },
   "probe": {
-    "attempted": 114,
-    "passed": 98,
+    "attempted": 117,
+    "passed": 102,
     "failures": {
-      "https_timeout": 3,
-      "exit_disagreement": 13
+      "https_proxy_handshake": 2,
+      "https_timeout": 2,
+      "exit_disagreement": 11
     }
   },
   "probe_history": {
     "scope": "github_actions",
-    "tracked_configurations": 114,
+    "tracked_configurations": 178,
     "latest_observation_counts": {
-      "https_timeout": 3,
-      "passed": 98,
-      "exit_disagreement": 13
+      "passed": 151,
+      "https_proxy_handshake": 2,
+      "exit_disagreement": 21,
+      "https_timeout": 4
     },
     "recent_runs": [
       {
@@ -55,6 +57,16 @@
           "https_timeout": 3,
           "exit_disagreement": 13
         }
+      },
+      {
+        "at": "2026-12-27T13:40:20+00:00",
+        "attempted": 117,
+        "passed": 102,
+        "failures": {
+          "https_proxy_handshake": 2,
+          "https_timeout": 2,
+          "exit_disagreement": 11
+        }
       }
     ],
     "retention_days": 7,
@@ -63,8 +75,8 @@
   },
   "deduplication": {
     "version": 1,
-    "input_count": 50,
-    "retained_count": 50,
+    "input_count": 51,
+    "retained_count": 51,
     "duplicates_removed": 0
   },
   "regions": {
@@ -85,8 +97,8 @@
       "udp_dns_ok": 10
     },
     "TW": {
-      "count": 0,
-      "udp_dns_ok": 0
+      "count": 1,
+      "udp_dns_ok": 1
     },
     "KR": {
       "count": 10,
