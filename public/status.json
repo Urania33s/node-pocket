@@ -1,42 +1,65 @@
 {
-  "checked_at": "2026-12-27T06:03:22+00:00",
+  "checked_at": "2026-12-27T09:55:01+00:00",
   "sources": {
     "au-US": {
-      "accepted": 1101,
+      "accepted": 1175,
       "error": null
     },
     "au-CA": {
-      "accepted": 44,
+      "accepted": 41,
       "error": null
     },
     "au-SG": {
-      "accepted": 338,
+      "accepted": 292,
       "error": null
     },
     "au-JP": {
-      "accepted": 132,
+      "accepted": 111,
       "error": null
     },
     "au-TW": {
       "accepted": 0,
-      "error": "ValueError"
+      "error": "feed_no_eligible_entries"
     },
     "au-KR": {
-      "accepted": 38,
+      "accepted": 36,
       "error": null
     },
     "free-nodes": {
-      "accepted": 7,
+      "accepted": 16,
       "error": null
     }
   },
   "probe": {
     "attempted": 114,
-    "passed": 92,
+    "passed": 98,
     "failures": {
-      "https_unstable": 11,
-      "exit_disagreement": 11
+      "https_timeout": 3,
+      "exit_disagreement": 13
     }
+  },
+  "probe_history": {
+    "scope": "github_actions",
+    "tracked_configurations": 114,
+    "latest_observation_counts": {
+      "https_timeout": 3,
+      "passed": 98,
+      "exit_disagreement": 13
+    },
+    "recent_runs": [
+      {
+        "at": "2026-12-27T09:55:01+00:00",
+        "attempted": 114,
+        "passed": 98,
+        "failures": {
+          "https_timeout": 3,
+          "exit_disagreement": 13
+        }
+      }
+    ],
+    "retention_days": 7,
+    "max_configurations": 1000,
+    "note": "Observed in this environment only; untested configurations are not failures. This is not a phone reachability measurement."
   },
   "deduplication": {
     "version": 1,
