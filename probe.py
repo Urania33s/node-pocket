@@ -105,17 +105,48 @@ def check_udp(port):
             return src[1]==relay_port and len(reply)>=22 and reply[:4]==b'\x00\x00\x00\x01' and reply[4:8]==socket.inet_aton('1.1.1.1') and reply[8:10]==b'\x00\x35' and reply[10:12]==struct.pack('!H',tid) and bool(reply[12]&0x80)
     except (OSError,ValueError,struct.error): return False
 
+def request_failure(error):
+    """Report observable failure categories, not a guessed root cause.
+
+    curl traverses the local SOCKS listener, so its connection and DNS errors
+    can refer to the listener, proxy, or target. Keep the labels conservative.
+    Never persist stderr: it can include sensitive endpoint information.
+    """
+    if isinstance(error, subprocess.TimeoutExpired):
+        return 'https_timeout'
+    if isinstance(error, subprocess.CalledProcessError):
+        return {5:'https_proxy_dns', 6:'https_target_dns',
+                7:'https_connect_failed', 22:'https_http_error',
+                28:'https_timeout', 35:'https_tls_error',
+                60:'https_certificate_error', 97:'https_proxy_handshake'}.get(
+                    error.returncode, 'https_request_failed')
+    if isinstance(error, (ValueError, KeyError, TypeError, UnicodeError)):
+        return 'https_response_invalid'
+    return 'https_request_failed'
+
+
 def probe(node,binary,regions):
     proc=None
     try:
-        ob=outbound(node['uri'])
-        ob['server']=safe_resolve(ob['server'],ob['server_port'])
+        try:
+            ob=outbound(node['uri'])
+        except (ValueError, KeyError, TypeError, UnicodeError, AttributeError):
+            return None,'invalid_or_unsupported_config'
+        try:
+            ob['server']=safe_resolve(ob['server'],ob['server_port'])
+        except OSError:
+            return None,'endpoint_dns_failed'
+        except ValueError:
+            return None,'endpoint_not_public'
         with socket.socket() as reserve:
             reserve.bind(('127.0.0.1',0)); port=reserve.getsockname()[1]
         with tempfile.TemporaryDirectory(prefix='node-pocket-') as folder:
             path=pathlib.Path(folder)/'config.json'
             path.write_text(json.dumps(config_for(ob,port)),encoding='utf-8')
-            proc=subprocess.Popen([binary,'run','-c',str(path)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+            try:
+                proc=subprocess.Popen([binary,'run','-c',str(path)],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+            except OSError:
+                return None,'core_start'
             try:
                 for _ in range(20):
                     if proc.poll() is not None: return None,'core_start'
@@ -123,7 +154,7 @@ def probe(node,binary,regions):
                         with socket.create_connection(('127.0.0.1',port),timeout=.1): break
                     except OSError: time.sleep(.1)
                 else: return None,'core_start'
-                records=[]
+                records=[]; errors=[]
                 for index in range(3):
                     if index==1 and not records: break
                     endpoint,parser=('https://api.country.is/'+records[0][0],parse_country) if index==1 else ('https://www.cloudflare.com/cdn-cgi/trace',parse_trace)
@@ -131,8 +162,10 @@ def probe(node,binary,regions):
                         raw,ms=request(port,endpoint); ip,region=parser(raw)
                         if not ipaddress.ip_address(ip).is_global: raise ValueError('nonpublic exit')
                         records.append((ip,region,ms))
-                    except (OSError,ValueError,KeyError,subprocess.SubprocessError): pass
-                if len(records)!=3: return None,'https_unstable'
+                    except (OSError,ValueError,KeyError,TypeError,UnicodeError,subprocess.SubprocessError) as error:
+                        errors.append(request_failure(error))
+                if len(records)!=3:
+                    return None,errors[0] if errors else 'https_unstable'
                 if len({(ip,region) for ip,region,_ in records})!=1: return None,'exit_disagreement'
                 ip,region,_=records[0]
                 if region not in regions: return None,'region_excluded'
@@ -142,7 +175,7 @@ def probe(node,binary,regions):
                 if proc.poll() is None: proc.terminate()
                 try: proc.wait(timeout=2)
                 except subprocess.TimeoutExpired: proc.kill(); proc.wait()
-    except (OSError,ValueError,KeyError,TypeError,UnicodeError,subprocess.SubprocessError): return None,'unsupported_or_failed'
+    except (OSError,ValueError,KeyError,TypeError,UnicodeError,subprocess.SubprocessError): return None,'local_setup_or_probe_failed'
 
 def verified_candidates(results,regions,previous,binary,per_region=24,workers=10):
     import collections
@@ -172,7 +205,11 @@ def verified_candidates(results,regions,previous,binary,per_region=24,workers=10
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
         checked=list(executor.map(lambda n:probe(n,binary,regions),candidates))
     failures=collections.Counter(error for n,error in checked if error)
-    return [n for n,error in checked if n],{'attempted':len(candidates),'passed':sum(n is not None for n,e in checked),'failures':dict(failures)}
+    observations = [{'id':candidate['id'],
+                     'result':'passed' if result is not None else (error or 'unknown'),
+                     'udp_dns_ok':result['udp_dns_ok'] if result is not None else None}
+                    for candidate,(result,error) in zip(candidates,checked)]
+    return [n for n,error in checked if n],{'attempted':len(candidates),'passed':sum(n is not None for n,e in checked),'failures':dict(failures)},observations
 
 def rank_verified(nodes,regions,limit,now):
     def rank(n):

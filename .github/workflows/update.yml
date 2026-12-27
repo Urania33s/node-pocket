@@ -6,6 +6,7 @@ on:
     paths:
       - 'update.py'
       - 'probe.py'
+      - 'history.py'
       - 'tests/**'
       - '.github/workflows/update.yml'
   schedule:

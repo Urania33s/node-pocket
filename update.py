@@ -1,5 +1,5 @@
 """Node Pocket: aggregate explicitly public subscriptions."""
-import base64, collections, concurrent.futures, datetime as dt, hashlib, ipaddress, json, os, pathlib, re, urllib.parse as url, urllib.request
+import base64, collections, concurrent.futures, datetime as dt, hashlib, ipaddress, json, os, pathlib, re, socket, urllib.parse as url, urllib.request, urllib.error
 
 REGIONS = ('US','CA','SG','JP','TW','KR')
 LIMIT = 10
@@ -52,16 +52,31 @@ def fetch(name, spec):
     try:
         request=urllib.request.Request(address,headers={'User-Agent':'NodePocket/1.0','Accept':'text/plain, */*;q=0.1'})
         with urllib.request.urlopen(request,timeout=15) as response:
-            if url.urlsplit(response.geturl()).scheme!='https': raise ValueError('not HTTPS')
+            if url.urlsplit(response.geturl()).scheme!='https': return name,[],'feed_insecure_redirect'
             raw=response.read(MAX_BYTES+1)
-        if len(raw)>MAX_BYTES: raise ValueError('oversize')
+        if len(raw)>MAX_BYTES: return name,[],'feed_oversize'
+        try:
+            lines=decode_feed(raw.decode('utf-8'))
+        except (ValueError, UnicodeError):
+            return name,[],'feed_invalid_payload'
         rows={}
-        for line in decode_feed(raw.decode('utf-8')):
+        for line in lines:
             n=parse(line,region)
             if n and n['id'] not in rows: rows[n['id']]=n
-        if not rows: raise ValueError('no usable entries')
+        if not rows: return name,[],'feed_no_eligible_entries'
         return name,list(rows.values()),None
-    except Exception as e: return name,[],type(e).__name__
+    except urllib.error.HTTPError as error:
+        return name,[],f'feed_http_{error.code}'
+    except urllib.error.URLError as error:
+        if isinstance(error.reason, (TimeoutError, socket.timeout)): return name,[],'feed_timeout'
+        if isinstance(error.reason, socket.gaierror): return name,[],'feed_dns_failed'
+        return name,[],'feed_connection_failed'
+    except TimeoutError:
+        return name,[],'feed_timeout'
+    except OSError:
+        return name,[],'feed_connection_failed'
+    except Exception:
+        return name,[],'feed_unclassified_error'
 
 def atomic(path, data):
     path.parent.mkdir(parents=True,exist_ok=True); tmp=path.with_suffix(path.suffix+'.tmp'); tmp.write_text(data,encoding='utf-8'); os.replace(tmp,path)
@@ -141,15 +156,24 @@ def main():
     import shutil
     binary=os.environ.get('SING_BOX') or shutil.which('sing-box')
     if not binary: print('sing-box required for real verification'); return 1
-    verified, checks=verified_candidates(results,REGIONS,prev,binary,per_region=int(os.environ.get('NODE_POCKET_PROBE_LIMIT','24')))
+    verified, checks, observations=verified_candidates(results,REGIONS,prev,binary,per_region=int(os.environ.get('NODE_POCKET_PROBE_LIMIT','24')))
+    from history import record, summarize
+    scope='github_actions' if os.environ.get('GITHUB_ACTIONS')=='true' else 'local'
+    history=record(prev.get('probe_history',{}),observations,scope,now)
     current=rank_verified(verified,REGIONS,LIMIT,now)
     current, dedup_audit = deduplicate_publication(current)
+    current['probe_history']=history
     nodes=[relabel(n) for r in REGIONS for n in current['regions'][r]['nodes']]
-    report={'checked_at':now,'sources':{name:{'accepted':len(rows),'error':err} for name,rows,err in results},'probe':checks, 'deduplication':dedup_audit,
+    report={'checked_at':now,'sources':{name:{'accepted':len(rows),'error':err} for name,rows,err in results},'probe':checks, 'probe_history':summarize(history,scope), 'deduplication':dedup_audit,
             'regions':{r:{'count':len(current['regions'][r]['nodes']),'udp_dns_ok':sum(n['udp_dns_ok'] for n in current['regions'][r]['nodes'])} for r in REGIONS},
             'quality':'Two HTTPS exit observations and explicit country database lookup; same IP and country required; global exit IP dedupe; UDP DNS test only; CI latency not phone latency.'}
     if not nodes:
-        report['retained_previous_subscription']=True; atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2)); print(json.dumps(report,ensure_ascii=True)); print('No verified nodes; previous subscription preserved'); return 0
+        report['retained_previous_subscription']=True
+        # The previous published configuration stays intact. Only diagnostic
+        # observations are changed; a failed refresh is still observable.
+        atomic(state,json.dumps({**prev,'probe_history':history},ensure_ascii=False,indent=2))
+        atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2))
+        print(json.dumps(report,ensure_ascii=True)); print('No verified nodes; previous subscription preserved'); return 0
     encoded=base64.b64encode(('\n'.join(nodes)+'\n').encode()).decode()
     atomic(out/'subscription.txt',encoded+'\n'); atomic(state,json.dumps(current,ensure_ascii=False,indent=2)); atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2))
     print(json.dumps(report,ensure_ascii=True)); return 0

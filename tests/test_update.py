@@ -1,5 +1,6 @@
-import unittest, base64, json
-from update import parse, decode_feed, select, configuration_fingerprint, deduplicate_publication
+import unittest, base64, json, urllib.error, socket
+from unittest.mock import patch, MagicMock
+from update import parse, decode_feed, select, configuration_fingerprint, deduplicate_publication, fetch
 
 def make(i=1, host='example.org', name='🇺🇸 US'):
     from urllib.parse import quote
@@ -51,5 +52,20 @@ class Tests(unittest.TestCase):
         a=make().replace('security=tls','x=1&x=2')
         b=make().replace('security=tls','x=2&x=1')
         self.assertNotEqual(configuration_fingerprint(a),configuration_fingerprint(b))
+
+    def test_feed_failures(self):
+        with patch('urllib.request.urlopen',side_effect=urllib.error.URLError(socket.gaierror('lookup'))):
+            self.assertEqual(fetch('sample',('US','https://example.org'))[2],'feed_dns_failed')
+        with patch('urllib.request.urlopen',side_effect=urllib.error.HTTPError('https://example.org',404,'missing',{},None)):
+            self.assertEqual(fetch('sample',('US','https://example.org'))[2],'feed_http_404')
+        response=MagicMock()
+        response.__enter__.return_value=response
+        response.geturl.return_value='https://example.org'
+        response.read.return_value=b''
+        with patch('urllib.request.urlopen',return_value=response):
+            self.assertEqual(fetch('sample',('US','https://example.org'))[2],'feed_no_eligible_entries')
+        response.read.return_value=b'!!!'
+        with patch('urllib.request.urlopen',return_value=response):
+            self.assertEqual(fetch('sample',('US','https://example.org'))[2],'feed_invalid_payload')
 
 if __name__=='__main__': unittest.main()

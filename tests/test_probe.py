@@ -1,5 +1,6 @@
-import unittest
-from probe import outbound,parse_trace,parse_country,rank_verified,relabel,config_for
+import unittest, subprocess
+from unittest.mock import patch
+from probe import outbound,parse_trace,parse_country,rank_verified,relabel,config_for,request_failure,probe
 from update import parse
 class ProbeTests(unittest.TestCase):
     def test_vless(self):
@@ -20,4 +21,16 @@ class ProbeTests(unittest.TestCase):
         self.assertIn('US%20',relabel(m))
     def test_unsupported(self):
         with self.assertRaises(ValueError): outbound('vless://id@example.org:443?type=xhttp')
+    def test_diagnostic_categories(self):
+        for code, expected in [(6,'https_target_dns'),(7,'https_connect_failed'),(28,'https_timeout'),(60,'https_certificate_error'),(97,'https_proxy_handshake')]:
+            self.assertEqual(request_failure(subprocess.CalledProcessError(code,[' curl'])),expected)
+        self.assertEqual(request_failure(subprocess.TimeoutExpired('curl',1)),'https_timeout')
+        self.assertEqual(request_failure(ValueError('bad reply')),'https_response_invalid')
+    def test_early_failure_classification(self):
+        self.assertEqual(probe({'uri':'vless://id@example.org:443?type=xhttp'},'unused',('US',))[1],'invalid_or_unsupported_config')
+        node={'uri':'vless://id@example.org:443'}
+        with patch('probe.safe_resolve',side_effect=OSError('dns')):
+            self.assertEqual(probe(node,'unused',('US',))[1],'endpoint_dns_failed')
+        with patch('probe.safe_resolve',side_effect=ValueError('nonpublic')):
+            self.assertEqual(probe(node,'unused',('US',))[1],'endpoint_not_public')
 if __name__=='__main__': unittest.main()
