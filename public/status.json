@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T04:43:40+00:00",
+  "checked_at": "2026-12-29T13:44:01+00:00",
   "sources": {
     "au-US": {
       "accepted": 1188,
@@ -26,31 +26,32 @@
       "error": null
     },
     "free-nodes": {
-      "accepted": 46,
+      "accepted": 11,
       "error": null
     }
   },
   "probe": {
-    "attempted": 116,
-    "passed": 101,
+    "attempted": 117,
+    "passed": 100,
     "failures": {
-      "https_proxy_handshake": 5,
+      "https_proxy_handshake": 6,
       "exit_disagreement": 6,
-      "https_certificate_error": 1,
-      "https_timeout": 3
+      "https_timeout": 3,
+      "endpoint_dns_failed": 1,
+      "https_tls_error": 1
     }
   },
   "probe_history": {
     "scope": "github_actions",
-    "tracked_configurations": 503,
+    "tracked_configurations": 540,
     "latest_observation_counts": {
-      "passed": 401,
-      "https_proxy_handshake": 33,
-      "https_timeout": 14,
-      "exit_disagreement": 52,
-      "https_certificate_error": 1,
-      "https_tls_error": 1,
-      "endpoint_dns_failed": 1
+      "passed": 426,
+      "https_timeout": 16,
+      "https_tls_error": 2,
+      "exit_disagreement": 57,
+      "https_proxy_handshake": 36,
+      "endpoint_dns_failed": 2,
+      "https_certificate_error": 1
     },
     "recent_runs": [
       {
@@ -132,6 +133,18 @@
           "exit_disagreement": 6,
           "https_certificate_error": 1,
           "https_timeout": 3
+        }
+      },
+      {
+        "at": "2026-12-29T13:44:01+00:00",
+        "attempted": 117,
+        "passed": 100,
+        "failures": {
+          "https_proxy_handshake": 6,
+          "exit_disagreement": 6,
+          "https_timeout": 3,
+          "endpoint_dns_failed": 1,
+          "https_tls_error": 1
         }
       }
     ],
