@@ -1,0 +1,63 @@
+name: Verify independent IPv6 ingress
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'ipv6_update.py'
+      - 'tests/test_ipv6_update.py'
+      - '.github/workflows/ipv6-update.yml'
+permissions:
+  contents: write
+# Coordinate publication with the original subscription workflow.
+concurrency:
+  group: node-pocket-update
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test
+        run: python -m unittest discover -s tests -v
+      - name: Check native IPv6 HTTPS route
+        id: route
+        run: |
+          python - <<'PY'
+          import os
+          from ipv6_update import direct_ipv6_https
+          available=direct_ipv6_https()
+          print("Native IPv6 HTTPS route:", available)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write(f"available={str(available).lower()}\n")
+          PY
+      - name: Install pinned sing-box
+        if: steps.route.outputs.available == 'true'
+        run: |
+          set -euo pipefail
+          version=1.14.10
+          asset="sing-box-${version}-linux-amd64.tar.gz"
+          echo "735c69efe07748af75f29ab5cb6c75b233980cc8591cb8439b037e2d1d1d00ef  /tmp/sing-box.tar.gz" > /tmp/sing-box.sha256
+          curl -fsSL --retry 2 "https://github.com/SagerNet/sing-box/releases/download/v${version}/${asset}" -o /tmp/sing-box.tar.gz
+          sha256sum -c /tmp/sing-box.sha256
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp
+          install -m 755 "/tmp/sing-box-${version}-linux-amd64/sing-box" "$RUNNER_TEMP/sing-box"
+          echo "SING_BOX=$RUNNER_TEMP/sing-box" >> "$GITHUB_ENV"
+      - name: Verify IPv6 candidates
+        run: python ipv6_update.py
+      - name: Publish only independent lane
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/ipv6-status.json
+          if test -f public/ipv6-subscription.txt; then git add public/ipv6-subscription.txt; fi
+          if test -f ipv6-state.json; then git add ipv6-state.json; fi
+          git diff --cached --quiet || git commit -m 'Refresh independent IPv6 verification'
+          git push

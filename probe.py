@@ -178,7 +178,7 @@ def check_services(port):
     return {name:service_check(port,SERVICE_URLS[name]) for name in SERVICE_NAMES}
 
 
-def probe(node,binary,regions):
+def probe(node,binary,regions,*,pinned_ipv6=None):
     proc=None
     try:
         try:
@@ -186,7 +186,13 @@ def probe(node,binary,regions):
         except (ValueError, KeyError, TypeError, UnicodeError, AttributeError):
             return None,'invalid_or_unsupported_config'
         try:
-            ob['server']=safe_resolve(ob['server'],ob['server_port'])
+            if pinned_ipv6 is None:
+                ob['server']=safe_resolve(ob['server'],ob['server_port'])
+            else:
+                address=ipaddress.IPv6Address(pinned_ipv6)
+                if not address.is_global or address.ipv4_mapped or address.scope_id:
+                    raise ValueError('non-public IPv6 endpoint')
+                ob['server']=str(address)
         except IPv6RouteUnavailable:
             return None,'endpoint_ipv6_route_unavailable'
         except OSError:
