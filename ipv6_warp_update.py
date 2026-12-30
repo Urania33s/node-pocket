@@ -121,9 +121,20 @@ def confirm_reason(first,second):
         return 'no_same_ai_service_twice'
     return None
 
+def fetch_source(item):
+    name,spec=item
+    if name not in STABLE_SOURCES:
+        return fetch(name,spec)
+    # The stable catalog is intentionally global and does not reliably include
+    # a country label. Reuse the parser's configured-region input exclusively
+    # to parse the connection identity, then immediately remove that temporary
+    # value. Only a successful proxy exit lookup assigns a real country.
+    result_name,rows,error=fetch(name,(REGIONS[0],spec[1]))
+    return result_name,[{**node,'region':None} for node in rows],error
+
 def prepare(path):
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-        results=list(pool.map(lambda item:fetch(*item),WARP_SOURCES.items()))
+        results=list(pool.map(fetch_source,WARP_SOURCES.items()))
     suppressed=recent_phone_failures()
     preferred=prioritize_inputs(results,suppressed)
     picked,discovery=candidates(preferred,previous(),int(time.time()//3600))

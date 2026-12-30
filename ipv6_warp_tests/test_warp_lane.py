@@ -93,4 +93,11 @@ class TestWarpLane(unittest.TestCase):
         self.assertEqual(len(lane.prioritize_inputs(rows,set())[0][1]),2)
         result=lane.prioritize_inputs(rows,{a['id']})[0][1]
         self.assertEqual({n['id'] for n in result},{b['id'],other['id']})
+    def test_stable_global_catalog_does_not_invent_country(self):
+        node=parse('vless://id@example.org:443#unknown',region='US')
+        with patch('ipv6_warp_update.fetch',return_value=('au-stable-0001',[node],None)) as fetch:
+            source,rows,error=lane.fetch_source(('au-stable-0001',lane.STABLE_SOURCES['au-stable-0001']))
+            self.assertEqual(fetch.call_args.args[1][0],'US')
+            self.assertIsNone(rows[0]['region'])
+            self.assertEqual(rows[0]['id'],node['id'])
 if __name__=='__main__':unittest.main()

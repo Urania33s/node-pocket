@@ -1,0 +1,32 @@
+name: IPv6 discovery without WARP registration
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'ipv6_warp_update.py'
+      - 'ipv6_warp_tests/**'
+      - '.github/workflows/ipv6-discovery.yml'
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test parsing and quality rules
+        run: |
+          python -m unittest discover -s tests -q
+          python -m unittest discover -s ipv6_warp_tests -q
+      - name: Resolve bounded public subscription candidates
+        run: |
+          set -euo pipefail
+          mkdir -m 700 "$RUNNER_TEMP/npwarp"
+          trap 'rm -rf "$RUNNER_TEMP/npwarp"' EXIT
+          python ipv6_warp_update.py prepare "$RUNNER_TEMP/npwarp/candidates.json"
