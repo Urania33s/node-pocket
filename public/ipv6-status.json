@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-12-30T11:54:00+00:00",
+  "scope": "github_actions",
+  "requirement": "IPv6 ingress, real HTTPS proxy checks; phone reachability is separate.",
+  "last_successful_publication": null,
+  "subscription_exists": false,
+  "status": "environment_ipv6_unavailable",
+  "attempted": 0,
+  "passed": 0,
+  "retained_previous_subscription": false
+}
