@@ -1,0 +1,11 @@
+{
+  "observations": [
+    {
+      "id": "98a58c8e39ef561bf6a2142e",
+      "observed_at": "2026-12-30T12:24:33+00:00",
+      "result": "user_reported_unreachable",
+      "scope": "phone_user_report",
+      "verified_by_log": false
+    }
+  ]
+}

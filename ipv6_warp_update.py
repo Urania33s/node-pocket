@@ -19,7 +19,7 @@ import time
 
 from update import SOURCES, REGIONS, fetch, atomic, deduplicate_publication, summarize_quality
 from ipv6_update import candidates, valid_ipv6, MAX_PROBES, MAX_PER_REGION, WORKERS
-from probe import probe, outbound, rank_verified, relabel
+from probe import probe, outbound, rank_verified, relabel, reality_candidate
 from history import record, stability, summarize
 
 # These shards are advertised for public subscription use in the same existing
@@ -29,7 +29,18 @@ from history import record, stability, summarize
 EXPANDED = {f'au-catalog-{region}-{i:04d}': (
     region, f'https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/{region}/v2ray-base64-{i:04d}.txt')
     for region in REGIONS for i in range(1, (4 if region in ('US','JP') else 2))}
-WARP_SOURCES = {**SOURCES, **EXPANDED}
+# Prefer the provider's announced higher-quality stable shards, plus the
+# additional country shards that have a meaningful number of domain entries.
+STABLE_SOURCES = {f'au-stable-{i:04d}': (None,
+    f'https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/stable/v2ray-base64-{i:04d}.txt')
+    for i in (1,2,3)}
+ADDITIONAL = {f'au-catalog-{region}-{i:04d}': (region,
+    f'https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/{region}/v2ray-base64-{i:04d}.txt')
+    for region,i in (('JP',4),('US',7),('US',8))}
+WARP_SOURCES = {**STABLE_SOURCES, **SOURCES, **EXPANDED, **ADDITIONAL}
+FEEDBACK = pathlib.Path('ipv6-phone-feedback.json')
+MAX_MEDIAN_MS = 2000
+CONFIRM_DELAY_SECONDS = 12
 OUT = pathlib.Path('public')
 STATE = pathlib.Path('ipv6-warp-state.json')
 SUBSCRIPTION = OUT/'ipv6-warp-subscription.txt'
@@ -56,10 +67,68 @@ def warp_trace():
     except (OSError,ValueError,TypeError,UnicodeError,subprocess.SubprocessError):
         return None
 
+def recent_phone_failures():
+    """Only anonymous, user-reported observations; not a permanent ban."""
+    if not FEEDBACK.exists():return set()
+    now=dt.datetime.now(dt.timezone.utc)
+    found=set()
+    for item in json.loads(FEEDBACK.read_text(encoding='utf-8')).get('observations',[]):
+        try:
+            age=(now-dt.datetime.fromisoformat(item['observed_at'])).total_seconds()
+            if 0<=age<=48*3600 and item.get('result')=='user_reported_unreachable':
+                found.add(item['id'])
+        except (ValueError,TypeError,KeyError):continue
+    return found
+
+def prioritize_inputs(results, suppressed):
+    """Use REALITY on hosts that offer it; allow other protocols elsewhere."""
+    def host_of(n):
+        try:return outbound(n['uri'])['server'].lower()
+        except (ValueError,KeyError,TypeError,UnicodeError,AttributeError):return None
+    reality_hosts={host_of(n) for name,rows,error in results for n in rows
+                   if n['id'] not in suppressed and reality_candidate(n)}
+    reality_hosts.discard(None)
+    filtered=[]
+    for name,rows,error in results:
+        keep=[n for n in rows if n['id'] not in suppressed and
+              (host_of(n) not in reality_hosts or reality_candidate(n))]
+        filtered.append((name,keep,error))
+    return filtered
+
+def accepted_transport(verified,warp_ip):
+    return bool(verified and verified.get('endpoint_family')==6 and verified.get('exit_ip')!=warp_ip)
+
+def service_ok(result, name):
+    """Actual 2xx/3xx HTTP response; not proof of authenticated availability."""
+    code=result.get('services',{}).get(name,{}).get('http_code')
+    return type(code) is int and (200<=code<300 if name=='google' else 200<=code<400)
+
+def quality_reason(result):
+    if result.get('https_median_ms',float('inf'))>MAX_MEDIAN_MS:
+        return 'baseline_slow'
+    if not service_ok(result,'google'):
+        return 'google_no_successful_http'
+    if not any(service_ok(result,name) for name in ('chatgpt','gemini')):
+        return 'no_ai_successful_http'
+    return None
+
+def confirm_reason(first,second):
+    if first['exit_ip']!=second['exit_ip'] or first['region']!=second['region']:
+        return 'exit_changed'
+    reason=quality_reason(second)
+    if reason:return reason
+    if not any(service_ok(first,name) and service_ok(second,name) for name in ('chatgpt','gemini')):
+        return 'no_same_ai_service_twice'
+    return None
+
 def prepare(path):
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         results=list(pool.map(lambda item:fetch(*item),WARP_SOURCES.items()))
-    picked,discovery=candidates(results,previous(),int(time.time()//3600))
+    suppressed=recent_phone_failures()
+    preferred=prioritize_inputs(results,suppressed)
+    picked,discovery=candidates(preferred,previous(),int(time.time()//3600))
+    discovery.update(reality_candidates=sum(reality_candidate(n) for n,_ in picked),
+                     recently_reported_phone_failures=len(suppressed))
     data={'created_at':int(time.time()),'picked':picked,'discovery':discovery,
           'sources':{name:{'accepted':len(rows),'error':error} for name,rows,error in results}}
     path=pathlib.Path(path)
@@ -87,11 +156,11 @@ def verify(path):
     prev=previous()
     report=report_base(data,prev)
     if not picked:
-        report.update(status='no_eligible_ipv6_candidates',attempted=0,passed=0)
+        report.update(status='no_eligible_ipv6_candidates',attempted=0,passed=0,current_subscription_qualified=False)
         atomic(STATUS,json.dumps(report,indent=2));print(json.dumps(report));return 0
     warp_ip=warp_trace()
     if not warp_ip:
-        report.update(status='warp_ipv6_route_unavailable',attempted=0,passed=0)
+        report.update(status='warp_ipv6_route_unavailable',attempted=0,passed=0,current_subscription_qualified=False)
         atomic(STATUS,json.dumps(report,indent=2));print(json.dumps(report));return 0
     print('WARP_IPV6_TRACE=VERIFIED')
     binary=os.environ.get('SING_BOX') or shutil.which('sing-box')
@@ -109,26 +178,66 @@ def verify(path):
         report.update(status='warp_ipv6_route_lost',attempted=len(picked),passed=0,discarded_observations=True)
         atomic(STATUS,json.dumps(report,indent=2));print(json.dumps(report));return 0
     successful=[]; observations=[]; failures=collections.Counter()
-    for (node,address),(verified,error) in zip(picked,checked):
-        # The real outbound is pinned; skip an ambiguous result equal to the
-        # direct WARP egress to avoid mistaking the test tunnel for a node.
-        if verified and verified.get('endpoint_family')==6 and verified.get('exit_ip')!=warp_ip:
-            successful.append(verified)
-            observations.append({'id':node['id'],'result':'passed','udp_dns_ok':verified['udp_dns_ok'],
-                                 **{key:verified[key] for key in ('endpoint_family','exit_family','services')}})
+    rejected=collections.Counter()
+    first_passed=[]
+    observation_by_id={}
+    for pair,(verified,error) in zip(picked,checked):
+        node,address=pair
+        if accepted_transport(verified,warp_ip):
+            observation_by_id[node['id']]={'id':node['id'],'result':'passed','udp_dns_ok':verified['udp_dns_ok'],
+                                 **{key:verified[key] for key in ('endpoint_family','exit_family','services')}}
+            reason=quality_reason(verified)
+            if reason:
+                rejected[reason]+=1
+            else:
+                first_passed.append((pair,verified))
         else:
             result=error or 'unknown'
             failures[result]+=1
-            observations.append({'id':node['id'],'result':result,'udp_dns_ok':None})
+            observation_by_id[node['id']]={'id':node['id'],'result':result,'udp_dns_ok':None}
+    first_transport_passed=sum(v['result']=='passed' for v in observation_by_id.values())
+    if first_passed:
+        time.sleep(CONFIRM_DELAY_SECONDS)
+        with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
+            second_results=list(pool.map(lambda item:probe(item[0][0],binary,REGIONS,pinned_ipv6=item[0][1]),first_passed))
+        if not warp_trace():
+            report.update(status='warp_ipv6_route_lost',attempted=len(picked),passed=0,discarded_observations=True)
+            atomic(STATUS,json.dumps(report,indent=2));print(json.dumps(report));return 0
+        for ((node,address),first),(second,error) in zip(first_passed,second_results):
+            if not accepted_transport(second,warp_ip):
+                rejected['second_round_transport_failed']+=1
+                observation_by_id[node['id']]={'id':node['id'],'result':error or 'unknown','udp_dns_ok':None}
+                continue
+            reason=confirm_reason(first,second)
+            if reason:
+                rejected[reason]+=1
+                continue
+            # Keep the more conservative latency and the actual second round
+            # service results; attach both rounds to the candidate's diagnostics.
+            result={**second,'https_median_ms':max(first['https_median_ms'],second['https_median_ms']),
+                    'https_spread_ms':max(first['https_spread_ms'],second['https_spread_ms']),
+                    'udp_dns_ok':first['udp_dns_ok'] and second['udp_dns_ok'],
+                    'confirmation':{'rounds':2,'delay_seconds':CONFIRM_DELAY_SECONDS,
+                         'both_google_http_success':True,
+                         'both_ai_http_success':[name for name in ('chatgpt','gemini') if service_ok(first,name) and service_ok(second,name)]}}
+            successful.append(result)
+            observation_by_id[node['id']]={'id':node['id'],'result':'passed','udp_dns_ok':result['udp_dns_ok'],
+                                         **{key:result[key] for key in ('endpoint_family','exit_family','services')}}
+    observations=list(observation_by_id.values())
     history=record(prev.get('probe_history',{}),observations,HISTORY_SCOPE,report['checked_at'])
     for node in successful:
         node['stability']=stability(history,HISTORY_SCOPE,node['id'])
     current=rank_verified(successful,REGIONS,MAX_PER_REGION,report['checked_at'])
     current,audit=deduplicate_publication(current)
     selected=[n for region in REGIONS for n in current['regions'][region]['nodes']]
-    report.update(attempted=len(picked),passed=len(successful),failures=dict(failures),
+    report.update(attempted=len(picked),passed=len(successful),first_round_transport_passed=first_transport_passed,
+                  second_round_attempted=len(first_passed),quality_rejections=dict(rejected),failures=dict(failures),
                   quality=summarize_quality(successful,selected),deduplication=audit,
-                  history=summarize(history,HISTORY_SCOPE),status='published' if selected else 'no_verified_ipv6_nodes')
+                  history=summarize(history,HISTORY_SCOPE),status='published' if selected else 'no_qualified_ipv6_nodes',
+                  current_subscription_qualified=bool(selected),
+                  qualification={'max_https_median_ms':MAX_MEDIAN_MS,'required_rounds':2,'minimum_gap_seconds':CONFIRM_DELAY_SECONDS,
+                                 'google':'2xx in both rounds','ai':'same ChatGPT or Gemini 2xx/3xx in both rounds'},
+                  confirmations=[{'id':n['id'],**n['confirmation']} for n in selected])
     if selected:
         encoded=base64.b64encode(('\n'.join(relabel(n) for n in selected)+'\n').encode()).decode()
         atomic(SUBSCRIPTION,encoded+'\n')

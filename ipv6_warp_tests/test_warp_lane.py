@@ -12,6 +12,8 @@ import ipv6_warp_update as lane
 class TestWarpLane(unittest.TestCase):
     def test_expanded_catalog_whitelist(self):
         self.assertEqual(len(lane.EXPANDED),10)
+        self.assertEqual(len(lane.STABLE_SOURCES),3)
+        self.assertEqual(len(lane.ADDITIONAL),3)
         self.assertTrue(all('raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/' in url for region,url in lane.EXPANDED.values()))
     def test_warp_trace(self):
         for warp,ip,expected in [('off','2606:4700:4700::1111',None),('on','8.8.8.8',None),
@@ -64,13 +66,31 @@ class TestWarpLane(unittest.TestCase):
                 p.write_text(json.dumps({'created_at':int(time.time()),'picked':[[node,'2606:4700:4700::1111']], 'discovery':{},'sources':{}}))
                 verified={**node,'region':'JP','exit_ip':'8.8.8.8','endpoint_family':6,'exit_family':4,
                           'protocol':'vless','reality':False,'https_median_ms':123,'https_spread_ms':5,
-                          'udp_dns_ok':False,'services':{}}
-                with patch('ipv6_warp_update.warp_trace',return_value='2606:4700:4700::2222'),patch.dict(os.environ,{'SING_BOX':'fixture'}),patch('ipv6_warp_update.probe',return_value=(verified,None)) as probe:
+                          'udp_dns_ok':False,'services':{'google':{'http_code':204},'gemini':{'http_code':200}}}
+                with patch('ipv6_warp_update.warp_trace',return_value='2606:4700:4700::2222'),patch.dict(os.environ,{'SING_BOX':'fixture'}),patch('ipv6_warp_update.time.sleep'),patch('ipv6_warp_update.probe',return_value=(verified,None)) as probe:
                     self.assertEqual(lane.verify(p),0)
+                    self.assertEqual(probe.call_count,2)
                     self.assertEqual(probe.call_args.kwargs['pinned_ipv6'],'2606:4700:4700::1111')
                 import base64
                 self.assertIn('example.org',base64.b64decode(lane.SUBSCRIPTION.read_text()).decode())
                 self.assertEqual(json.loads(lane.STATUS.read_text())['status'],'published')
                 self.assertEqual(pathlib.Path('public/subscription.txt').read_text(),'main')
         finally:os.chdir(old)
+    def test_quality_gate(self):
+        base={'exit_ip':'8.8.8.8','region':'US','https_median_ms':100,
+              'services':{'google':{'http_code':204},'gemini':{'http_code':200}}}
+        self.assertIsNone(lane.quality_reason(base))
+        self.assertEqual(lane.quality_reason({**base,'https_median_ms':2583}),'baseline_slow')
+        self.assertEqual(lane.quality_reason({**base,'services':{'google':{'http_code':204},'chatgpt':{'http_code':403}}}),'no_ai_successful_http')
+        self.assertEqual(lane.confirm_reason(base,{**base,'exit_ip':'8.8.4.4'}),'exit_changed')
+        self.assertEqual(lane.confirm_reason(base,{**base,'services':{'google':{'http_code':204},'chatgpt':{'http_code':200}}}),'no_same_ai_service_twice')
+    def test_priority_and_phone_feedback(self):
+        a=parse('vless://a@example.org:443?security=reality&pbk=placeholder#JP')
+        b=parse('vless://b@example.org:443#JP')
+        other=parse('vless://c@other.example.org:443#JP')
+        rows=[('fixture',[a,b,other],None)]
+        # A REALITY config with a supported shape outranks alternate configurations.
+        self.assertEqual(len(lane.prioritize_inputs(rows,set())[0][1]),2)
+        result=lane.prioritize_inputs(rows,{a['id']})[0][1]
+        self.assertEqual({n['id'] for n in result},{b['id'],other['id']})
 if __name__=='__main__':unittest.main()
