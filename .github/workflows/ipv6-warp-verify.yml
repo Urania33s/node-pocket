@@ -7,10 +7,6 @@ on:
         type: boolean
         default: false
         required: true
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/ipv6-warp-verify.yml'
 permissions:
   contents: write
 concurrency:
@@ -18,9 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
-    if: >-
-      (github.event_name == 'workflow_dispatch' && inputs.accept_terms == true) ||
-      (github.event_name == 'push' && github.run_attempt == 1 && github.event.head_commit.message == 'Authorize one IPv6 proxy verification with WARP 2026-12-30')
+    if: inputs.accept_terms == true
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
