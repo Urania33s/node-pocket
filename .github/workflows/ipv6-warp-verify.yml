@@ -1,0 +1,123 @@
+name: Verify IPv6 proxy ingress via temporary WARP
+on:
+  workflow_dispatch:
+    inputs:
+      accept_terms:
+        description: 'I accept https://www.cloudflare.com/application/terms/ and authorize one temporary free WARP registration'
+        type: boolean
+        default: false
+        required: true
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/ipv6-warp-verify.yml'
+permissions:
+  contents: write
+concurrency:
+  group: node-pocket-update
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && inputs.accept_terms == true) ||
+      (github.event_name == 'push' && github.run_attempt == 1 && github.event.head_commit.message == 'Authorize one IPv6 proxy verification with WARP 2026-12-30')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test
+        run: |
+          python -m unittest discover -s tests -q
+          python -m unittest discover -s ipv6_warp_tests -q
+      - name: Discover bounded authorized candidates before WARP
+        id: discovery
+        run: |
+          set -euo pipefail
+          mkdir -m 700 "$RUNNER_TEMP/npwarp"
+          python ipv6_warp_update.py prepare "$RUNNER_TEMP/npwarp/candidates.json"
+          python - <<'PY'
+          import json,os,pathlib
+          data=json.loads((pathlib.Path(os.environ['RUNNER_TEMP'])/'npwarp/candidates.json').read_text())
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write(f"has_candidates={str(bool(data['picked'])).lower()}\n")
+          PY
+      - name: Install pinned sing-box
+        if: steps.discovery.outputs.has_candidates == 'true'
+        run: |
+          set -euo pipefail
+          version=1.14.10
+          asset="sing-box-${version}-linux-amd64.tar.gz"
+          echo "735c69efe07748af75f29ab5cb6c75b233980cc8591cb8439b037e2d1d1d00ef  /tmp/sing-box.tar.gz" > /tmp/sing-box.sha256
+          curl -fsSL --retry 2 "https://github.com/SagerNet/sing-box/releases/download/v${version}/${asset}" -o /tmp/sing-box.tar.gz
+          sha256sum -c /tmp/sing-box.sha256
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp
+          install -m 755 "/tmp/sing-box-${version}-linux-amd64/sing-box" "$RUNNER_TEMP/sing-box"
+          echo "SING_BOX=$RUNNER_TEMP/sing-box" >> "$GITHUB_ENV"
+      - name: Install official signed Cloudflare package
+        if: steps.discovery.outputs.has_candidates == 'true'
+        run: |
+          set -euo pipefail
+          curl --disable -fsSL --connect-timeout 10 --max-time 30 https://pkg.cloudflareclient.com/pubkey.gpg -o "$RUNNER_TEMP/cloudflare-key.gpg"
+          sudo gpg --batch --yes --dearmor --output /usr/share/keyrings/cloudflare-warp-archive-keyring.gpg "$RUNNER_TEMP/cloudflare-key.gpg"
+          echo "deb [signed-by=/usr/share/keyrings/cloudflare-warp-archive-keyring.gpg] https://pkg.cloudflareclient.com/ $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/cloudflare-client.list
+          sudo apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=15 update
+          sudo apt-get -o Acquire::Retries=1 -o Acquire::https::Timeout=15 install -y --no-install-recommends cloudflare-warp
+          sudo systemctl start warp-svc
+          warp-cli --version
+      - name: Verify prepared proxies over temporary IPv6 route
+        if: steps.discovery.outputs.has_candidates == 'true'
+        run: |
+          set -euo pipefail
+          cleanup() {
+            if timeout 15s warp-cli --accept-tos disconnect >/dev/null 2>&1; then echo "WARP_DISCONNECT=OK"; else echo "WARP_DISCONNECT=UNCONFIRMED"; fi
+            if timeout 15s warp-cli --accept-tos registration delete >/dev/null 2>&1; then echo "WARP_REGISTRATION_DELETE=OK"; else echo "WARP_REGISTRATION_DELETE=UNCONFIRMED"; fi
+          }
+          trap cleanup EXIT
+          timeout 25s warp-cli --accept-tos registration new
+          timeout 15s warp-cli --accept-tos connect
+          for i in 1 2 3 4 5; do
+            if python - <<'PY'
+          from ipv6_warp_update import warp_trace
+          raise SystemExit(0 if warp_trace() else 1)
+          PY
+            then break; fi
+            sleep 3
+          done
+          python ipv6_warp_update.py verify "$RUNNER_TEMP/npwarp/candidates.json"
+      - name: Record empty pool without WARP registration
+        if: steps.discovery.outputs.has_candidates == 'false'
+        run: python ipv6_warp_update.py verify "$RUNNER_TEMP/npwarp/candidates.json"
+      - name: Ensure temporary client is disconnected
+        if: always() && steps.discovery.outputs.has_candidates == 'true'
+        run: |
+          if command -v warp-cli >/dev/null; then
+            timeout 15s warp-cli --accept-tos disconnect >/dev/null 2>&1 || true
+            sudo systemctl stop warp-svc || true
+          fi
+          rm -rf "$RUNNER_TEMP/npwarp"
+      - name: Publish only independently verified WARP lane
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Refuse to publish through a still-active WARP tunnel.
+          curl --disable -4 --noproxy '*' -fsS --connect-timeout 5 --max-time 10 https://www.cloudflare.com/cdn-cgi/trace | grep -q '^warp=off$'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/ipv6-warp-status.json
+          if test -f public/ipv6-warp-subscription.txt; then git add public/ipv6-warp-subscription.txt; fi
+          if test -f ipv6-warp-state.json; then git add ipv6-warp-state.json; fi
+          git diff --cached --quiet || git commit -m 'Refresh WARP-verified IPv6 subscription'
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push
+      - name: Remove temporary candidate data
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/npwarp"
