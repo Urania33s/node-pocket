@@ -1,0 +1,82 @@
+name: One-time WARP IPv6 capability test
+on:
+  workflow_dispatch:
+    inputs:
+      accept_terms:
+        description: 'I accept https://www.cloudflare.com/application/terms/ and authorize one temporary free WARP registration'
+        type: boolean
+        default: false
+        required: true
+permissions: {}
+concurrency:
+  group: node-pocket-warp-capability
+  cancel-in-progress: false
+jobs:
+  trial:
+    # The user must explicitly authorize the temporary registration each time.
+    if: inputs.accept_terms == true
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - name: Baseline native IPv6 HTTPS
+        shell: bash
+        run: |
+          set -euo pipefail
+          if curl --disable -6 --noproxy '*' -fsS --connect-timeout 4 --max-time 8 -o /dev/null https://www.cloudflare.com/cdn-cgi/trace; then
+            echo "NATIVE_IPV6_HTTPS=PASS"
+          else
+            echo "NATIVE_IPV6_HTTPS=UNAVAILABLE"
+          fi
+      - name: Install official signed Cloudflare package
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --disable -fsSL --connect-timeout 10 --max-time 30 https://pkg.cloudflareclient.com/pubkey.gpg -o "$RUNNER_TEMP/cloudflare-key.gpg"
+          sudo gpg --batch --yes --dearmor --output /usr/share/keyrings/cloudflare-warp-archive-keyring.gpg "$RUNNER_TEMP/cloudflare-key.gpg"
+          echo "deb [signed-by=/usr/share/keyrings/cloudflare-warp-archive-keyring.gpg] https://pkg.cloudflareclient.com/ $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/cloudflare-client.list
+          sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 -o Acquire::https::Timeout=15 update
+          sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 -o Acquire::https::Timeout=15 install -y --no-install-recommends cloudflare-warp
+          sudo systemctl start warp-svc
+          warp-cli --version
+      - name: Register temporary client and verify route
+        shell: bash
+        run: |
+          set -euo pipefail
+          cleanup() {
+            timeout 15s warp-cli --accept-tos disconnect >/dev/null 2>&1 || true
+            timeout 15s warp-cli --accept-tos registration delete >/dev/null 2>&1 || true
+          }
+          trap cleanup EXIT
+          timeout 25s warp-cli --accept-tos registration new
+          timeout 15s warp-cli --accept-tos connect
+          for i in 1 2 3 4 5; do
+            if curl --disable -6 --noproxy '*' -fsS --connect-timeout 4 --max-time 8 https://www.cloudflare.com/cdn-cgi/trace -o "$RUNNER_TEMP/warp-trace.txt"; then
+              if python3 - "$RUNNER_TEMP/warp-trace.txt" <<'PY'
+          import ipaddress,sys,pathlib
+          data=dict(x.split('=',1) for x in pathlib.Path(sys.argv[1]).read_text().splitlines() if '=' in x)
+          ip=ipaddress.ip_address(data.get('ip',''))
+          good=ip.version==6 and ip.is_global and data.get('warp') in ('on','plus')
+          print('WARP_TRACE_VERIFIED='+('YES' if good else 'NO'))
+          raise SystemExit(0 if good else 1)
+          PY
+              then
+                code=$(curl --disable -6 --noproxy '*' -sS --connect-timeout 4 --max-time 8 -o /dev/null -w '%{http_code}' https://www.google.com/generate_204 || true)
+                echo "SECOND_IPV6_HTTPS_HTTP_CODE=$code"
+                echo "WARP_IPV6_ROUTE=PASS"
+                exit 0
+              fi
+            fi
+            sleep 3
+          done
+          echo "WARP_IPV6_ROUTE=FAIL"
+          timeout 10s warp-cli --accept-tos status || true
+          exit 1
+      - name: Always disconnect and delete temporary registration
+        if: always()
+        shell: bash
+        run: |
+          if command -v warp-cli >/dev/null; then
+            timeout 15s warp-cli --accept-tos disconnect >/dev/null 2>&1 || true
+            timeout 15s warp-cli --accept-tos registration delete >/dev/null 2>&1 || true
+          fi
+          rm -f "$RUNNER_TEMP/warp-trace.txt"
