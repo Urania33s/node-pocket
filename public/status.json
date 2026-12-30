@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T21:22:09+00:00",
+  "checked_at": "2026-12-30T02:00:08+00:00",
   "sources": {
     "au-US": {
       "accepted": 1188,
@@ -14,8 +14,8 @@
       "error": null
     },
     "au-JP": {
-      "accepted": 0,
-      "error": "feed_http_429"
+      "accepted": 106,
+      "error": null
     },
     "au-TW": {
       "accepted": 0,
@@ -31,24 +31,25 @@
     }
   },
   "probe": {
-    "attempted": 93,
-    "passed": 85,
+    "attempted": 116,
+    "passed": 105,
     "failures": {
-      "https_proxy_handshake": 3,
-      "https_tls_error": 1,
-      "exit_disagreement": 4
+      "https_proxy_handshake": 6,
+      "exit_disagreement": 3,
+      "https_timeout": 1,
+      "endpoint_dns_failed": 1
     }
   },
   "probe_history": {
     "scope": "github_actions",
-    "tracked_configurations": 568,
+    "tracked_configurations": 582,
     "latest_observation_counts": {
-      "passed": 452,
-      "https_tls_error": 3,
-      "exit_disagreement": 59,
+      "passed": 464,
       "https_proxy_handshake": 38,
-      "https_timeout": 13,
+      "exit_disagreement": 60,
       "endpoint_dns_failed": 2,
+      "https_timeout": 14,
+      "https_tls_error": 3,
       "https_certificate_error": 1
     },
     "recent_runs": [
@@ -154,6 +155,17 @@
           "https_tls_error": 1,
           "exit_disagreement": 4
         }
+      },
+      {
+        "at": "2026-12-30T02:00:08+00:00",
+        "attempted": 116,
+        "passed": 105,
+        "failures": {
+          "https_proxy_handshake": 6,
+          "exit_disagreement": 3,
+          "https_timeout": 1,
+          "endpoint_dns_failed": 1
+        }
       }
     ],
     "retention_days": 7,
@@ -162,8 +174,8 @@
   },
   "deduplication": {
     "version": 1,
-    "input_count": 41,
-    "retained_count": 41,
+    "input_count": 49,
+    "retained_count": 49,
     "duplicates_removed": 0
   },
   "regions": {
@@ -180,8 +192,8 @@
       "udp_dns_ok": 10
     },
     "JP": {
-      "count": 1,
-      "udp_dns_ok": 0
+      "count": 9,
+      "udp_dns_ok": 9
     },
     "TW": {
       "count": 0,

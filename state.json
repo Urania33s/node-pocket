@@ -12,8 +12,83 @@
           ],
           "rank": 832,
           "exit_ip": "38.68.134.232",
+          "https_median_ms": 108,
+          "https_spread_ms": 12,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "cf6818b0cef1742630c7a240",
+          "region": "US",
+          "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xMTQiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy0yMjA0NjM1MDI1Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "173.232.182.114",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 700,
+          "exit_ip": "64.83.79.114",
+          "https_median_ms": 138,
+          "https_spread_ms": 35,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "2a88f0e9b180b99290c75f11",
+          "region": "US",
+          "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi42OSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoicmF3IiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoidm1lc3MtMjIwMjY3NjQ5MCIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+          "host": "173.232.182.69",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 688,
+          "exit_ip": "64.83.79.69",
+          "https_median_ms": 138,
+          "https_spread_ms": 166,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "502187d8cb2e145e30ba8029",
+          "region": "US",
+          "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xNSIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJyYXciLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy0yMjI3MzM5OTcwIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "173.232.182.15",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 697,
+          "exit_ip": "64.83.79.15",
           "https_median_ms": 151,
-          "https_spread_ms": 162,
+          "https_spread_ms": 145,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "8ca2b7936b8a89a21f815c96",
+          "region": "US",
+          "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi4xNDEiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLTIxOTI0MDA1OTEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "host": "173.232.182.141",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 691,
+          "exit_ip": "64.83.79.141",
+          "https_median_ms": 154,
+          "https_spread_ms": 160,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "830734d55e76669a9d25fa1c",
+          "region": "US",
+          "uri": "vmess://eyJhZGQiOiIxNzMuMjMyLjE4Mi44OSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMjExNzU3MTc0Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "173.232.182.89",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 692,
+          "exit_ip": "64.83.79.87",
+          "https_median_ms": 143,
+          "https_spread_ms": 188,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -27,113 +102,8 @@
           ],
           "rank": 619,
           "exit_ip": "64.83.79.51",
-          "https_median_ms": 185,
-          "https_spread_ms": 167,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "bc58b8281cc1d21f65a37ead",
-          "region": "US",
-          "uri": "vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjowLCJob3N0IjoiODQuMTcuNDEuMiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTgwMDAiLCJwcyI6InZtZXNzLTE4NzE3NTM5ODIiLCJzbmkiOiI4NC4xNy40MS4yIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
-          "host": "84.17.41.2",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 607,
-          "exit_ip": "84.17.41.2",
-          "https_median_ms": 240,
-          "https_spread_ms": 205,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "5d3bd20f8e1f086bc7ebc80e",
-          "region": "US",
-          "uri": "vmess://eyJhZGQiOiI3Ni45LjEwOS4xNyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTc3MzE0NjUzIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "76.9.109.17",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 622,
-          "exit_ip": "74.115.0.15",
-          "https_median_ms": 255,
-          "https_spread_ms": 188,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "5795e3c80b17f65bb4b05de9",
-          "region": "US",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.194.43:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2193746912",
-          "host": "176.126.194.43",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 366,
-          "exit_ip": "176.126.193.42",
-          "https_median_ms": 286,
-          "https_spread_ms": 174,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "e0b630b328bd10d80b7d7ec9",
-          "region": "US",
-          "uri": "vmess://eyJhZGQiOiI3OS4xMTAuNTMuNDIiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIyMTU5NTMyODAiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "79.110.53.42",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 628,
-          "exit_ip": "79.110.53.42",
-          "https_median_ms": 279,
-          "https_spread_ms": 197,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "896ef9b8e624cc39a4ccbbbe",
-          "region": "US",
-          "uri": "vmess://eyJhZGQiOiI4Mi4xMDIuMzEuMjAyIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIyMjY3MTQ4NDEiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "82.102.31.202",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 627,
-          "exit_ip": "82.102.31.202",
-          "https_median_ms": 277,
-          "https_spread_ms": 208,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "b161bbd0bb21f173dcd89c67",
-          "region": "US",
-          "uri": "vmess://eyJhZGQiOiI0NS40My4yMDYuMzUiLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTcyNzA3MjA3Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "45.43.206.35",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 626,
-          "exit_ip": "104.166.69.33",
-          "https_median_ms": 292,
-          "https_spread_ms": 178,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "0c13f19ef0c7c629eca9a016",
-          "region": "US",
-          "uri": "vmess://eyJhZGQiOiI0NS40My4xOTIuMjQiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6InZtZXNzLTIxODgzMzc1MjMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "45.43.192.24",
-          "sources": [
-            "au-US"
-          ],
-          "rank": 605,
-          "exit_ip": "45.43.205.24",
-          "https_median_ms": 289,
-          "https_spread_ms": 213,
+          "https_median_ms": 164,
+          "https_spread_ms": 155,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -147,16 +117,61 @@
           ],
           "rank": 618,
           "exit_ip": "104.166.69.150",
-          "https_median_ms": 299,
-          "https_spread_ms": 199,
+          "https_median_ms": 229,
+          "https_spread_ms": 33,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "e62c95bba011a91f8d219724",
+          "region": "US",
+          "uri": "vmess://eyJhZGQiOiI3Ni45LjEwOS42IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy0yMTg1NTg0NDQ3Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "76.9.109.6",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 689,
+          "exit_ip": "74.115.0.6",
+          "https_median_ms": 151,
+          "https_spread_ms": 200,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "29786ae6ca13e0717557dbe1",
+          "region": "US",
+          "uri": "vmess://eyJhZGQiOiI4Mi4xMDIuMzEuMjAyIiwiYWlkIjowLCJob3N0IjoieG1maGxweS5jb20iLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoidm1lc3MtMjIxMjY3NDg0MCIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+          "host": "82.102.31.202",
+          "sources": [
+            "au-US"
+          ],
+          "rank": 698,
+          "exit_ip": "82.102.31.202",
+          "https_median_ms": 247,
+          "https_spread_ms": 12,
           "https_samples": 3,
           "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-29T21:22:09+00:00"
+      "last_good": "2026-12-30T02:00:08+00:00"
     },
     "CA": {
       "nodes": [
+        {
+          "id": "3d869efc8bd7eee86fa28851",
+          "region": "CA",
+          "uri": "vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjE4MDAwIiwicHMiOiJ2bWVzcy0xODMyNDY1NDA2Iiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9",
+          "host": "134.195.196.211",
+          "sources": [
+            "au-CA"
+          ],
+          "rank": 58,
+          "exit_ip": "134.195.196.211",
+          "https_median_ms": 66,
+          "https_spread_ms": 15,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
         {
           "id": "1caf94352971a77896fce270",
           "region": "CA",
@@ -167,128 +182,53 @@
           ],
           "rank": 20,
           "exit_ip": "23.162.200.198",
-          "https_median_ms": 100,
-          "https_spread_ms": 12,
+          "https_median_ms": 74,
+          "https_spread_ms": 10,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "003b0bd371bd0c08a234c1d2",
+          "id": "62bb81d544c2db890956f4e1",
           "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6InZtZXNzLTE4NDIxMjI0NzgiLCJzbmkiOiIxMzQuMTk1LjE5Ni4yMTEiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "134.195.196.211",
-          "sources": [
-            "au-CA"
-          ],
-          "rank": 21,
-          "exit_ip": "134.195.196.211",
-          "https_median_ms": 104,
-          "https_spread_ms": 17,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "67b9d24104dfa2001ef3ae70",
-          "region": "CA",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.115:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2186032730",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.115:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2183620481",
           "host": "178.93.212.115",
           "sources": [
             "au-CA"
           ],
-          "rank": 39,
+          "rank": 55,
           "exit_ip": "198.1.233.114",
-          "https_median_ms": 119,
-          "https_spread_ms": 13,
+          "https_median_ms": 85,
+          "https_spread_ms": 10,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "abcbe7178c695b275564bcbb",
+          "id": "e375fe9d4811de9e94ea119b",
           "region": "CA",
-          "uri": "vmess://eyJhZGQiOiIxNzguOTMuMjEyLjIyNCIsImFpZCI6MCwiaG9zdCI6InhtZmhscHkuY29tIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIxNzAyNDA5OTIiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "178.93.212.224",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.142:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2180531835",
+          "host": "178.93.212.142",
           "sources": [
             "au-CA"
           ],
-          "rank": 33,
-          "exit_ip": "198.1.233.222",
-          "https_median_ms": 125,
-          "https_spread_ms": 39,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "726eadb2ac6013e565116fe1",
-          "region": "CA",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.144:19999#shadowsocks-2176857901",
-          "host": "178.93.212.144",
-          "sources": [
-            "au-CA"
-          ],
-          "rank": 37,
+          "rank": 53,
           "exit_ip": "198.1.233.141",
-          "https_median_ms": 96,
-          "https_spread_ms": 130,
+          "https_median_ms": 90,
+          "https_spread_ms": 6,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "40929d0311b684b900bf4c1c",
+          "id": "a8b751afe36508904c50ce0c",
           "region": "CA",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.126:19999#shadowsocks-2185170207",
-          "host": "178.93.212.126",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.106:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2205909541",
+          "host": "178.93.212.106",
           "sources": [
             "au-CA"
           ],
-          "rank": 8,
-          "exit_ip": "198.1.233.123",
-          "https_median_ms": 94,
-          "https_spread_ms": 149,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "77130c7f956fce613906836a",
-          "region": "CA",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.63:19999#shadowsocks-2207506580",
-          "host": "178.93.212.63",
-          "sources": [
-            "au-CA"
-          ],
-          "rank": 0,
-          "exit_ip": "198.1.233.60",
-          "https_median_ms": 96,
-          "https_spread_ms": 151,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "bbb2a4c70eb098778cd8c292",
-          "region": "CA",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.9:19999#shadowsocks-2208013758",
-          "host": "178.93.212.9",
-          "sources": [
-            "au-CA"
-          ],
-          "rank": 34,
-          "exit_ip": "198.1.233.6",
-          "https_median_ms": 108,
-          "https_spread_ms": 151,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "c8b1c38b3ab843c4b212d9a4",
-          "region": "CA",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.162:19999#shadowsocks-2175423710",
-          "host": "178.93.212.162",
-          "sources": [
-            "au-CA"
-          ],
-          "rank": 36,
-          "exit_ip": "198.1.233.159",
-          "https_median_ms": 99,
-          "https_spread_ms": 170,
+          "rank": 52,
+          "exit_ip": "198.1.233.105",
+          "https_median_ms": 87,
+          "https_spread_ms": 26,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -302,46 +242,76 @@
           ],
           "rank": 6,
           "exit_ip": "198.1.233.204",
-          "https_median_ms": 106,
-          "https_spread_ms": 163,
+          "https_median_ms": 71,
+          "https_spread_ms": 129,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "c8b1c38b3ab843c4b212d9a4",
+          "region": "CA",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.162:19999#shadowsocks-2175423710",
+          "host": "178.93.212.162",
+          "sources": [
+            "au-CA"
+          ],
+          "rank": 36,
+          "exit_ip": "198.1.233.159",
+          "https_median_ms": 74,
+          "https_spread_ms": 125,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "bbb2a4c70eb098778cd8c292",
+          "region": "CA",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.9:19999#shadowsocks-2208013758",
+          "host": "178.93.212.9",
+          "sources": [
+            "au-CA"
+          ],
+          "rank": 34,
+          "exit_ip": "198.1.233.6",
+          "https_median_ms": 69,
+          "https_spread_ms": 141,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "bc01de6aa27e885dee2b7475",
+          "region": "CA",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.232:52014?flow=xtls-rprx-vision&fp=chrome&host=cloudflare.com&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2197597093",
+          "host": "178.93.212.232",
+          "sources": [
+            "au-CA"
+          ],
+          "rank": 47,
+          "exit_ip": "198.1.233.231",
+          "https_median_ms": 81,
+          "https_spread_ms": 131,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "40929d0311b684b900bf4c1c",
+          "region": "CA",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.126:19999#shadowsocks-2185170207",
+          "host": "178.93.212.126",
+          "sources": [
+            "au-CA"
+          ],
+          "rank": 8,
+          "exit_ip": "198.1.233.123",
+          "https_median_ms": 84,
+          "https_spread_ms": 136,
           "https_samples": 3,
           "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-29T21:22:09+00:00"
+      "last_good": "2026-12-30T02:00:08+00:00"
     },
     "SG": {
       "nodes": [
-        {
-          "id": "e9ae07802141eebd6cb0dc3c",
-          "region": "SG",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.124.168.18:19999#shadowsocks-2222758031",
-          "host": "91.124.168.18",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 8,
-          "exit_ip": "91.124.168.142",
-          "https_median_ms": 680,
-          "https_spread_ms": 195,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "54a0afba0139517913f54c29",
-          "region": "SG",
-          "uri": "vmess://eyJhZGQiOiIxNDkuODguMjMuMjAyIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxODAwMCIsInBzIjoidm1lc3MtMTgzMjQ2NTQwMiIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
-          "host": "149.88.23.202",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 248,
-          "exit_ip": "149.88.23.202",
-          "https_median_ms": 689,
-          "https_spread_ms": 182,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
         {
           "id": "99220a7289e62641220b01ca",
           "region": "SG",
@@ -352,23 +322,8 @@
           ],
           "rank": 305,
           "exit_ip": "149.88.23.207",
-          "https_median_ms": 684,
-          "https_spread_ms": 203,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "be79f0b27416edeb2c2b20ec",
-          "region": "SG",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.124.168.9:19999#shadowsocks-2222709965",
-          "host": "91.124.168.9",
-          "sources": [
-            "au-SG"
-          ],
-          "rank": 3,
-          "exit_ip": "91.124.168.133",
-          "https_median_ms": 681,
-          "https_spread_ms": 208,
+          "https_median_ms": 650,
+          "https_spread_ms": 20,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -382,68 +337,68 @@
           ],
           "rank": 5,
           "exit_ip": "158.173.143.6",
-          "https_median_ms": 678,
-          "https_spread_ms": 220,
+          "https_median_ms": 641,
+          "https_spread_ms": 196,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "044252acc236d12da0a1150d",
+          "id": "be79f0b27416edeb2c2b20ec",
           "region": "SG",
-          "uri": "vmess://eyJhZGQiOiIxNTguMTczLjE0Mi4yMDgiLCJhaWQiOjAsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTg0NzgzMjk1Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
-          "host": "158.173.142.208",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.124.168.9:19999#shadowsocks-2222709965",
+          "host": "91.124.168.9",
           "sources": [
             "au-SG"
           ],
-          "rank": 312,
-          "exit_ip": "158.173.143.206",
-          "https_median_ms": 908,
-          "https_spread_ms": 8,
+          "rank": 3,
+          "exit_ip": "91.124.168.133",
+          "https_median_ms": 644,
+          "https_spread_ms": 193,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "85ed007469db98e578f9b2f0",
+          "id": "e9ae07802141eebd6cb0dc3c",
           "region": "SG",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.79:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2207879821",
-          "host": "178.83.114.79",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.124.168.18:19999#shadowsocks-2222758031",
+          "host": "91.124.168.18",
           "sources": [
             "au-SG"
           ],
-          "rank": 44,
-          "exit_ip": "178.93.171.78",
-          "https_median_ms": 908,
-          "https_spread_ms": 14,
+          "rank": 8,
+          "exit_ip": "91.124.168.142",
+          "https_median_ms": 641,
+          "https_spread_ms": 218,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "9d36e4ef5ba2d39021922446",
+          "id": "54a0afba0139517913f54c29",
           "region": "SG",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2089667516",
-          "host": "149.88.106.72",
+          "uri": "vmess://eyJhZGQiOiIxNDkuODguMjMuMjAyIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBvcnQiOiIxODAwMCIsInBzIjoidm1lc3MtMTgzMjQ2NTQwMiIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "host": "149.88.23.202",
           "sources": [
             "au-SG"
           ],
-          "rank": 49,
-          "exit_ip": "149.88.106.72",
-          "https_median_ms": 914,
-          "https_spread_ms": 13,
+          "rank": 248,
+          "exit_ip": "149.88.23.202",
+          "https_median_ms": 717,
+          "https_spread_ms": 207,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "b76f632a6eee92d2db95907c",
+          "id": "e09c3928b4d6823aa3695da0",
           "region": "SG",
-          "uri": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#vless-2118148539",
-          "host": "66.90.116.78",
+          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjYwIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiJ2bWVzcy0yMTcwNDg2MjgwIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "178.83.114.60",
           "sources": [
             "au-SG"
           ],
-          "rank": 52,
-          "exit_ip": "66.90.116.78",
-          "https_median_ms": 955,
-          "https_spread_ms": 25,
+          "rank": 123,
+          "exit_ip": "178.93.171.60",
+          "https_median_ms": 863,
+          "https_spread_ms": 10,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -457,33 +412,198 @@
           ],
           "rank": 46,
           "exit_ip": "178.93.171.33",
-          "https_median_ms": 911,
-          "https_spread_ms": 188,
+          "https_median_ms": 851,
+          "https_spread_ms": 204,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "85ed007469db98e578f9b2f0",
+          "region": "SG",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.79:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2207879821",
+          "host": "178.83.114.79",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 44,
+          "exit_ip": "178.93.171.78",
+          "https_median_ms": 855,
+          "https_spread_ms": 197,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "71a93207bed5c0dba50c7ed3",
+          "region": "SG",
+          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjExNiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoicmF3IiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTcwMzY4MDc4Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "178.83.114.116",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 121,
+          "exit_ip": "178.93.171.114",
+          "https_median_ms": 861,
+          "https_spread_ms": 186,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "e49d07d958cb338179e1cc09",
+          "region": "SG",
+          "uri": "vmess://eyJhZGQiOiIxNzguODMuMTE0LjEwNyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTcwMDY0NzA0Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "178.83.114.107",
+          "sources": [
+            "au-SG"
+          ],
+          "rank": 125,
+          "exit_ip": "178.93.171.105",
+          "https_median_ms": 854,
+          "https_spread_ms": 202,
           "https_samples": 3,
           "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-29T21:22:09+00:00"
+      "last_good": "2026-12-30T02:00:08+00:00"
     },
     "JP": {
       "nodes": [
         {
-          "id": "3ddbfedd1d4d792c97137610",
+          "id": "35c9fbcf7fe2738306829369",
           "region": "JP",
-          "uri": "vless://bbeb1d86-f4a6-46c3-adcb-e67290d95ad7@node1.565651.xyz:2053?type=tcp&security=reality&sni=www.cloudflare.com&flow=xtls-rprx-vision&pbk=zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM&sid=4cec9735d61bb53e&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20VLESS%20%7C%20001",
-          "host": "node1.565651.xyz",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.103.207:19999#shadowsocks-2205943000",
+          "host": "149.88.103.207",
           "sources": [
-            "free-nodes"
+            "au-JP"
+          ],
+          "rank": 1,
+          "exit_ip": "149.88.103.207",
+          "https_median_ms": 458,
+          "https_spread_ms": 282,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "660ba35ae314fd67537a07eb",
+          "region": "JP",
+          "uri": "vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#vless-2076631912",
+          "host": "158.101.151.157",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 16,
+          "exit_ip": "158.101.151.157",
+          "https_median_ms": 612,
+          "https_spread_ms": 14,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "d9c6d1e59dff91eecd6c855a",
+          "region": "JP",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.148.9:19999#shadowsocks-2213886448",
+          "host": "82.47.148.9",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 2,
+          "exit_ip": "82.47.148.133",
+          "https_median_ms": 538,
+          "https_spread_ms": 258,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "00290a767bd9d6f192e0a011",
+          "region": "JP",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.148.18:19999#shadowsocks-2212404475",
+          "host": "82.47.148.18",
+          "sources": [
+            "au-JP"
           ],
           "rank": 0,
-          "exit_ip": "129.225.216.246",
-          "https_median_ms": 1984,
-          "https_spread_ms": 2234,
+          "exit_ip": "82.47.148.142",
+          "https_median_ms": 515,
+          "https_spread_ms": 308,
           "https_samples": 3,
-          "udp_dns_ok": false
+          "udp_dns_ok": true
+        },
+        {
+          "id": "414a39639455706c8f978607",
+          "region": "JP",
+          "uri": "vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=random&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#vless-2133240738",
+          "host": "103.137.215.121",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 5,
+          "exit_ip": "103.137.215.121",
+          "https_median_ms": 660,
+          "https_spread_ms": 24,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "77060662636d260f36706201",
+          "region": "JP",
+          "uri": "vless://aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6@38.207.136.179:443?flow=xtls-rprx-vision&fp=safari&pbk=qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co&security=reality&sid=e60808a5876b245d&sni=www.apple.com&type=raw#vless-2116347081",
+          "host": "38.207.136.179",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 8,
+          "exit_ip": "38.207.136.179",
+          "https_median_ms": 617,
+          "https_spread_ms": 120,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "32228adf0277cd7d381a8211",
+          "region": "JP",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.25:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2179880793",
+          "host": "82.47.148.25",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 11,
+          "exit_ip": "82.47.148.151",
+          "https_median_ms": 683,
+          "https_spread_ms": 37,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "6b397942e7eafb5de333313c",
+          "region": "JP",
+          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.148.34:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2194715703",
+          "host": "82.47.148.34",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 18,
+          "exit_ip": "82.47.148.160",
+          "https_median_ms": 703,
+          "https_spread_ms": 30,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "3ea278cef3b9a95162a7679f",
+          "region": "JP",
+          "uri": "vmess://eyJhZGQiOiIxNjMuOC40NC4xNyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMTgxOTc0NTMyIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "163.8.44.17",
+          "sources": [
+            "au-JP"
+          ],
+          "rank": 103,
+          "exit_ip": "163.8.44.141",
+          "https_median_ms": 716,
+          "https_spread_ms": 255,
+          "https_samples": 3,
+          "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-29T21:22:09+00:00"
+      "last_good": "2026-12-30T02:00:08+00:00"
     },
     "TW": {
       "nodes": [],
@@ -491,21 +611,6 @@
     },
     "KR": {
       "nodes": [
-        {
-          "id": "a825707982fa8653c875f0b5",
-          "region": "KR",
-          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.247.239.153:19999#shadowsocks-2233462664",
-          "host": "158.247.239.153",
-          "sources": [
-            "au-KR"
-          ],
-          "rank": 22,
-          "exit_ip": "158.247.239.153",
-          "https_median_ms": 556,
-          "https_spread_ms": 15,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
         {
           "id": "9e31e89c04d04da16aac34be",
           "region": "KR",
@@ -516,8 +621,23 @@
           ],
           "rank": 0,
           "exit_ip": "141.164.37.134",
-          "https_median_ms": 558,
-          "https_spread_ms": 12,
+          "https_median_ms": 523,
+          "https_spread_ms": 20,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "a825707982fa8653c875f0b5",
+          "region": "KR",
+          "uri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.247.239.153:19999#shadowsocks-2233462664",
+          "host": "158.247.239.153",
+          "sources": [
+            "au-KR"
+          ],
+          "rank": 22,
+          "exit_ip": "158.247.239.153",
+          "https_median_ms": 520,
+          "https_spread_ms": 246,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -531,53 +651,38 @@
           ],
           "rank": 1,
           "exit_ip": "141.164.54.56",
-          "https_median_ms": 566,
-          "https_spread_ms": 6,
+          "https_median_ms": 526,
+          "https_spread_ms": 270,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "7a9af6343ff0fc53e06b6f1c",
+          "id": "9430c2364404da2d91e072ad",
           "region": "KR",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.247.218.240:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2207879645",
-          "host": "158.247.218.240",
+          "uri": "vmess://eyJhZGQiOiIxNTguMjQ3LjIzMy44NSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJ2bWVzcy0yMjE0Mzg5MzI3Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=",
+          "host": "158.247.233.85",
           "sources": [
             "au-KR"
           ],
-          "rank": 23,
-          "exit_ip": "158.247.218.240",
-          "https_median_ms": 748,
-          "https_spread_ms": 6,
-          "https_samples": 3,
-          "udp_dns_ok": true
-        },
-        {
-          "id": "fecb74adc336484b56e64058",
-          "region": "KR",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.176.226.66:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2207880600",
-          "host": "64.176.226.66",
-          "sources": [
-            "au-KR"
-          ],
-          "rank": 3,
-          "exit_ip": "64.176.226.66",
-          "https_median_ms": 747,
+          "rank": 17,
+          "exit_ip": "158.247.233.85",
+          "https_median_ms": 694,
           "https_spread_ms": 10,
           "https_samples": 3,
           "udp_dns_ok": true
         },
         {
-          "id": "7d47f54f528f5e4217a40d5d",
+          "id": "ce834bfb1cb7ef87152f5e46",
           "region": "KR",
-          "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.247.233.85:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#vless-2231783445",
-          "host": "158.247.233.85",
+          "uri": "vmess://eyJhZGQiOiI2NC4xNzYuMjI2LjY2IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6InZtZXNzLTIyMzM0ODY1MzUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==",
+          "host": "64.176.226.66",
           "sources": [
             "au-KR"
           ],
-          "rank": 12,
-          "exit_ip": "158.247.233.85",
-          "https_median_ms": 751,
-          "https_spread_ms": 17,
+          "rank": 18,
+          "exit_ip": "64.176.226.66",
+          "https_median_ms": 694,
+          "https_spread_ms": 14,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -591,8 +696,8 @@
           ],
           "rank": 20,
           "exit_ip": "140.238.2.81",
-          "https_median_ms": 747,
-          "https_spread_ms": 29,
+          "https_median_ms": 693,
+          "https_spread_ms": 247,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -606,8 +711,8 @@
           ],
           "rank": 19,
           "exit_ip": "129.154.61.196",
-          "https_median_ms": 635,
-          "https_spread_ms": 268,
+          "https_median_ms": 678,
+          "https_spread_ms": 285,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -621,8 +726,8 @@
           ],
           "rank": 5,
           "exit_ip": "141.164.34.105",
-          "https_median_ms": 757,
-          "https_spread_ms": 242,
+          "https_median_ms": 692,
+          "https_spread_ms": 263,
           "https_samples": 3,
           "udp_dns_ok": true
         },
@@ -636,62 +741,85 @@
           ],
           "rank": 13,
           "exit_ip": "2401:c080:1c02:c34:5400:4ff:fe40:799d",
-          "https_median_ms": 754,
-          "https_spread_ms": 264,
+          "https_median_ms": 692,
+          "https_spread_ms": 262,
+          "https_samples": 3,
+          "udp_dns_ok": true
+        },
+        {
+          "id": "da4290742cc7bcf9b5d1a5f8",
+          "region": "KR",
+          "uri": "vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?fp=chrome&host=152.69.226.63&path=%2F&security=none&type=ws#vless-2150513212",
+          "host": "152.69.226.63",
+          "sources": [
+            "au-KR"
+          ],
+          "rank": 11,
+          "exit_ip": "152.69.226.63",
+          "https_median_ms": 803,
+          "https_spread_ms": 43,
           "https_samples": 3,
           "udp_dns_ok": true
         }
       ],
-      "last_good": "2026-12-29T21:22:09+00:00"
+      "last_good": "2026-12-30T02:00:08+00:00"
     }
   },
   "deduplication": {
     "version": 1,
-    "input_count": 41,
-    "retained_count": 41,
+    "input_count": 49,
+    "retained_count": 49,
     "duplicates_removed": 0,
     "fingerprints": [
+      "00290a767bd9d6f192e0a011b5cf5cdf7590caeff30e22cb2e522c9e515f4dc9",
       "02350c359e3a2113907ca2dfd7e03000093edc8d9aa957d9c040ee1d6c0626d5",
-      "18d120bd918f9301c3d9260f8e6c92f1fdece5b43b894fbfcc05cdd6e6cdcd55",
-      "24d2c1e2f8defba7ff176714c7a89108515ccdf82dcf5d0baa4a33ffdc1a3e98",
+      "0e34298caaccd88ce4a184f73b3225e29654bd5b6c3c0b6f6efa0a55b04750e8",
+      "0f9d75b5f541aa0265f1ccb4cede3257ef152bdbdd5783845822dfb557c6120e",
+      "123a88c5522c2c46c034f701fd40e0ba5bb0224da523891609ef62f905081727",
+      "2cc4fe20520775e234332b2748c1f833ea9a23babbdf44e0794729e85b963ca8",
       "2ce5c8a0dc44b7058d08c1191a4e6bf37c7681c34d0a302517b9c6b53426e3ed",
+      "32228adf0277cd7d381a821101daf4e0f615327c1eb297ae1ffb19a1b1dc3346",
+      "35c9fbcf7fe2738306829369127f1dbb2c70d946a92786b36e6420d2c398998f",
       "40929d0311b684b900bf4c1cea3c08a8ce78983f2a644bf231b06ce62a1c99b9",
+      "414a39639455706c8f9786077db6a5ba6715c211888910288139e2e0408e9248",
       "4231a9ec70df2cfc4f428e0d4b5e2261ced61abcfbe689828e5801a2f1c2f216",
-      "5795e3c80b17f65bb4b05de9c2c27f5fa8c696a69d22291c2312d8412806d4ff",
+      "449668627c20c453497fa1bcb0905afa98c92512cf92f527efda44464d09ae0a",
+      "4d42d38c9f7026b05554afe0fd4457edbc745906183221dc88facfdde10c7a01",
+      "523a12336884cec00bf8ad49c5cd61759a76f84c44166af8d45ddd1340440ce5",
+      "6114349b7440db22b9929e7ce1347b669705fc7f62252dda304a92e88e78c01c",
+      "62bb81d544c2db890956f4e12e4f00c404176324475c0384d6eda334927758b4",
+      "642fe31eccd7375e5574e15809ccbbd90e7a276142668ac683e24584a1f3d6b1",
       "646c0085fd58babbf4294e0500bcd471b8f7b293e95c72774ed8b7c2afdd1313",
-      "6761a1840187b960639ca754cdb9a4e744b76096c6a8af1451bb0017958d7811",
-      "67b9d24104dfa2001ef3ae70ab95545f67d99c8135340f750912ee590cd5f733",
-      "689542bd12aaccea0b2f8fe2395c2c53499372a16dcba19378f6c67b2d2443a6",
+      "660ba35ae314fd67537a07eba65b728841b3cd0bda76d97d96c9bf4f70d37201",
+      "6b397942e7eafb5de333313cf2f57a65ecedfb9e98fd5a8ceafe7c03bd2d8cbf",
       "6fef3a79f8b40e2cad7a6a2b2ae5d613e4502d3d90b306ebec7f14e2402df3e4",
-      "726eadb2ac6013e565116fe186c4232d1b42880bf14c9e0dc8cf108620c92750",
       "7313aec4ea9a6eebeb6df3125e2b66e7c847b1640c495ac133ab1d4bfa65e332",
-      "77130c7f956fce613906836a1bd84aa9118e5f9d90d0ebe65d3bd2a7cab62799",
-      "7a9af6343ff0fc53e06b6f1ce833de28a928acbb67fe858659ca8b99683d3cfd",
-      "7d47f54f528f5e4217a40d5d0235c5fe09031c9e8eccbd783e9a0fc7f0f89946",
+      "77060662636d260f3670620169a01a8983370406900b7d69eaad686cace20ed8",
+      "832c6cc0eedd23c74f0d18c9ba0d6bee3727d04353b5614a2c9428acf9ac30d9",
       "85ed007469db98e578f9b2f07889f95d84716aa23ea147a37a6795325101dd4e",
       "8cbf8980190ae6dff9863b7faf6f135a6b8efdfa6a377626e80d6db988d4e002",
       "99e44e2e37f323d50c635857f5d574a9e2796ba60877e535064b8d5cf50bf7da",
-      "9b6e618413fd1a8e8fbfd42bc37d45252122bf7e74ff621e0ca53ff4181abf44",
-      "9d36e4ef5ba2d390219224463256311d8c52afc4823994a52551ae307b7b2e5a",
       "9dfbba34c80d2fc24519c9b8e9efc898b7e4d67c5907ac73ef2c6d4698ef8b4a",
       "9e31e89c04d04da16aac34bee79a46be05ad26a64c5c3413b4dd86def4677317",
       "9f36578f8c725e1df1c997f01047913e2e1b70ea2355c7b655ff5020453baec9",
-      "a10263a9c7d951861a43673861c1471e99c2d12807a14289e82852d719946652",
+      "9fe55e7d1c4d93fd11b06d2ab08cf85fb8927e33d187e73c7780318c941811b3",
       "a3a933cb8303a54bd5e51af1686987a043d798e9c35eb1ce8b5e636007424f75",
       "a825707982fa8653c875f0b5e7d4285d86c4a5410a27453b85b202ddf6504b10",
-      "b76f632a6eee92d2db95907c31a44eb131d92fc3d5af677ac002544bf56bef79",
+      "a8b751afe36508904c50ce0cac7170ff023d0e5f3d0810743a11cf6cc3a1a44b",
+      "b72c939bd5695cdb74e14715db337ffb0a4332951782039aed0676d437e3f0cc",
       "bbb2a4c70eb098778cd8c2928a6555300d7c02a0ecd32622e81265561eb78830",
+      "bc01de6aa27e885dee2b74755abc224e44988467a225ed3883bbe430269b0682",
       "be79f0b27416edeb2c2b20ec24cb12cf5a2aada0209cc7dbd1a903b59c9a7b7e",
       "c2545d20f1f9352e8a8e167538fbab6dd909ddade21fc68597b15249e99f4a97",
       "c8b1c38b3ab843c4b212d9a43b10033934f595a2600e8cf083453c0065f5f955",
-      "cdf7d7f61d59058d2e93daa547582d949b0d912504605dda685a249255b3127d",
-      "e2600b62966ac7974c8a67123c7a29feaae59114dcbff65ef901c28fd076edc5",
-      "e56d5f94bc27cd96dad5483d2fff97ea4814a7769298a8e9450daa0a55f24547",
-      "e5a1e80f62a70c4bde57da4d872ebad568cdc89abc728bb005142382cb9c26c7",
+      "ce86208c14c33ab3e5f2b7314842244b19e08435127a5816bad1dbebe0ac6a57",
+      "d7dd8eb4d7d22457861ae55942e722ec7c531b7f3098a1b80a85ae329315649b",
+      "d9c6d1e59dff91eecd6c855aa826b8f344877eb1ed54f5b166f123cbfb5b188a",
+      "da4290742cc7bcf9b5d1a5f86faa97db8a318f4f5c01a1930502b761628cfcd6",
+      "e375fe9d4811de9e94ea119baf5e3d4be5480bd85b153272a31cae24d62748f8",
       "e7fcb2c6a9c7258e3f8e37832d089aa90b3aa30960cef2d9de46ce536ea96234",
       "e9ae07802141eebd6cb0dc3ceb1c245a2b6eb86cab303b0d8e5cfcb5e80924ab",
-      "f5797b9016564f4de0d9a9a0f8e4db601d24bca27723f6c513569f3909f4d222",
-      "fecb74adc336484b56e64058bac8b8b7d4e3fbe1170d7e07194c5021836e8cdf"
+      "f5797b9016564f4de0d9a9a0f8e4db601d24bca27723f6c513569f3909f4d222"
     ]
   },
   "probe_history": {
@@ -699,9 +827,315 @@
     "scopes": {
       "github_actions": {
         "observations": {
+          "ff4d168ef229eee942a46e8f": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
           "fecb74adc336484b56e64058": [
             {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "faa0852de501f1e8c0285120": [
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "f8b68cb5a6113d248d8bbebe": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "f5576d229989b2ace991fec9": [
+            {
               "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "f1f57464fd75d1c05a0f7f68": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "e9ae07802141eebd6cb0dc3c": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "e62c95bba011a91f8d219724": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "e5ef19ccdb13a2a0b7e300f7": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "e49d07d958cb338179e1cc09": [
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "e375fe9d4811de9e94ea119b": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "e1ec82a7907c77224ac13758": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "e0b630b328bd10d80b7d7ec9": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "e09c3928b4d6823aa3695da0": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "da4290742cc7bcf9b5d1a5f8": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "d9c6d1e59dff91eecd6c855a": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "d86c97b0ba8a2476e5ad5b9c": [
+            {
+              "at": "2026-12-27T18:57:51+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "d7fd06e12762b17db7eef065": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "d53a950fc9dc07e1cb0c7204": [
+            {
+              "at": "2026-12-27T18:57:51+00:00",
               "result": "passed",
               "udp_dns_ok": true
             },
@@ -726,7 +1160,1976 @@
               "udp_dns_ok": true
             },
             {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "d50c7b48c5b785cbf4ffd6c7": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "d4fe282f38e9927cce2bf2ac": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "d2c871502e1b643356f125b1": [
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": false
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "d2a1b7531849a6870135aaaa": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "d0bf82d7005703515b88a8c5": [
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "d06a91c3d3b139496c4c4cb4": [
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "cf6818b0cef1742630c7a240": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "ce834bfb1cb7ef87152f5e46": [
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "c8b1c38b3ab843c4b212d9a4": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
               "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "becef11f016e5ebcafe9fd09": [
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "exit_disagreement",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "exit_disagreement",
+              "udp_dns_ok": null
+            }
+          ],
+          "be79f0b27416edeb2c2b20ec": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "bc58b8281cc1d21f65a37ead": [
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "bc01de6aa27e885dee2b7475": [
+            {
+              "at": "2026-12-27T18:57:51+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "bbb2a4c70eb098778cd8c292": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "bad9f354f41ad9a196abc0de": [
+            {
+              "at": "2026-12-27T09:55:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T13:40:20+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "b94ccca7e417d93005ff8461": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "b76f632a6eee92d2db95907c": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "b161bbd0bb21f173dcd89c67": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "b0fbad6629249124dd6740c7": [
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "aed0a1d8ef5a570f85707f13": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "aceccde6fb715567acf37d1e": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "ac691108d93c35688cad6b54": [
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "abcbe7178c695b275564bcbb": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "abc5aa36458800d5b3c0ddac": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "a8b751afe36508904c50ce0c": [
+            {
+              "at": "2026-12-27T18:57:51+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "a825707982fa8653c875f0b5": [
+            {
+              "at": "2026-12-27T09:55:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T13:40:20+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T18:57:51+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "9e31e89c04d04da16aac34be": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "9d36e4ef5ba2d39021922446": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "99e44e2e37f323d50c635857": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "99220a7289e62641220b01ca": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "9430c2364404da2d91e072ad": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "916a86a195d11e910944f1c0": [
+            {
+              "at": "2026-12-27T09:55:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "8ddf9e94ca6a0e265bb3143f": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "8cbf8980190ae6dff9863b7f": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "8ca2b7936b8a89a21f815c96": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "896ef9b8e624cc39a4ccbbbe": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "864b1104a87e3ea5721fcffb": [
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "85ed007469db98e578f9b2f0": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "830734d55e76669a9d25fa1c": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "806de0afb69bf00778f82333": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "7d47f54f528f5e4217a40d5d": [
+            {
+              "at": "2026-12-27T13:40:20+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T18:57:51+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "7a9af6343ff0fc53e06b6f1c": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "77130c7f956fce613906836a": [
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "77060662636d260f36706201": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "75b8005b34d91fb6c6e9183a": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "757f4d8246ea1e2e78eb63f2": [
+            {
+              "at": "2026-12-27T18:57:51+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "74aab9e9c343db7e7836061d": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "7313aec4ea9a6eebeb6df312": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "727c836a73b7f41deb832fb4": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": false
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": false
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "endpoint_dns_failed",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "endpoint_dns_failed",
+              "udp_dns_ok": null
+            }
+          ],
+          "726eadb2ac6013e565116fe1": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "71a93207bed5c0dba50c7ed3": [
+            {
+              "at": "2026-12-27T09:55:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T13:40:20+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T18:57:51+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "70bd5a1f14b25fb31afb6328": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "6fef3a79f8b40e2cad7a6a2b": [
+            {
+              "at": "2026-12-28T02:57:31+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "6b397942e7eafb5de333313c": [
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "67b9d24104dfa2001ef3ae70": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "660ba35ae314fd67537a07eb": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "646c0085fd58babbf4294e05": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "62bb81d544c2db890956f4e1": [
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "5d3bd20f8e1f086bc7ebc80e": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "5d017c314138ebdab7497968": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "595a74fde0768f8f461c09dd": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "5795e3c80b17f65bb4b05de9": [
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "54d800efadb8b7005bd14259": [
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "54a0afba0139517913f54c29": [
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "502187d8cb2e145e30ba8029": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "4e37d459ed95e07573dcec69": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "4d35f5677f322473c8fc7ca9": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "exit_disagreement",
+              "udp_dns_ok": null
+            }
+          ],
+          "4aee48fff9397254ff316ec2": [
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "4616e4da0e59075a2261f5e8": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "414a39639455706c8f978607": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "40929d0311b684b900bf4c1c": [
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "3ea278cef3b9a95162a7679f": [
+            {
+              "at": "2026-12-27T09:55:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "3e6d61db152b802bf05055b3": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "3ddbfedd1d4d792c97137610": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": false
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            }
+          ],
+          "3d869efc8bd7eee86fa28851": [
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "3ce3187cf4dc257ce36b364a": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "35c9fbcf7fe2738306829369": [
+            {
+              "at": "2026-12-27T13:40:20+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "32228adf0277cd7d381a8211": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "2ce5c8a0dc44b7058d08c119": [
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "2a88f0e9b180b99290c75f11": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "29786ae6ca13e0717557dbe1": [
+            {
+              "at": "2026-12-27T13:40:20+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T18:57:51+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "294b4a944e41e684fabaad8e": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "24e731f8832dcc8e42f52437": [
+            {
+              "at": "2026-12-27T09:55:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T13:40:20+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "20209527687b47cadeecc4ef": [
+            {
+              "at": "2026-12-27T13:40:20+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "1e20cbf1b754babe5c8ce276": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "1caf94352971a77896fce270": [
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "19cd443f5f2e00102efb349d": [
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "16e9ab61553397bf46de081c": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "12a41d7527a321e6cbc3d323": [
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "0fddb32b2cc726bc99ff956e": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "0e2204a634023845006537a0": [
+            {
+              "at": "2026-12-27T09:55:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-27T13:40:20+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "0c13f19ef0c7c629eca9a016": [
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "044252acc236d12da0a1150d": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "02350c359e3a2113907ca2df": [
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "01d898a88f3d0cb72492c6ee": [
+            {
+              "at": "2026-12-27T22:58:46+00:00",
+              "result": "exit_disagreement",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "exit_disagreement",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "exit_disagreement",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "exit_disagreement",
+              "udp_dns_ok": null
+            }
+          ],
+          "003b0bd371bd0c08a234c1d2": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T21:22:09+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            }
+          ],
+          "00290a767bd9d6f192e0a011": [
+            {
+              "at": "2026-12-28T11:54:49+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-28T22:44:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T04:43:40+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-29T13:44:01+00:00",
+              "result": "passed",
+              "udp_dns_ok": true
+            },
+            {
+              "at": "2026-12-30T02:00:08+00:00",
               "result": "passed",
               "udp_dns_ok": true
             }
@@ -823,41 +3226,7 @@
               "udp_dns_ok": null
             }
           ],
-          "e9ae07802141eebd6cb0dc3c": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "e8b4289ea6bf27e0f3430e79": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "e0b630b328bd10d80b7d7ec9": [
             {
               "at": "2026-12-29T21:22:09+00:00",
               "result": "passed",
@@ -908,13 +3277,6 @@
               "udp_dns_ok": true
             }
           ],
-          "d7fd06e12762b17db7eef065": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "d75fa8960cbe05a72519d898": [
             {
               "at": "2026-12-29T13:44:01+00:00",
@@ -947,33 +3309,6 @@
             }
           ],
           "ca5cb73d621c504dd59fee4d": [
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "c8b1c38b3ab843c4b212d9a4": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
             {
               "at": "2026-12-29T13:44:01+00:00",
               "result": "passed",
@@ -1019,69 +3354,6 @@
               "udp_dns_ok": true
             }
           ],
-          "be79f0b27416edeb2c2b20ec": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "bc58b8281cc1d21f65a37ead": [
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "bbb2a4c70eb098778cd8c292": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "b76f632a6eee92d2db95907c": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "b4e779af8ea59245069d6aa1": [
             {
               "at": "2026-12-27T09:55:01+00:00",
@@ -1104,101 +3376,6 @@
               "udp_dns_ok": true
             }
           ],
-          "b161bbd0bb21f173dcd89c67": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "b0fbad6629249124dd6740c7": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "aceccde6fb715567acf37d1e": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "abcbe7178c695b275564bcbb": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "a825707982fa8653c875f0b5": [
-            {
-              "at": "2026-12-27T09:55:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "9eb4c8e9958f921046c84dc9": [
             {
               "at": "2026-12-27T18:57:51+00:00",
@@ -1209,133 +3386,6 @@
               "at": "2026-12-29T21:22:09+00:00",
               "result": "exit_disagreement",
               "udp_dns_ok": null
-            }
-          ],
-          "9e31e89c04d04da16aac34be": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "9d36e4ef5ba2d39021922446": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "99e44e2e37f323d50c635857": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "99220a7289e62641220b01ca": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "8cbf8980190ae6dff9863b7f": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "896ef9b8e624cc39a4ccbbbe": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
             }
           ],
           "892986ee640ead284df4d393": [
@@ -1359,13 +3409,6 @@
               "result": "passed",
               "udp_dns_ok": true
             },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "85ed007469db98e578f9b2f0": [
             {
               "at": "2026-12-29T21:22:09+00:00",
               "result": "passed",
@@ -1423,55 +3466,6 @@
               "udp_dns_ok": true
             }
           ],
-          "7d47f54f528f5e4217a40d5d": [
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "7a9af6343ff0fc53e06b6f1c": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "788314a7f0927548ff54aa8b": [
             {
               "at": "2026-12-29T13:44:01+00:00",
@@ -1484,127 +3478,7 @@
               "udp_dns_ok": true
             }
           ],
-          "77130c7f956fce613906836a": [
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "74917fef3c7f1a60c98e4d79": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "7313aec4ea9a6eebeb6df312": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "726eadb2ac6013e565116fe1": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "6fef3a79f8b40e2cad7a6a2b": [
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "67b9d24104dfa2001ef3ae70": [
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
-            },
             {
               "at": "2026-12-28T11:54:49+00:00",
               "result": "passed",
@@ -1650,20 +3524,6 @@
               "udp_dns_ok": true
             }
           ],
-          "646c0085fd58babbf4294e05": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "5d3bd20f8e1f086bc7ebc80e": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "5cec4b9d10f76aeab9d9fab6": [
             {
               "at": "2026-12-29T21:22:09+00:00",
@@ -1683,40 +3543,6 @@
               "udp_dns_ok": true
             }
           ],
-          "5795e3c80b17f65bb4b05de9": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "54a0afba0139517913f54c29": [
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "53918f44e86101e2426b77dc": [
             {
               "at": "2026-12-29T21:22:09+00:00",
@@ -1725,55 +3551,6 @@
             }
           ],
           "5177842a76a2b5216137ea9b": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "4e37d459ed95e07573dcec69": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "4aee48fff9397254ff316ec2": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
             {
               "at": "2026-12-29T21:22:09+00:00",
               "result": "passed",
@@ -1809,57 +3586,6 @@
               "at": "2026-12-29T21:22:09+00:00",
               "result": "passed",
               "udp_dns_ok": true
-            }
-          ],
-          "40929d0311b684b900bf4c1c": [
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "3e6d61db152b802bf05055b3": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "3ddbfedd1d4d792c97137610": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": false
             }
           ],
           "3d5e11f9029ca56a68ecb76a": [
@@ -1920,92 +3646,11 @@
               "udp_dns_ok": true
             }
           ],
-          "2ce5c8a0dc44b7058d08c119": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "2b5420ffbb87e5a55d982b8a": [
             {
               "at": "2026-12-29T13:44:01+00:00",
               "result": "passed",
               "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "294b4a944e41e684fabaad8e": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "24e731f8832dcc8e42f52437": [
-            {
-              "at": "2026-12-27T09:55:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
             },
             {
               "at": "2026-12-29T21:22:09+00:00",
@@ -2052,13 +3697,6 @@
               "udp_dns_ok": true
             }
           ],
-          "1caf94352971a77896fce270": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "18cb12a8cc352cd1c2ea7465": [
             {
               "at": "2026-12-29T21:22:09+00:00",
@@ -2067,38 +3705,6 @@
             }
           ],
           "177a5970cbc8b487ba9a61b0": [
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "16e9ab61553397bf46de081c": [
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
-            },
             {
               "at": "2026-12-29T21:22:09+00:00",
               "result": "passed",
@@ -2130,33 +3736,6 @@
               "at": "2026-12-29T21:22:09+00:00",
               "result": "passed",
               "udp_dns_ok": true
-            }
-          ],
-          "0fddb32b2cc726bc99ff956e": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
             }
           ],
           "0e291357412179b20b26493e": [
@@ -2200,45 +3779,6 @@
               "udp_dns_ok": null
             }
           ],
-          "0c13f19ef0c7c629eca9a016": [
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "044252acc236d12da0a1150d": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "033f7c5f568a097740d4f339": [
             {
               "at": "2026-12-29T13:44:01+00:00",
@@ -2247,62 +3787,6 @@
             },
             {
               "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "02350c359e3a2113907ca2df": [
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "003b0bd371bd0c08a234c1d2": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T21:22:09+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "ff4d168ef229eee942a46e8f": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
               "result": "passed",
               "udp_dns_ok": true
             }
@@ -2412,62 +3896,6 @@
               "udp_dns_ok": true
             }
           ],
-          "da4290742cc7bcf9b5d1a5f8": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "d9c6d1e59dff91eecd6c855a": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "d86c97b0ba8a2476e5ad5b9c": [
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
           "d5e255d348d8efe31c61f4a6": [
             {
               "at": "2026-12-29T13:44:01+00:00",
@@ -2475,55 +3903,7 @@
               "udp_dns_ok": null
             }
           ],
-          "d4fe282f38e9927cce2bf2ac": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
           "d4f4996ca5957cbae106b2f6": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "d0bf82d7005703515b88a8c5": [
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "cf6818b0cef1742630c7a240": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "ce834bfb1cb7ef87152f5e46": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
             {
               "at": "2026-12-29T04:43:40+00:00",
               "result": "passed",
@@ -2557,18 +3937,6 @@
           "c47c512c824d7cf1fe4fdd46": [
             {
               "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "b94ccca7e417d93005ff8461": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
               "result": "passed",
               "udp_dns_ok": true
             },
@@ -2650,38 +4018,6 @@
               "udp_dns_ok": true
             }
           ],
-          "9430c2364404da2d91e072ad": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "925e53eab390e1fb1b4665cb": [
             {
               "at": "2026-12-29T13:44:01+00:00",
@@ -2690,28 +4026,6 @@
             }
           ],
           "8d108f9aeae7b1d5e8b865bd": [
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "8ca2b7936b8a89a21f815c96": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
             {
               "at": "2026-12-29T13:44:01+00:00",
               "result": "passed",
@@ -2764,38 +4078,6 @@
               "udp_dns_ok": true
             }
           ],
-          "806de0afb69bf00778f82333": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "7f87869787a9cf700f63f95e": [
             {
               "at": "2026-12-27T22:58:46+00:00",
@@ -2840,40 +4122,6 @@
               "udp_dns_ok": true
             }
           ],
-          "77060662636d260f36706201": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "75b8005b34d91fb6c6e9183a": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "7572d609d33f92621f174bea": [
             {
               "at": "2026-12-28T11:54:49+00:00",
@@ -2894,23 +4142,6 @@
               "at": "2026-12-29T13:44:01+00:00",
               "result": "passed",
               "udp_dns_ok": true
-            }
-          ],
-          "727c836a73b7f41deb832fb4": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": false
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": false
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "endpoint_dns_failed",
-              "udp_dns_ok": null
             }
           ],
           "6f1f3347f8ac2fd912fbe305": [
@@ -3044,18 +4275,6 @@
               "udp_dns_ok": true
             }
           ],
-          "502187d8cb2e145e30ba8029": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "4cdbd2269af7157674338f2d": [
             {
               "at": "2026-12-29T13:44:01+00:00",
@@ -3063,104 +4282,11 @@
               "udp_dns_ok": null
             }
           ],
-          "3ea278cef3b9a95162a7679f": [
-            {
-              "at": "2026-12-27T09:55:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "35c9fbcf7fe2738306829369": [
-            {
-              "at": "2026-12-27T09:55:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "29786ae6ca13e0717557dbe1": [
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "1fd00330dc2fd0d191ce24db": [
             {
               "at": "2026-12-29T13:44:01+00:00",
               "result": "exit_disagreement",
               "udp_dns_ok": null
-            }
-          ],
-          "19cd443f5f2e00102efb349d": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
             }
           ],
           "0d16ed30d9a2847ece89f20d": [
@@ -3219,74 +4345,6 @@
               "udp_dns_ok": true
             }
           ],
-          "01d898a88f3d0cb72492c6ee": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "exit_disagreement",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "exit_disagreement",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "exit_disagreement",
-              "udp_dns_ok": null
-            }
-          ],
-          "00290a767bd9d6f192e0a011": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T13:44:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "faa0852de501f1e8c0285120": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
-          "f5576d229989b2ace991fec9": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "ed15c7d011bcd64eab511426": [
             {
               "at": "2026-12-29T04:43:40+00:00",
@@ -3316,13 +4374,6 @@
               "udp_dns_ok": true
             }
           ],
-          "e5ef19ccdb13a2a0b7e300f7": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "e3227a4937b9dd4299c8d1c6": [
             {
               "at": "2026-12-27T18:57:51+00:00",
@@ -3333,38 +4384,6 @@
               "at": "2026-12-29T04:43:40+00:00",
               "result": "https_proxy_handshake",
               "udp_dns_ok": null
-            }
-          ],
-          "d53a950fc9dc07e1cb0c7204": [
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
             }
           ],
           "d34003796460c8fae3572c15": [
@@ -3417,28 +4436,6 @@
               "udp_dns_ok": true
             }
           ],
-          "bc01de6aa27e885dee2b7475": [
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "ba0392d0731caa0dd39b0179": [
             {
               "at": "2026-12-27T13:40:20+00:00",
@@ -3485,36 +4482,7 @@
               "udp_dns_ok": true
             }
           ],
-          "abc5aa36458800d5b3c0ddac": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
           "a922459fd9c9422a28a5e06b": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "a8b751afe36508904c50ce0c": [
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
             {
               "at": "2026-12-28T22:44:40+00:00",
               "result": "passed",
@@ -3627,13 +4595,6 @@
               "udp_dns_ok": true
             }
           ],
-          "830734d55e76669a9d25fa1c": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "7c6d492883d5312e433559c7": [
             {
               "at": "2026-12-29T04:43:40+00:00",
@@ -3658,60 +4619,12 @@
               "udp_dns_ok": true
             }
           ],
-          "74aab9e9c343db7e7836061d": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "70bd5a1f14b25fb31afb6328": [
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "62bb81d544c2db890956f4e1": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "5e445c817ab78696bdc8e95f": [
             {
               "at": "2026-12-28T22:44:40+00:00",
               "result": "passed",
               "udp_dns_ok": true
             },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "595a74fde0768f8f461c09dd": [
             {
               "at": "2026-12-29T04:43:40+00:00",
               "result": "passed",
@@ -3747,23 +4660,6 @@
               "udp_dns_ok": true
             }
           ],
-          "414a39639455706c8f978607": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "40728956074ca8b005d25a7a": [
             {
               "at": "2026-12-28T22:44:40+00:00",
@@ -3788,38 +4684,9 @@
               "udp_dns_ok": true
             }
           ],
-          "3d869efc8bd7eee86fa28851": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "351010df082d0430681381be": [
             {
               "at": "2026-12-27T09:55:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "32228adf0277cd7d381a8211": [
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
               "result": "passed",
               "udp_dns_ok": true
             },
@@ -3882,28 +4749,6 @@
               "udp_dns_ok": null
             }
           ],
-          "0e2204a634023845006537a0": [
-            {
-              "at": "2026-12-27T09:55:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-29T04:43:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "08a42be55b9773faa7466d5f": [
             {
               "at": "2026-12-29T04:43:40+00:00",
@@ -3963,30 +4808,11 @@
               "udp_dns_ok": null
             }
           ],
-          "e375fe9d4811de9e94ea119b": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "d471c2dbcd726654e46d871d": [
             {
               "at": "2026-12-28T22:44:40+00:00",
               "result": "https_proxy_handshake",
               "udp_dns_ok": null
-            }
-          ],
-          "d2c871502e1b643356f125b1": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": false
             }
           ],
           "ce6d98cf22dc2dbcd254394c": [
@@ -4009,28 +4835,6 @@
             }
           ],
           "c51e46a35e754153135e3262": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "bad9f354f41ad9a196abc0de": [
-            {
-              "at": "2026-12-27T09:55:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
             {
               "at": "2026-12-28T22:44:40+00:00",
               "result": "passed",
@@ -4062,13 +4866,6 @@
               "result": "passed",
               "udp_dns_ok": true
             },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "ac691108d93c35688cad6b54": [
             {
               "at": "2026-12-28T22:44:40+00:00",
               "result": "passed",
@@ -4111,18 +4908,6 @@
               "at": "2026-12-28T22:44:40+00:00",
               "result": "exit_disagreement",
               "udp_dns_ok": null
-            }
-          ],
-          "916a86a195d11e910944f1c0": [
-            {
-              "at": "2026-12-27T09:55:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
             }
           ],
           "7d2f5cb8db195effb7bc6eeb": [
@@ -4180,13 +4965,6 @@
             }
           ],
           "583a1254fae4f44fe7d5a9b4": [
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "54d800efadb8b7005bd14259": [
             {
               "at": "2026-12-28T22:44:40+00:00",
               "result": "passed",
@@ -4262,18 +5040,6 @@
               "at": "2026-12-28T22:44:40+00:00",
               "result": "exit_disagreement",
               "udp_dns_ok": null
-            }
-          ],
-          "20209527687b47cadeecc4ef": [
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T22:44:40+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
             }
           ],
           "16f935e6f536c9a65c43f874": [
@@ -4408,18 +5174,6 @@
             }
           ],
           "d618b6549e5716302150d0bc": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "d50c7b48c5b785cbf4ffd6c7": [
             {
               "at": "2026-12-28T02:57:31+00:00",
               "result": "passed",
@@ -4599,23 +5353,6 @@
               "udp_dns_ok": true
             }
           ],
-          "864b1104a87e3ea5721fcffb": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "7d31e991dcebdba7f18218f4": [
             {
               "at": "2026-12-28T02:57:31+00:00",
@@ -4692,13 +5429,6 @@
               "result": "passed",
               "udp_dns_ok": true
             },
-            {
-              "at": "2026-12-28T11:54:49+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "3ce3187cf4dc257ce36b364a": [
             {
               "at": "2026-12-28T11:54:49+00:00",
               "result": "passed",
@@ -4926,13 +5656,6 @@
               "at": "2026-12-28T02:57:31+00:00",
               "result": "passed",
               "udp_dns_ok": true
-            }
-          ],
-          "d2a1b7531849a6870135aaaa": [
-            {
-              "at": "2026-12-28T02:57:31+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
             }
           ],
           "d09ad6705302886e95f66935": [
@@ -5642,13 +6365,6 @@
               "udp_dns_ok": true
             }
           ],
-          "e49d07d958cb338179e1cc09": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "e2af0a7d599f45d5ae32d70c": [
             {
               "at": "2026-12-27T22:58:46+00:00",
@@ -5662,13 +6378,6 @@
               "result": "passed",
               "udp_dns_ok": false
             },
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
-          "d06a91c3d3b139496c4c4cb4": [
             {
               "at": "2026-12-27T22:58:46+00:00",
               "result": "passed",
@@ -5719,13 +6428,6 @@
               "at": "2026-12-27T22:58:46+00:00",
               "result": "passed",
               "udp_dns_ok": true
-            }
-          ],
-          "becef11f016e5ebcafe9fd09": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "exit_disagreement",
-              "udp_dns_ok": null
             }
           ],
           "be9141515b16bf8d23553c8c": [
@@ -5884,18 +6586,6 @@
               "udp_dns_ok": null
             }
           ],
-          "757f4d8246ea1e2e78eb63f2": [
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "7553609613132e12ba4dc880": [
             {
               "at": "2026-12-27T18:57:51+00:00",
@@ -5925,28 +6615,6 @@
               "udp_dns_ok": true
             }
           ],
-          "71a93207bed5c0dba50c7ed3": [
-            {
-              "at": "2026-12-27T09:55:01+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T13:40:20+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T18:57:51+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            },
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
-            }
-          ],
           "6de64c64b877a8e1dc460386": [
             {
               "at": "2026-12-27T22:58:46+00:00",
@@ -5959,13 +6627,6 @@
               "at": "2026-12-27T22:58:46+00:00",
               "result": "https_proxy_handshake",
               "udp_dns_ok": null
-            }
-          ],
-          "6b397942e7eafb5de333313c": [
-            {
-              "at": "2026-12-27T22:58:46+00:00",
-              "result": "passed",
-              "udp_dns_ok": true
             }
           ],
           "67a09538d51cfde3c5d3c294": [
@@ -7523,6 +8184,17 @@
               "https_proxy_handshake": 3,
               "https_tls_error": 1,
               "exit_disagreement": 4
+            }
+          },
+          {
+            "at": "2026-12-30T02:00:08+00:00",
+            "attempted": 116,
+            "passed": 105,
+            "failures": {
+              "https_proxy_handshake": 6,
+              "exit_disagreement": 3,
+              "https_timeout": 1,
+              "endpoint_dns_failed": 1
             }
           }
         ]
