@@ -146,6 +146,40 @@ def deduplicate_publication(current):
     return {**current, 'regions': regions, 'deduplication': {
         **audit, 'fingerprints': sorted(seen)}}, audit
 
+def observation_scope():
+    if os.environ.get('GITHUB_ACTIONS')=='true': return 'github_actions'
+    # Never infer a direct connection from a successful local proxy check.
+    return {'direct':'local_declared_direct','upstream_vpn':'local_declared_upstream_vpn'}.get(
+        os.environ.get('NODE_POCKET_LOCAL_NETWORK'), 'local')
+
+def summarize_quality(verified, selected):
+    from history import SERVICE_NAMES, safe_services
+    def summarize_nodes(nodes):
+        service_counts={name:collections.Counter() for name in SERVICE_NAMES}
+        for n in nodes:
+            observations=safe_services(n.get('services'))
+            for name in SERVICE_NAMES:
+                service_counts[name][observations.get(name,{}).get('status','not_tested')]+=1
+        return {'count':len(nodes),
+                'endpoint_ipv6':sum(n.get('endpoint_family')==6 for n in nodes),
+                'exit_ipv6':sum(n.get('exit_family')==6 for n in nodes),
+                'vless_reality':sum(n.get('protocol')=='vless' and n.get('reality',False) for n in nodes),
+                'services':{name:dict(c) for name,c in service_counts.items()}}
+    return {'verified':summarize_nodes(verified),
+            'selected':summarize_nodes(selected),
+            'selected_nodes':[
+                {'id':n['id'],'region':n['region'],'endpoint_family':n.get('endpoint_family'),
+                 'exit_family':n.get('exit_family'),'protocol':n.get('protocol'),
+                 'reality':n.get('reality',False),'https_median_ms':n['https_median_ms'],
+                 'udp_dns_ok':n['udp_dns_ok'],'stability':n.get('stability',{}),
+                 'services':safe_services(n.get('services'))}
+                for n in selected],
+            'note':'Service tests are public HTTPS HEAD responses, without credentials or redirects. HTTP responses, including 403/429, do not establish login or model availability. Endpoint and exit families describe the baseline check; services may use different exits.'}
+
+def log_report(report):
+    # Per-configuration details remain in status.json, keeping CI logs compact.
+    print(json.dumps({**report,'quality_v3':{k:v for k,v in report['quality_v3'].items()
+                    if k!='selected_nodes'}},ensure_ascii=True))
 
 def main():
     out=pathlib.Path('public'); state=pathlib.Path('state.json'); now=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
@@ -157,25 +191,29 @@ def main():
     binary=os.environ.get('SING_BOX') or shutil.which('sing-box')
     if not binary: print('sing-box required for real verification'); return 1
     verified, checks, observations=verified_candidates(results,REGIONS,prev,binary,per_region=int(os.environ.get('NODE_POCKET_PROBE_LIMIT','24')))
-    from history import record, summarize
-    scope='github_actions' if os.environ.get('GITHUB_ACTIONS')=='true' else 'local'
+    from history import record, summarize, stability
+    scope=observation_scope()
     history=record(prev.get('probe_history',{}),observations,scope,now)
+    for node in verified:
+        node['stability']=stability(history,scope,node['id'])
     current=rank_verified(verified,REGIONS,LIMIT,now)
     current, dedup_audit = deduplicate_publication(current)
     current['probe_history']=history
-    nodes=[relabel(n) for r in REGIONS for n in current['regions'][r]['nodes']]
+    selected=[n for r in REGIONS for n in current['regions'][r]['nodes']]
+    nodes=[relabel(n) for n in selected]
     report={'checked_at':now,'sources':{name:{'accepted':len(rows),'error':err} for name,rows,err in results},'probe':checks, 'probe_history':summarize(history,scope), 'deduplication':dedup_audit,
             'regions':{r:{'count':len(current['regions'][r]['nodes']),'udp_dns_ok':sum(n['udp_dns_ok'] for n in current['regions'][r]['nodes'])} for r in REGIONS},
-            'quality':'Two HTTPS exit observations and explicit country database lookup; same IP and country required; global exit IP dedupe; UDP DNS test only; CI latency not phone latency.'}
+            'quality':'Two HTTPS exit observations and explicit country database lookup; same IP and country required; global exit IP dedupe; UDP DNS test only; CI latency not phone latency.',
+            'quality_v3':summarize_quality(verified,selected)}
     if not nodes:
         report['retained_previous_subscription']=True
         # The previous published configuration stays intact. Only diagnostic
         # observations are changed; a failed refresh is still observable.
         atomic(state,json.dumps({**prev,'probe_history':history},ensure_ascii=False,indent=2))
         atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2))
-        print(json.dumps(report,ensure_ascii=True)); print('No verified nodes; previous subscription preserved'); return 0
+        log_report(report); print('No verified nodes; previous subscription preserved'); return 0
     encoded=base64.b64encode(('\n'.join(nodes)+'\n').encode()).decode()
     atomic(out/'subscription.txt',encoded+'\n'); atomic(state,json.dumps(current,ensure_ascii=False,indent=2)); atomic(out/'status.json',json.dumps(report,ensure_ascii=False,indent=2))
-    print(json.dumps(report,ensure_ascii=True)); return 0
+    log_report(report); return 0
 
 if __name__=='__main__': raise SystemExit(main())

@@ -1,6 +1,16 @@
 """Bounded, independent proxy checks; no account credentials or user traffic."""
 import base64, concurrent.futures, ipaddress, json, os, pathlib, random, shutil, socket, statistics, struct, subprocess, tempfile, time
 from urllib.parse import urlsplit, parse_qsl, unquote
+from history import SERVICE_NAMES, ENVIRONMENT_SKIPS
+
+SERVICE_URLS = {
+    'google': 'https://www.google.com/generate_204',
+    'chatgpt': 'https://chatgpt.com/',
+    'gemini': 'https://gemini.google.com/',
+}
+
+class IPv6RouteUnavailable(OSError):
+    pass
 
 def b64(s):
     return base64.urlsafe_b64decode(s + '=' * (-len(s) % 4)).decode()
@@ -55,11 +65,27 @@ def outbound(uri):
     elif transport not in ('tcp','raw',''): raise ValueError('unsupported transport')
     return ob
 
+def ipv6_route_available():
+    """Check the local IPv6 route without sending a packet.
+
+    Having a route does not guarantee that the next connection will succeed.
+    """
+    try:
+        with socket.socket(socket.AF_INET6, socket.SOCK_DGRAM) as sock:
+            sock.connect(('2001:4860:4860::8888',53,0,0))
+        return True
+    except OSError:
+        return False
+
 def safe_resolve(host, port):
     addresses={item[4][0] for item in socket.getaddrinfo(host,port,type=socket.SOCK_STREAM)}
     if not addresses or any(not ipaddress.ip_address(a).is_global for a in addresses):
         raise ValueError('non-public endpoint')
-    return sorted(addresses,key=lambda a:(':' in a,a))[0]
+    v4=sorted(a for a in addresses if ipaddress.ip_address(a).version==4)
+    v6=sorted(a for a in addresses if ipaddress.ip_address(a).version==6)
+    if v6 and ipv6_route_available(): return v6[0]
+    if v4: return v4[0]
+    raise IPv6RouteUnavailable('no local IPv6 route')
 
 def config_for(ob,port):
     return {'log':{'level':'error'},'inbounds':[{'type':'mixed','tag':'local','listen':'127.0.0.1','listen_port':port}], 'outbounds':[ob], 'route':{'final':'candidate'}}
@@ -124,6 +150,33 @@ def request_failure(error):
         return 'https_response_invalid'
     return 'https_request_failed'
 
+def service_check(port, address):
+    """One public, unauthenticated HEAD, via the candidate only.
+
+    Do not follow redirects, send credentials, store HTML or infer account
+    availability from the response. A 403 or 429 still proves an HTTP reply.
+    """
+    start=time.monotonic()
+    try:
+        response=subprocess.run(
+            ['curl','--disable','--silent','--show-error','--head',
+             '--noproxy','','--proxy',f'socks5h://127.0.0.1:{port}',
+             '--connect-timeout','4','--max-time','6',
+             '--output',os.devnull,'--write-out','%{http_code}',address],
+            capture_output=True,timeout=8,check=True)
+        raw=response.stdout.decode('ascii').strip()
+        if len(raw)!=3 or not raw.isdigit() or not 100<=int(raw)<=599:
+            raise ValueError('no HTTP status')
+        code=int(raw)
+        return {'status':f'http_{code//100}xx','http_code':code,
+                'ms':round((time.monotonic()-start)*1000)}
+    except (OSError,ValueError,UnicodeError,subprocess.SubprocessError) as error:
+        return {'status':request_failure(error),'http_code':None,
+                'ms':round((time.monotonic()-start)*1000)}
+
+def check_services(port):
+    return {name:service_check(port,SERVICE_URLS[name]) for name in SERVICE_NAMES}
+
 
 def probe(node,binary,regions):
     proc=None
@@ -134,6 +187,8 @@ def probe(node,binary,regions):
             return None,'invalid_or_unsupported_config'
         try:
             ob['server']=safe_resolve(ob['server'],ob['server_port'])
+        except IPv6RouteUnavailable:
+            return None,'endpoint_ipv6_route_unavailable'
         except OSError:
             return None,'endpoint_dns_failed'
         except ValueError:
@@ -170,16 +225,38 @@ def probe(node,binary,regions):
                 ip,region,_=records[0]
                 if region not in regions: return None,'region_excluded'
                 ms=[r[2] for r in records]
-                return {**node,'region':region,'exit_ip':ip,'https_median_ms':round(statistics.median(ms)),'https_spread_ms':max(ms)-min(ms),'https_samples':3,'udp_dns_ok':check_udp(port)},None
+                return {**node,'region':region,'exit_ip':ip,
+                        'endpoint_family':ipaddress.ip_address(ob['server']).version,
+                        'exit_family':ipaddress.ip_address(ip).version,
+                        'protocol':ob['type'],
+                        'reality':bool(ob.get('tls',{}).get('reality',{}).get('enabled')),
+                        'https_median_ms':round(statistics.median(ms)),'https_spread_ms':max(ms)-min(ms),
+                        'https_samples':3,'udp_dns_ok':check_udp(port),
+                        'services':check_services(port)},None
             finally:
                 if proc.poll() is None: proc.terminate()
                 try: proc.wait(timeout=2)
                 except subprocess.TimeoutExpired: proc.kill(); proc.wait()
     except (OSError,ValueError,KeyError,TypeError,UnicodeError,subprocess.SubprocessError): return None,'local_setup_or_probe_failed'
 
+def ipv6_candidate(node, prior=None):
+    """Prefer observed IPv6 or a literal IPv6 endpoint, never the display name."""
+    if prior and 6 in (prior.get('endpoint_family'), prior.get('exit_family')): return True
+    try: return ipaddress.ip_address(node['host']).version==6
+    except (ValueError,TypeError,KeyError): return False
+
+def reality_candidate(node):
+    try:
+        p=urlsplit(node['uri'])
+        return p.scheme.lower()=='vless' and dict(parse_qsl(p.query)).get('security','').lower()=='reality'
+    except (ValueError,TypeError,KeyError): return False
+
 def verified_candidates(results,regions,previous,binary,per_region=24,workers=10):
     import collections
-    pools={r:{} for r in regions}; prev={n['id'] for v in previous.get('regions',{}).values() for n in v.get('nodes',[]) if n.get('exit_ip')}
+    per_region=max(1,min(24,per_region))
+    workers=max(1,min(10,workers))
+    pools={r:{} for r in regions}
+    prev={n['id']:n for v in previous.get('regions',{}).values() for n in v.get('nodes',[]) if n.get('exit_ip')}
     for source,rows,error in results:
         for rank,n in enumerate(rows):
             p=pools[n['region']]
@@ -189,13 +266,32 @@ def verified_candidates(results,regions,previous,binary,per_region=24,workers=10
     for pool in pools.values():
         # Retest previous verified nodes first; rotate fresh candidates hourly.
         hour=int(time.time()//3600)
-        ordered=sorted(pool.values(),key=lambda n:(n['id'] not in prev,-len(n['sources']),n['rank'],n['id']))
+        ordered=sorted(pool.values(),key=lambda n:(n['id'] not in prev,
+            not ipv6_candidate(n,prev.get(n['id'])),not reality_candidate(n),
+            -len(n['sources']),n['rank'],n['id']))
         known=[n for n in ordered if n['id'] in prev]
         fresh=[n for n in ordered if n['id'] not in prev]
-        if fresh:
-            offset=(hour*max(1,per_region-len(known)))%len(fresh)
-            fresh=fresh[offset:]+fresh[:offset]
-        ordered=known+fresh
+        # Rotate within priority tiers, so rotation cannot erase the IPv6
+        # preference. Reserve some discovery capacity for other candidates.
+        tiers=[[],[],[]]
+        for n in fresh:
+            tiers[0 if ipv6_candidate(n) else 1 if reality_candidate(n) else 2].append(n)
+        for i,tier in enumerate(tiers):
+            if tier:
+                offset=(hour*max(1,per_region-len(known)))%len(tier)
+                tiers[i]=tier[offset:]+tier[:offset]
+        # Keep 4:2:1 priority weighting while exploring all tiers.
+        rotating=[]
+        from collections import deque
+        queues=[deque(tier) for tier in tiers]
+        while any(queues):
+            for i in (0,0,1,0,1,0,2):
+                if queues[i]: rotating.append(queues[i].popleft())
+        # Keep an exploration budget even if many old configurations were
+        # supplied under the same advertised country.
+        reserve=min(len(rotating),max(1,per_region//4)) if rotating else 0
+        keep=max(0,per_region-reserve)
+        ordered=known[:keep]+rotating+known[keep:]
         counts=collections.Counter()
         for n in ordered:
             if counts[n['host']]>=2: continue
@@ -205,15 +301,32 @@ def verified_candidates(results,regions,previous,binary,per_region=24,workers=10
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
         checked=list(executor.map(lambda n:probe(n,binary,regions),candidates))
     failures=collections.Counter(error for n,error in checked if error)
-    observations = [{'id':candidate['id'],
-                     'result':'passed' if result is not None else (error or 'unknown'),
-                     'udp_dns_ok':result['udp_dns_ok'] if result is not None else None}
-                    for candidate,(result,error) in zip(candidates,checked)]
-    return [n for n,error in checked if n],{'attempted':len(candidates),'passed':sum(n is not None for n,e in checked),'failures':dict(failures)},observations
+    observations = []
+    for candidate,(result,error) in zip(candidates,checked):
+        row={'id':candidate['id'],'result':'passed' if result is not None else (error or 'unknown'),
+             'udp_dns_ok':result['udp_dns_ok'] if result is not None else None}
+        if result is not None:
+            row.update({k:result[k] for k in ('endpoint_family','exit_family','services') if k in result})
+        observations.append(row)
+    return [n for n,error in checked if n],{'attempted':len(candidates),
+            'passed':sum(n is not None for n,e in checked),'failures':dict(failures),
+            'environment_skipped':sum(failures.get(e,0) for e in ENVIRONMENT_SKIPS)},observations
 
 def rank_verified(nodes,regions,limit,now):
     def rank(n):
-        return (not n['udp_dns_ok'], n['https_median_ms']+n['https_spread_ms']//2, n['id'])
+        stats=n.get('stability',{})
+        rate=stats.get('observed_success_rate') or 0
+        passes=stats.get('recent_success_samples',0)
+        # Avoid assigning a perfect reliability score to a one-off success.
+        stable=2 if passes>=3 and rate>=.8 else 1 if passes>=2 and rate>=.6 else 0
+        ipv6=6 in (n.get('endpoint_family'),n.get('exit_family'))
+        services=n.get('services',{})
+        good=sum(s.get('status')=='http_2xx' for s in services.values())
+        # No HTTP result is treated as authenticated service availability.
+        # A 403/429 is not grounds for discarding a transport-verified node.
+        return (-stable,not ipv6,-good,not n.get('reality',False),not n['udp_dns_ok'],
+                -min(stats.get('recent_success_span_hours',0),168),
+                n['https_median_ms']+n['https_spread_ms']//2,n['id'])
     ordered=sorted(nodes,key=rank); seen=set(); result={r:[] for r in regions}
     for n in ordered:
         if n['exit_ip'] in seen or len(result[n['region']])>=limit: continue
@@ -223,6 +336,8 @@ def rank_verified(nodes,regions,limit,now):
 def relabel(node):
     from urllib.parse import quote
     name=f"{node['region']} | {node['https_median_ms']}ms CI | {'UDP DNS OK' if node['udp_dns_ok'] else 'UDP unverified'}"
+    if node.get('endpoint_family')==6: name+=' | IPv6 endpoint'
+    if node.get('exit_family')==6: name+=' | IPv6 exit'
     uri=node['uri']
     if uri.startswith('vmess://'):
         obj=json.loads(b64(uri.split('://',1)[1])); obj['ps']=name

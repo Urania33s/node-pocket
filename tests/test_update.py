@@ -1,6 +1,6 @@
 import unittest, base64, json, urllib.error, socket
 from unittest.mock import patch, MagicMock
-from update import parse, decode_feed, select, configuration_fingerprint, deduplicate_publication, fetch
+from update import parse, decode_feed, select, configuration_fingerprint, deduplicate_publication, fetch, observation_scope, summarize_quality
 
 def make(i=1, host='example.org', name='🇺🇸 US'):
     from urllib.parse import quote
@@ -67,5 +67,58 @@ class Tests(unittest.TestCase):
         response.read.return_value=b'!!!'
         with patch('urllib.request.urlopen',return_value=response):
             self.assertEqual(fetch('sample',('US','https://example.org'))[2],'feed_invalid_payload')
+
+    def test_observation_scope(self):
+        import os
+        with patch.dict(os.environ,{'GITHUB_ACTIONS':'true','NODE_POCKET_LOCAL_NETWORK':'direct'},clear=True):
+            self.assertEqual(observation_scope(),'github_actions')
+        with patch.dict(os.environ,{'NODE_POCKET_LOCAL_NETWORK':'direct'},clear=True):
+            self.assertEqual(observation_scope(),'local_declared_direct')
+        with patch.dict(os.environ,{'NODE_POCKET_LOCAL_NETWORK':'upstream_vpn'},clear=True):
+            self.assertEqual(observation_scope(),'local_declared_upstream_vpn')
+        with patch.dict(os.environ,{},clear=True):
+            self.assertEqual(observation_scope(),'local')
+
+    def test_quality_does_not_expose_configuration(self):
+        n={'id':'a'*24,'region':'US','uri':'do-not-print','host':'do-not-print','exit_ip':'8.8.8.8',
+           'endpoint_family':4,'exit_family':6,'protocol':'vless','reality':True,
+           'https_median_ms':180,'udp_dns_ok':True,
+           'services':{'google':{'http_code':204,'status':'http_2xx','ms':110},
+                       'gemini':{'http_code':403,'status':'http_4xx','ms':200}}}
+        data=summarize_quality([n],[n])
+        self.assertEqual(data['selected']['exit_ipv6'],1)
+        self.assertEqual(data['selected']['services']['gemini'],{'http_4xx':1})
+        self.assertEqual(data['selected']['services']['chatgpt'],{'not_tested':1})
+        self.assertNotIn('do-not-print',json.dumps(data))
+        self.assertNotIn('8.8.8.8',json.dumps(data))
+
+    def test_main_success_keeps_service_errors_as_diagnostics(self):
+        import os, pathlib, tempfile
+        from update import main
+        profile=parse(make())
+        n={**profile,'exit_ip':'8.8.8.8','endpoint_family':4,'exit_family':4,
+           'protocol':'vless','reality':False,'https_median_ms':180,'https_spread_ms':10,'udp_dns_ok':True,
+           'services':{'gemini':{'status':'http_4xx','http_code':403,'ms':120}}}
+        observations=[{'id':n['id'],'result':'passed','udp_dns_ok':True,
+                       'endpoint_family':4,'exit_family':4,'services':n['services']}]
+        before=os.getcwd()
+        try:
+            with tempfile.TemporaryDirectory() as d:
+                os.chdir(d)
+                with (
+                    patch('update.fetch',return_value=('fixture',[profile],None)),
+                    patch('probe.verified_candidates',return_value=([n],{'attempted':1,'passed':1,'failures':{}},observations)),
+                    patch.dict(os.environ,{'SING_BOX':'fixture','GITHUB_ACTIONS':'true'}),
+                    patch('builtins.print')
+                ):
+                    self.assertEqual(main(),0)
+                public=pathlib.Path('public')
+                report=json.loads((public/'status.json').read_text())
+                self.assertEqual(report['regions']['US']['count'],1)
+                self.assertEqual(report['quality_v3']['selected']['services']['gemini'],{'http_4xx':1})
+                self.assertEqual(report['quality_v3']['selected_nodes'][0]['stability']['observed_passes'],1)
+                payload=base64.b64decode((public/'subscription.txt').read_text()).decode()
+                self.assertEqual(configuration_fingerprint(payload.strip()),configuration_fingerprint(profile['uri']))
+        finally: os.chdir(before)
 
 if __name__=='__main__': unittest.main()

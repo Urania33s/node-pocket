@@ -5,9 +5,9 @@ import re
 
 MAX_RECORDS = 1000
 MAX_AGE_DAYS = 7
-MAX_SAMPLES = 6
+MAX_SAMPLES = 24
 MAX_RUNS = 16
-SCOPES = ('github_actions', 'local')
+SCOPES = ('github_actions', 'local', 'local_declared_direct', 'local_declared_upstream_vpn')
 ID_RE = re.compile(r'^[0-9a-f]{24}$')
 VALID_RESULTS = frozenset({
     'passed', 'invalid_or_unsupported_config', 'endpoint_dns_failed',
@@ -16,7 +16,48 @@ VALID_RESULTS = frozenset({
     'https_certificate_error', 'https_proxy_handshake', 'https_request_failed',
     'https_response_invalid', 'https_unstable', 'exit_disagreement',
     'region_excluded', 'local_setup_or_probe_failed', 'unknown',
+    'endpoint_ipv6_route_unavailable',
 })
+SERVICE_NAMES = ('google', 'chatgpt', 'gemini')
+SERVICE_FAILURES = frozenset({
+    'https_proxy_dns', 'https_target_dns', 'https_connect_failed',
+    'https_timeout', 'https_tls_error', 'https_certificate_error',
+    'https_proxy_handshake', 'https_request_failed', 'https_response_invalid',
+})
+# A missing runner route is not evidence about the remote node's availability.
+ENVIRONMENT_SKIPS = frozenset({'endpoint_ipv6_route_unavailable'})
+
+def safe_services(value):
+    """Allow only fixed service names and sanitized HTTP observations."""
+    if not isinstance(value, dict): return {}
+    result = {}
+    for name in SERVICE_NAMES:
+        item = value.get(name)
+        if not isinstance(item, dict): continue
+        code = item.get('http_code')
+        status = item.get('status')
+        if type(code) is int and 100 <= code <= 599:
+            status = f'http_{code // 100}xx'
+        elif isinstance(status,str) and status in SERVICE_FAILURES:
+            code = None
+        else:
+            continue
+        ms = item.get('ms')
+        result[name] = {'status': status, 'http_code': code,
+                        'ms': ms if type(ms) is int and 0 <= ms <= 20000 else None}
+    return result
+
+def _sample(item, at, status):
+    udp = item.get('udp_dns_ok')
+    result = {'at':at, 'result':status,
+              'udp_dns_ok':udp if status == 'passed' and isinstance(udp,bool) else None}
+    if status == 'passed':
+        for field in ('endpoint_family', 'exit_family'):
+            family = item.get(field)
+            if type(family) is int and family in (4,6): result[field] = family
+        services = safe_services(item.get('services'))
+        if services: result['services'] = services
+    return result
 
 def _time(value):
     try:
@@ -34,9 +75,7 @@ def _safe_samples(items, cutoff):
         if stamp is None or stamp < cutoff: continue
         status = sample.get('result')
         if status not in VALID_RESULTS: continue
-        udp = sample.get('udp_dns_ok')
-        result.append({'at':stamp.isoformat(timespec='seconds'), 'result':status,
-                       'udp_dns_ok':udp if status == 'passed' and isinstance(udp,bool) else None})
+        result.append(_sample(sample, stamp.isoformat(timespec='seconds'), status))
     return sorted(result, key=lambda x:x['at'])[-MAX_SAMPLES:]
 
 def _safe_runs(items, cutoff):
@@ -66,7 +105,7 @@ def record(previous, observations, scope, now):
     now = current.isoformat(timespec='seconds')
     cutoff = current - dt.timedelta(days=MAX_AGE_DAYS)
     original = previous if isinstance(previous,dict) else {}
-    clean = {'version':1, 'scopes':{}}
+    clean = {'version':2, 'scopes':{}}
     for key in SCOPES:
         groups = original.get('scopes',{})
         group = groups.get(key,{}) if isinstance(groups,dict) else {}
@@ -90,8 +129,7 @@ def record(previous, observations, scope, now):
                 attempted += 1
                 if result == 'passed': passed += 1
                 else: failures[result]+=1
-                udp = observation.get('udp_dns_ok')
-                item = {'at':now,'result':result,'udp_dns_ok':udp if result=='passed' and isinstance(udp,bool) else None}
+                item = _sample(observation, now, result)
                 # A configuration can be tested twice under conflicting
                 # source labels; retain an observed success over a failure.
                 if ident not in latest or item['result']=='passed': latest[ident]=item
@@ -105,6 +143,36 @@ def record(previous, observations, scope, now):
             clean['scopes'][key]={'observations':nodes,'runs':runs}
     return clean
 
+def stability(history, scope, ident):
+    """Observed success in the retained window, not continuous uptime.
+
+    A gap or a skipped environment-specific test provides no evidence of
+    success or failure. Keep all timestamps in UTC and label counts honestly.
+    """
+    samples = history.get('scopes',{}).get(scope,{}).get('observations',{}).get(ident,[])
+    measured = [s for s in samples if s['result'] not in ENVIRONMENT_SKIPS]
+    passes = [s for s in measured if s['result'] == 'passed']
+    streak = []
+    for sample in reversed(measured):
+        if sample['result'] != 'passed': break
+        streak.append(sample)
+    def span(items):
+        if len(items)<2: return 0.0
+        times=[_time(s['at']) for s in items]
+        return round((max(times)-min(times)).total_seconds()/3600, 2)
+    return {
+        'first_observed_at':samples[0]['at'] if samples else None,
+        'last_observed_at':samples[-1]['at'] if samples else None,
+        'first_pass_at':passes[0]['at'] if passes else None,
+        'last_pass_at':passes[-1]['at'] if passes else None,
+        'observed_attempts':len(measured), 'observed_passes':len(passes),
+        'observed_success_rate':round(len(passes)/len(measured),3) if measured else None,
+        'observed_pass_span_hours':span(passes),
+        'recent_success_samples':len(streak),
+        'recent_success_span_hours':span(streak),
+        'environment_skips':len(samples)-len(measured),
+    }
+
 def summarize(history, scope):
     group = history['scopes'].get(scope,{})
     nodes = group.get('observations',{})
@@ -112,4 +180,5 @@ def summarize(history, scope):
     return {'scope':scope,'tracked_configurations':len(nodes),'latest_observation_counts':dict(states),
             'recent_runs':group.get('runs',[]),
             'retention_days':MAX_AGE_DAYS,'max_configurations':MAX_RECORDS,
-            'note':'Observed in this environment only; untested configurations are not failures. This is not a phone reachability measurement.'}
+            'max_observations_per_configuration':MAX_SAMPLES,
+            'note':'Observed in this environment only; untested configurations are not failures. Local network modes are operator declarations, not VPN detection. CI is not a phone reachability measurement.'}
