@@ -1,20 +1,35 @@
 {
-  "checked_at": "2026-12-30T12:14:32+00:00",
+  "checked_at": "2026-12-30T12:26:05+00:00",
   "scope": "github_actions_warp",
   "requirement": "WARP-backed IPv6 ingress, real HTTPS proxy checks; phone reachability is separate.",
   "last_successful_publication": "2026-12-30T12:14:32+00:00",
   "subscription_exists": true,
-  "retained_previous_subscription": false,
+  "retained_previous_subscription": true,
   "discovery": {
-    "eligible_hosts": 80,
-    "dns_hosts_sampled": 80,
+    "eligible_hosts": 92,
+    "dns_hosts_sampled": 92,
     "resolution": {
-      "no_aaaa": 41,
-      "aaaa": 39
+      "aaaa": 44,
+      "no_aaaa": 47,
+      "dns_error": 1
     },
-    "eligible_ipv6_hosts_sampled": 39
+    "eligible_ipv6_hosts_sampled": 44,
+    "reality_candidates": 0,
+    "recently_reported_phone_failures": 1
   },
   "sources": {
+    "au-stable-0001": {
+      "accepted": 0,
+      "error": "feed_no_eligible_entries"
+    },
+    "au-stable-0002": {
+      "accepted": 0,
+      "error": "feed_no_eligible_entries"
+    },
+    "au-stable-0003": {
+      "accepted": 0,
+      "error": "feed_no_eligible_entries"
+    },
     "au-US": {
       "accepted": 1188,
       "error": null
@@ -82,108 +97,70 @@
     "au-catalog-KR-0001": {
       "accepted": 132,
       "error": null
+    },
+    "au-catalog-JP-0004": {
+      "accepted": 195,
+      "error": null
+    },
+    "au-catalog-US-0007": {
+      "accepted": 1610,
+      "error": null
+    },
+    "au-catalog-US-0008": {
+      "accepted": 1309,
+      "error": null
     }
   },
   "attempted": 21,
-  "passed": 1,
+  "passed": 0,
+  "first_round_transport_passed": 0,
+  "second_round_attempted": 0,
+  "quality_rejections": {},
   "failures": {
-    "https_proxy_handshake": 14,
+    "https_proxy_handshake": 15,
     "https_tls_error": 5,
     "https_timeout": 1
   },
   "quality": {
     "verified": {
-      "count": 1,
-      "endpoint_ipv6": 1,
+      "count": 0,
+      "endpoint_ipv6": 0,
       "exit_ipv6": 0,
       "vless_reality": 0,
       "services": {
-        "google": {
-          "https_timeout": 1
-        },
-        "chatgpt": {
-          "https_timeout": 1
-        },
-        "gemini": {
-          "http_2xx": 1
-        }
+        "google": {},
+        "chatgpt": {},
+        "gemini": {}
       }
     },
     "selected": {
-      "count": 1,
-      "endpoint_ipv6": 1,
+      "count": 0,
+      "endpoint_ipv6": 0,
       "exit_ipv6": 0,
       "vless_reality": 0,
       "services": {
-        "google": {
-          "https_timeout": 1
-        },
-        "chatgpt": {
-          "https_timeout": 1
-        },
-        "gemini": {
-          "http_2xx": 1
-        }
+        "google": {},
+        "chatgpt": {},
+        "gemini": {}
       }
     },
-    "selected_nodes": [
-      {
-        "id": "98a58c8e39ef561bf6a2142e",
-        "region": "US",
-        "endpoint_family": 6,
-        "exit_family": 4,
-        "protocol": "vmess",
-        "reality": false,
-        "https_median_ms": 2583,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-30T12:14:32+00:00",
-          "last_observed_at": "2026-12-30T12:14:32+00:00",
-          "first_pass_at": "2026-12-30T12:14:32+00:00",
-          "last_pass_at": "2026-12-30T12:14:32+00:00",
-          "observed_attempts": 1,
-          "observed_passes": 1,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 0.0,
-          "recent_success_samples": 1,
-          "recent_success_span_hours": 0.0,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "https_timeout",
-            "http_code": null,
-            "ms": 4008
-          },
-          "chatgpt": {
-            "status": "https_timeout",
-            "http_code": null,
-            "ms": 4008
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 3777
-          }
-        }
-      }
-    ],
+    "selected_nodes": [],
     "note": "Service tests are public HTTPS HEAD responses, without credentials or redirects. HTTP responses, including 403/429, do not establish login or model availability. Endpoint and exit families describe the baseline check; services may use different exits."
   },
   "deduplication": {
     "version": 1,
-    "input_count": 1,
-    "retained_count": 1,
+    "input_count": 0,
+    "retained_count": 0,
     "duplicates_removed": 0
   },
   "history": {
     "scope": "github_actions",
-    "tracked_configurations": 21,
+    "tracked_configurations": 26,
     "latest_observation_counts": {
-      "https_proxy_handshake": 14,
-      "https_tls_error": 5,
-      "passed": 1,
-      "https_timeout": 1
+      "https_proxy_handshake": 18,
+      "https_tls_error": 6,
+      "https_timeout": 1,
+      "passed": 1
     },
     "recent_runs": [
       {
@@ -195,6 +172,16 @@
           "https_tls_error": 5,
           "https_timeout": 1
         }
+      },
+      {
+        "at": "2026-12-30T12:26:05+00:00",
+        "attempted": 21,
+        "passed": 0,
+        "failures": {
+          "https_proxy_handshake": 15,
+          "https_tls_error": 5,
+          "https_timeout": 1
+        }
       }
     ],
     "retention_days": 7,
@@ -202,5 +189,14 @@
     "max_observations_per_configuration": 24,
     "note": "Observed in this environment only; untested configurations are not failures. Local network modes are operator declarations, not VPN detection. CI is not a phone reachability measurement."
   },
-  "status": "published"
+  "status": "no_qualified_ipv6_nodes",
+  "current_subscription_qualified": false,
+  "qualification": {
+    "max_https_median_ms": 2000,
+    "required_rounds": 2,
+    "minimum_gap_seconds": 12,
+    "google": "2xx in both rounds",
+    "ai": "same ChatGPT or Gemini 2xx/3xx in both rounds"
+  },
+  "confirmations": []
 }

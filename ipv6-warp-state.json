@@ -95,12 +95,225 @@
               "at": "2026-12-30T12:14:32+00:00",
               "result": "https_proxy_handshake",
               "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
             }
           ],
           "e94ff4289edebed66c620006": [
             {
               "at": "2026-12-30T12:14:32+00:00",
               "result": "https_tls_error",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_tls_error",
+              "udp_dns_ok": null
+            }
+          ],
+          "d69e7aa3a734f488187a05f5": [
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "b1362439afd4b84fc3148f78": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "aa9262e0743b73e4c3bb65c3": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "9e138ecacdd06d81c4fb3611": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "913b17af658a2a6525274733": [
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "8e7a4f1f27af1747f5585e22": [
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_tls_error",
+              "udp_dns_ok": null
+            }
+          ],
+          "8477194abb5ccede2d1692dd": [
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "68fe2b0295383c1747fa1f45": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "5dde515c0e3b132bd00c7153": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "5cc9ef5d798323fe8943ceb9": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "4a85303af4093d58286a34dd": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "321783f84e3bb1e9a080dab2": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_timeout",
+              "udp_dns_ok": null
+            }
+          ],
+          "2bb3eaba27bf8836aacbd579": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_tls_error",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_tls_error",
+              "udp_dns_ok": null
+            }
+          ],
+          "2ac8d56f1106dc1d67544771": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "27ac3ce0eb84b9fb7bfdb633": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_tls_error",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_tls_error",
+              "udp_dns_ok": null
+            }
+          ],
+          "155be94b1bfa56b72bdfcc4c": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_tls_error",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_tls_error",
+              "udp_dns_ok": null
+            }
+          ],
+          "0ce8658d33df888356486dc4": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "0b73f496299d96fae253776b": [
+            {
+              "at": "2026-12-30T12:14:32+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            },
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
+              "udp_dns_ok": null
+            }
+          ],
+          "03802e96641d179d32544615": [
+            {
+              "at": "2026-12-30T12:26:05+00:00",
+              "result": "https_proxy_handshake",
               "udp_dns_ok": null
             }
           ],
@@ -112,27 +325,6 @@
             }
           ],
           "cb9146b15e48432111967ac5": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
-          "b1362439afd4b84fc3148f78": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
-          "aa9262e0743b73e4c3bb65c3": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
-          "9e138ecacdd06d81c4fb3611": [
             {
               "at": "2026-12-30T12:14:32+00:00",
               "result": "https_proxy_handshake",
@@ -165,35 +357,7 @@
               }
             }
           ],
-          "68fe2b0295383c1747fa1f45": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
-          "5dde515c0e3b132bd00c7153": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
-          "5cc9ef5d798323fe8943ceb9": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
           "5ad1afc9a88e0109a6de7515": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
-          "4a85303af4093d58286a34dd": [
             {
               "at": "2026-12-30T12:14:32+00:00",
               "result": "https_proxy_handshake",
@@ -206,55 +370,6 @@
               "result": "https_tls_error",
               "udp_dns_ok": null
             }
-          ],
-          "321783f84e3bb1e9a080dab2": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_timeout",
-              "udp_dns_ok": null
-            }
-          ],
-          "2bb3eaba27bf8836aacbd579": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_tls_error",
-              "udp_dns_ok": null
-            }
-          ],
-          "2ac8d56f1106dc1d67544771": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
-          "27ac3ce0eb84b9fb7bfdb633": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_tls_error",
-              "udp_dns_ok": null
-            }
-          ],
-          "155be94b1bfa56b72bdfcc4c": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_tls_error",
-              "udp_dns_ok": null
-            }
-          ],
-          "0ce8658d33df888356486dc4": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
-          ],
-          "0b73f496299d96fae253776b": [
-            {
-              "at": "2026-12-30T12:14:32+00:00",
-              "result": "https_proxy_handshake",
-              "udp_dns_ok": null
-            }
           ]
         },
         "runs": [
@@ -264,6 +379,16 @@
             "passed": 1,
             "failures": {
               "https_proxy_handshake": 14,
+              "https_tls_error": 5,
+              "https_timeout": 1
+            }
+          },
+          {
+            "at": "2026-12-30T12:26:05+00:00",
+            "attempted": 21,
+            "passed": 0,
+            "failures": {
+              "https_proxy_handshake": 15,
               "https_tls_error": 5,
               "https_timeout": 1
             }
