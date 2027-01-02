@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T01:20:38+00:00",
+  "checked_at": "2027-01-02T07:55:05+00:00",
   "sources": {
     "au-US": {
       "accepted": 1188,
@@ -26,46 +26,35 @@
       "error": null
     },
     "free-nodes": {
-      "accepted": 86,
+      "accepted": 13,
       "error": null
     }
   },
   "probe": {
     "attempted": 116,
-    "passed": 95,
+    "passed": 97,
     "failures": {
-      "https_timeout": 6,
-      "https_tls_error": 4,
-      "exit_disagreement": 3,
-      "https_proxy_handshake": 8
+      "exit_disagreement": 4,
+      "https_proxy_handshake": 10,
+      "https_timeout": 4,
+      "https_tls_error": 1
     },
     "environment_skipped": 0
   },
   "probe_history": {
     "scope": "github_actions",
-    "tracked_configurations": 843,
+    "tracked_configurations": 860,
     "latest_observation_counts": {
-      "passed": 650,
-      "https_proxy_handshake": 50,
-      "https_timeout": 48,
-      "exit_disagreement": 84,
-      "https_tls_error": 7,
+      "passed": 661,
+      "https_proxy_handshake": 51,
+      "exit_disagreement": 86,
+      "https_timeout": 50,
+      "https_tls_error": 8,
       "endpoint_dns_failed": 2,
       "core_start": 1,
       "https_certificate_error": 1
     },
     "recent_runs": [
-      {
-        "at": "2026-12-29T04:43:40+00:00",
-        "attempted": 116,
-        "passed": 101,
-        "failures": {
-          "https_proxy_handshake": 5,
-          "exit_disagreement": 6,
-          "https_certificate_error": 1,
-          "https_timeout": 3
-        }
-      },
       {
         "at": "2026-12-29T13:44:01+00:00",
         "attempted": 117,
@@ -222,6 +211,17 @@
           "exit_disagreement": 3,
           "https_proxy_handshake": 8
         }
+      },
+      {
+        "at": "2027-01-02T07:55:05+00:00",
+        "attempted": 116,
+        "passed": 97,
+        "failures": {
+          "exit_disagreement": 4,
+          "https_proxy_handshake": 10,
+          "https_timeout": 4,
+          "https_tls_error": 1
+        }
       }
     ],
     "retention_days": 7,
@@ -231,8 +231,8 @@
   },
   "deduplication": {
     "version": 1,
-    "input_count": 50,
-    "retained_count": 50,
+    "input_count": 49,
+    "retained_count": 49,
     "duplicates_removed": 0
   },
   "regions": {
@@ -246,11 +246,11 @@
     },
     "SG": {
       "count": 10,
-      "udp_dns_ok": 10
+      "udp_dns_ok": 9
     },
     "JP": {
-      "count": 10,
-      "udp_dns_ok": 10
+      "count": 9,
+      "udp_dns_ok": 9
     },
     "TW": {
       "count": 0,
@@ -264,43 +264,284 @@
   "quality": "Two HTTPS exit observations and explicit country database lookup; same IP and country required; global exit IP dedupe; UDP DNS test only; CI latency not phone latency.",
   "quality_v3": {
     "verified": {
-      "count": 95,
+      "count": 97,
       "endpoint_ipv6": 0,
       "exit_ipv6": 3,
-      "vless_reality": 67,
+      "vless_reality": 63,
       "services": {
         "google": {
-          "http_2xx": 94,
+          "http_2xx": 96,
           "https_timeout": 1
         },
         "chatgpt": {
-          "http_2xx": 94,
-          "https_timeout": 1
+          "http_2xx": 97
         },
         "gemini": {
-          "http_2xx": 94,
+          "http_2xx": 96,
           "https_timeout": 1
         }
       }
     },
     "selected": {
-      "count": 50,
+      "count": 49,
       "endpoint_ipv6": 0,
       "exit_ipv6": 3,
-      "vless_reality": 35,
+      "vless_reality": 40,
       "services": {
         "google": {
-          "http_2xx": 50
+          "http_2xx": 48,
+          "https_timeout": 1
         },
         "chatgpt": {
-          "http_2xx": 50
+          "http_2xx": 49
         },
         "gemini": {
-          "http_2xx": 50
+          "http_2xx": 48,
+          "https_timeout": 1
         }
       }
     },
     "selected_nodes": [
+      {
+        "id": "75c2acffed1d1b70f315897e",
+        "region": "US",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 263,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-28T02:57:31+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-28T02:57:31+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 4,
+          "observed_passes": 4,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 124.96,
+          "recent_success_samples": 4,
+          "recent_success_span_hours": 124.96,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 262
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 427
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 458
+          }
+        }
+      },
+      {
+        "id": "5795e3c80b17f65bb4b05de9",
+        "region": "US",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 261,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-28T22:44:40+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-28T22:44:40+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 6,
+          "observed_passes": 6,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 105.17,
+          "recent_success_samples": 6,
+          "recent_success_span_hours": 105.17,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 265
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 436
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 449
+          }
+        }
+      },
+      {
+        "id": "dd7312e16f58f6a7648aac10",
+        "region": "US",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 274,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-28T22:44:40+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-28T22:44:40+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 4,
+          "observed_passes": 4,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 105.17,
+          "recent_success_samples": 4,
+          "recent_success_span_hours": 105.17,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 256
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 443
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 698
+          }
+        }
+      },
+      {
+        "id": "083283dc478d45a5ed1265c3",
+        "region": "US",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 295,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-28T22:44:40+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-28T22:44:40+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 3,
+          "observed_passes": 3,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 105.17,
+          "recent_success_samples": 3,
+          "recent_success_span_hours": 105.17,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 297
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 434
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 661
+          }
+        }
+      },
+      {
+        "id": "176152cf844b1b7ce4ae9d40",
+        "region": "US",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 312,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-28T22:44:40+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-28T22:44:40+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 3,
+          "observed_passes": 3,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 105.17,
+          "recent_success_samples": 3,
+          "recent_success_span_hours": 105.17,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 310
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 421
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 483
+          }
+        }
+      },
+      {
+        "id": "40728956074ca8b005d25a7a",
+        "region": "US",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 343,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-28T22:44:40+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-28T22:44:40+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 3,
+          "observed_passes": 3,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 105.17,
+          "recent_success_samples": 3,
+          "recent_success_span_hours": 105.17,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 315
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 471
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 510
+          }
+        }
+      },
       {
         "id": "29786ae6ca13e0717557dbe1",
         "region": "US",
@@ -308,36 +549,36 @@
         "exit_family": 4,
         "protocol": "vmess",
         "reality": false,
-        "https_median_ms": 274,
+        "https_median_ms": 269,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T13:40:20+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T13:40:20+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 17,
-          "observed_passes": 17,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 18,
+          "observed_passes": 18,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 131.67,
-          "recent_success_samples": 17,
-          "recent_success_span_hours": 131.67,
+          "observed_pass_span_hours": 138.25,
+          "recent_success_samples": 18,
+          "recent_success_span_hours": 138.25,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 267
+            "ms": 233
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 413
+            "ms": 391
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 402
+            "ms": 434
           }
         }
       },
@@ -348,36 +589,36 @@
         "exit_family": 4,
         "protocol": "shadowsocks",
         "reality": false,
-        "https_median_ms": 116,
+        "https_median_ms": 133,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 18,
-          "observed_passes": 18,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 19,
+          "observed_passes": 19,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 18,
-          "recent_success_span_hours": 109.43,
+          "observed_pass_span_hours": 116.0,
+          "recent_success_samples": 19,
+          "recent_success_span_hours": 116.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 107
+            "ms": 115
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 241
+            "ms": 275
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 291
+            "ms": 360
           }
         }
       },
@@ -388,59 +629,19 @@
         "exit_family": 4,
         "protocol": "vmess",
         "reality": false,
-        "https_median_ms": 161,
+        "https_median_ms": 205,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 12,
-          "observed_passes": 12,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 13,
+          "observed_passes": 13,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 12,
-          "recent_success_span_hours": 109.43,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 139
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 309
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 350
-          }
-        }
-      },
-      {
-        "id": "aceccde6fb715567acf37d1e",
-        "region": "US",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vmess",
-        "reality": false,
-        "https_median_ms": 197,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 16,
-          "observed_passes": 16,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 16,
-          "recent_success_span_hours": 109.43,
+          "observed_pass_span_hours": 116.0,
+          "recent_success_samples": 13,
+          "recent_success_span_hours": 116.0,
           "environment_skips": 0
         },
         "services": {
@@ -452,12 +653,12 @@
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 310
+            "ms": 271
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 345
+            "ms": 333
           }
         }
       },
@@ -468,59 +669,99 @@
         "exit_family": 4,
         "protocol": "vmess",
         "reality": false,
-        "https_median_ms": 294,
+        "https_median_ms": 199,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 17,
-          "observed_passes": 17,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 18,
+          "observed_passes": 18,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 17,
-          "recent_success_span_hours": 109.43,
+          "observed_pass_span_hours": 116.0,
+          "recent_success_samples": 18,
+          "recent_success_span_hours": 116.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 140
+            "ms": 153
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 280
+            "ms": 302
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 353
+            "ms": 400
           }
         }
       },
       {
-        "id": "cf6818b0cef1742630c7a240",
-        "region": "US",
+        "id": "b4e779af8ea59245069d6aa1",
+        "region": "CA",
         "endpoint_family": 4,
         "exit_family": 4,
-        "protocol": "vmess",
-        "reality": false,
-        "https_median_ms": 160,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 131,
         "udp_dns_ok": true,
         "stability": {
-          "first_observed_at": "2026-12-29T04:43:40+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-29T04:43:40+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 15,
-          "observed_passes": 15,
+          "first_observed_at": "2026-12-27T09:55:01+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-27T09:55:01+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 17,
+          "observed_passes": 17,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 92.62,
-          "recent_success_samples": 15,
-          "recent_success_span_hours": 92.62,
+          "observed_pass_span_hours": 142.0,
+          "recent_success_samples": 17,
+          "recent_success_span_hours": 142.0,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 144
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 251
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 336
+          }
+        }
+      },
+      {
+        "id": "0e2204a634023845006537a0",
+        "region": "CA",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 132,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-27T09:55:01+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-27T09:55:01+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 18,
+          "observed_passes": 18,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 142.0,
+          "recent_success_samples": 18,
+          "recent_success_span_hours": 142.0,
           "environment_skips": 0
         },
         "services": {
@@ -532,212 +773,12 @@
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 264
+            "ms": 257
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 389
-          }
-        }
-      },
-      {
-        "id": "502187d8cb2e145e30ba8029",
-        "region": "US",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vmess",
-        "reality": false,
-        "https_median_ms": 166,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-29T04:43:40+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-29T04:43:40+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 15,
-          "observed_passes": 15,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 92.62,
-          "recent_success_samples": 15,
-          "recent_success_span_hours": 92.62,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 146
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 274
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 354
-          }
-        }
-      },
-      {
-        "id": "830734d55e76669a9d25fa1c",
-        "region": "US",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vmess",
-        "reality": false,
-        "https_median_ms": 172,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-29T04:43:40+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-29T04:43:40+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 14,
-          "observed_passes": 14,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 92.62,
-          "recent_success_samples": 14,
-          "recent_success_span_hours": 92.62,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 141
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 263
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 361
-          }
-        }
-      },
-      {
-        "id": "d7fd06e12762b17db7eef065",
-        "region": "US",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vmess",
-        "reality": false,
-        "https_median_ms": 266,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-29T21:22:09+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-29T21:22:09+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 14,
-          "observed_passes": 14,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 75.97,
-          "recent_success_samples": 14,
-          "recent_success_span_hours": 75.97,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 250
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 400
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 633
-          }
-        }
-      },
-      {
-        "id": "ed15c7d011bcd64eab511426",
-        "region": "US",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "shadowsocks",
-        "reality": false,
-        "https_median_ms": 173,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-29T04:43:40+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-29T04:43:40+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 2,
-          "observed_passes": 2,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 92.62,
-          "recent_success_samples": 2,
-          "recent_success_span_hours": 92.62,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 226
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 390
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 396
-          }
-        }
-      },
-      {
-        "id": "bad9f354f41ad9a196abc0de",
-        "region": "CA",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vless",
-        "reality": true,
-        "https_median_ms": 99,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-27T09:55:01+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-27T09:55:01+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 16,
-          "observed_passes": 16,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 135.43,
-          "recent_success_samples": 16,
-          "recent_success_span_hours": 135.43,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 115
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 248
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 352
+            "ms": 271
           }
         }
       },
@@ -748,76 +789,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 101,
+        "https_median_ms": 136,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T09:55:01+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T09:55:01+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 14,
-          "observed_passes": 14,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 15,
+          "observed_passes": 15,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 135.43,
-          "recent_success_samples": 14,
-          "recent_success_span_hours": 135.43,
+          "observed_pass_span_hours": 142.0,
+          "recent_success_samples": 15,
+          "recent_success_span_hours": 142.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 113
+            "ms": 148
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 395
+            "ms": 267
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 313
-          }
-        }
-      },
-      {
-        "id": "0e2204a634023845006537a0",
-        "region": "CA",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vless",
-        "reality": true,
-        "https_median_ms": 101,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-27T09:55:01+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-27T09:55:01+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 17,
-          "observed_passes": 17,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 135.43,
-          "recent_success_samples": 17,
-          "recent_success_span_hours": 135.43,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 112
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 223
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 315
+            "ms": 298
           }
         }
       },
@@ -828,36 +829,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 93,
+        "https_median_ms": 138,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T18:57:51+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T18:57:51+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 16,
-          "observed_passes": 16,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 17,
+          "observed_passes": 17,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 126.38,
-          "recent_success_samples": 16,
-          "recent_success_span_hours": 126.38,
+          "observed_pass_span_hours": 132.95,
+          "recent_success_samples": 17,
+          "recent_success_span_hours": 132.95,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 115
+            "ms": 153
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 253
+            "ms": 251
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 284
+            "ms": 337
           }
         }
       },
@@ -868,36 +869,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 94,
+        "https_median_ms": 143,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T22:58:46+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T22:58:46+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 17,
-          "observed_passes": 17,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 18,
+          "observed_passes": 18,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 122.36,
-          "recent_success_samples": 17,
-          "recent_success_span_hours": 122.36,
+          "observed_pass_span_hours": 128.94,
+          "recent_success_samples": 18,
+          "recent_success_span_hours": 128.94,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 114
+            "ms": 142
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 259
+            "ms": 256
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 254
+            "ms": 281
           }
         }
       },
@@ -908,36 +909,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 101,
+        "https_median_ms": 137,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T22:58:46+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T22:58:46+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 15,
-          "observed_passes": 15,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 16,
+          "observed_passes": 16,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 122.36,
-          "recent_success_samples": 15,
-          "recent_success_span_hours": 122.36,
+          "observed_pass_span_hours": 128.94,
+          "recent_success_samples": 16,
+          "recent_success_span_hours": 128.94,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 112
+            "ms": 153
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 242
+            "ms": 299
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 289
+            "ms": 366
           }
         }
       },
@@ -948,31 +949,31 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 242,
+        "https_median_ms": 131,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T02:57:31+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T02:57:31+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 15,
-          "observed_passes": 15,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 16,
+          "observed_passes": 16,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 118.39,
-          "recent_success_samples": 15,
-          "recent_success_span_hours": 118.39,
+          "observed_pass_span_hours": 124.96,
+          "recent_success_samples": 16,
+          "recent_success_span_hours": 124.96,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 110
+            "ms": 148
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 244
+            "ms": 396
           },
           "gemini": {
             "status": "http_2xx",
@@ -988,76 +989,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 96,
+        "https_median_ms": 137,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 18,
-          "observed_passes": 18,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 19,
+          "observed_passes": 19,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 18,
-          "recent_success_span_hours": 109.43,
+          "observed_pass_span_hours": 116.0,
+          "recent_success_samples": 19,
+          "recent_success_span_hours": 116.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 119
+            "ms": 147
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 217
+            "ms": 248
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 284
-          }
-        }
-      },
-      {
-        "id": "54d800efadb8b7005bd14259",
-        "region": "CA",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vless",
-        "reality": true,
-        "https_median_ms": 96,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-28T22:44:40+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-28T22:44:40+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 13,
-          "observed_passes": 13,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 98.6,
-          "recent_success_samples": 13,
-          "recent_success_span_hours": 98.6,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 107
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 216
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 362
+            "ms": 342
           }
         }
       },
@@ -1068,36 +1029,76 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 93,
+        "https_median_ms": 132,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T22:44:40+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T22:44:40+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 14,
-          "observed_passes": 14,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 15,
+          "observed_passes": 15,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 98.6,
-          "recent_success_samples": 14,
-          "recent_success_span_hours": 98.6,
+          "observed_pass_span_hours": 105.17,
+          "recent_success_samples": 15,
+          "recent_success_span_hours": 105.17,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 117
+            "ms": 151
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 219
+            "ms": 268
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 284
+            "ms": 291
+          }
+        }
+      },
+      {
+        "id": "54d800efadb8b7005bd14259",
+        "region": "CA",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 135,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-28T22:44:40+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-28T22:44:40+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 14,
+          "observed_passes": 14,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 105.17,
+          "recent_success_samples": 14,
+          "recent_success_span_hours": 105.17,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 155
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 262
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 308
           }
         }
       },
@@ -1108,36 +1109,36 @@
         "exit_family": 6,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 1230,
+        "https_median_ms": 1364,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-30T05:44:52+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-30T05:44:52+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 4,
-          "observed_passes": 4,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 5,
+          "observed_passes": 5,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 67.6,
-          "recent_success_samples": 4,
-          "recent_success_span_hours": 67.6,
+          "observed_pass_span_hours": 74.17,
+          "recent_success_samples": 5,
+          "recent_success_span_hours": 74.17,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 1309
+            "ms": 1410
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1441
+            "ms": 1352
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 2270
+            "ms": 2141
           }
         }
       },
@@ -1148,36 +1149,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 929,
+        "https_median_ms": 1122,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T09:55:01+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T09:55:01+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 11,
-          "observed_passes": 11,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 12,
+          "observed_passes": 12,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 135.43,
-          "recent_success_samples": 11,
-          "recent_success_span_hours": 135.43,
+          "observed_pass_span_hours": 142.0,
+          "recent_success_samples": 12,
+          "recent_success_span_hours": 142.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 927
+            "ms": 925
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1110
+            "ms": 1071
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1331
+            "ms": 1190
           }
         }
       },
@@ -1188,36 +1189,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 936,
+        "https_median_ms": 920,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T13:40:20+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T13:40:20+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 9,
-          "observed_passes": 9,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 10,
+          "observed_passes": 10,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 131.67,
-          "recent_success_samples": 9,
-          "recent_success_span_hours": 131.67,
+          "observed_pass_span_hours": 138.25,
+          "recent_success_samples": 10,
+          "recent_success_span_hours": 138.25,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 953
+            "ms": 909
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1062
+            "ms": 1100
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1215
+            "ms": 1001
           }
         }
       },
@@ -1228,19 +1229,19 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 973,
+        "https_median_ms": 975,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T13:40:20+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T13:40:20+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 9,
-          "observed_passes": 9,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 10,
+          "observed_passes": 10,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 131.67,
-          "recent_success_samples": 9,
-          "recent_success_span_hours": 131.67,
+          "observed_pass_span_hours": 138.25,
+          "recent_success_samples": 10,
+          "recent_success_span_hours": 138.25,
           "environment_skips": 0
         },
         "services": {
@@ -1252,12 +1253,12 @@
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1308
+            "ms": 1164
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1181
+            "ms": 1253
           }
         }
       },
@@ -1268,36 +1269,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 985,
+        "https_median_ms": 992,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T13:40:20+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T13:40:20+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 8,
-          "observed_passes": 8,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 9,
+          "observed_passes": 9,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 131.67,
-          "recent_success_samples": 8,
-          "recent_success_span_hours": 131.67,
+          "observed_pass_span_hours": 138.25,
+          "recent_success_samples": 9,
+          "recent_success_span_hours": 138.25,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 1008
+            "ms": 979
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1134
+            "ms": 1225
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1266
+            "ms": 1212
           }
         }
       },
@@ -1308,19 +1309,19 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 951,
+        "https_median_ms": 926,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-29T21:22:09+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-29T21:22:09+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 14,
-          "observed_passes": 14,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 15,
+          "observed_passes": 15,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 75.97,
-          "recent_success_samples": 14,
-          "recent_success_span_hours": 75.97,
+          "observed_pass_span_hours": 82.55,
+          "recent_success_samples": 15,
+          "recent_success_span_hours": 82.55,
           "environment_skips": 0
         },
         "services": {
@@ -1332,52 +1333,12 @@
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1082
+            "ms": 1130
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1207
-          }
-        }
-      },
-      {
-        "id": "85ed007469db98e578f9b2f0",
-        "region": "SG",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vless",
-        "reality": true,
-        "https_median_ms": 1125,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-29T21:22:09+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-29T21:22:09+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 14,
-          "observed_passes": 14,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 75.97,
-          "recent_success_samples": 14,
-          "recent_success_span_hours": 75.97,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 936
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 1174
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 1171
+            "ms": 1224
           }
         }
       },
@@ -1388,36 +1349,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 964,
+        "https_median_ms": 972,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-30T05:44:52+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-30T05:44:52+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 10,
-          "observed_passes": 10,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 11,
+          "observed_passes": 11,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 67.6,
-          "recent_success_samples": 10,
-          "recent_success_span_hours": 67.6,
+          "observed_pass_span_hours": 74.17,
+          "recent_success_samples": 11,
+          "recent_success_span_hours": 74.17,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 1036
+            "ms": 960
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1208
+            "ms": 1139
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1151
+            "ms": 1219
           }
         }
       },
@@ -1428,19 +1389,59 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 975,
-        "udp_dns_ok": true,
+        "https_median_ms": 913,
+        "udp_dns_ok": false,
         "stability": {
           "first_observed_at": "2027-01-01T02:54:09+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2027-01-01T02:54:09+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 4,
-          "observed_passes": 4,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 5,
+          "observed_passes": 5,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 22.44,
-          "recent_success_samples": 4,
-          "recent_success_span_hours": 22.44,
+          "observed_pass_span_hours": 29.02,
+          "recent_success_samples": 5,
+          "recent_success_span_hours": 29.02,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 1506
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 1093
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 1109
+          }
+        }
+      },
+      {
+        "id": "5e3c5d397c6b1732f9967a79",
+        "region": "SG",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vmess",
+        "reality": false,
+        "https_median_ms": 928,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-27T22:58:46+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-27T22:58:46+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 9,
+          "observed_passes": 9,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 128.94,
+          "recent_success_samples": 9,
+          "recent_success_span_hours": 128.94,
           "environment_skips": 0
         },
         "services": {
@@ -1452,52 +1453,52 @@
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1067
+            "ms": 1090
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1125
+            "ms": 1194
           }
         }
       },
       {
-        "id": "5e3c5d397c6b1732f9967a79",
+        "id": "85ed007469db98e578f9b2f0",
         "region": "SG",
         "endpoint_family": 4,
         "exit_family": 4,
-        "protocol": "vmess",
-        "reality": false,
-        "https_median_ms": 949,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 1118,
         "udp_dns_ok": true,
         "stability": {
-          "first_observed_at": "2026-12-27T22:58:46+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-27T22:58:46+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 8,
-          "observed_passes": 8,
+          "first_observed_at": "2026-12-29T21:22:09+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-29T21:22:09+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 15,
+          "observed_passes": 15,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 122.36,
-          "recent_success_samples": 8,
-          "recent_success_span_hours": 122.36,
+          "observed_pass_span_hours": 82.55,
+          "recent_success_samples": 15,
+          "recent_success_span_hours": 82.55,
           "environment_skips": 0
         },
         "services": {
           "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 924
+            "status": "https_timeout",
+            "http_code": null,
+            "ms": 4008
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1094
+            "ms": 1634
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1205
+            "ms": 1075
           }
         }
       },
@@ -1508,36 +1509,36 @@
         "exit_family": 6,
         "protocol": "vless",
         "reality": false,
-        "https_median_ms": 651,
+        "https_median_ms": 632,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T22:44:40+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T22:44:40+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 4,
-          "observed_passes": 4,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 5,
+          "observed_passes": 5,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 98.6,
-          "recent_success_samples": 4,
-          "recent_success_span_hours": 98.6,
+          "observed_pass_span_hours": 105.17,
+          "recent_success_samples": 5,
+          "recent_success_span_hours": 105.17,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 657
+            "ms": 630
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 799
+            "ms": 762
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 994
+            "ms": 956
           }
         }
       },
@@ -1548,36 +1549,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 772,
+        "https_median_ms": 646,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T09:55:01+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T09:55:01+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 14,
-          "observed_passes": 14,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 15,
+          "observed_passes": 15,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 135.43,
-          "recent_success_samples": 14,
-          "recent_success_span_hours": 135.43,
+          "observed_pass_span_hours": 142.0,
+          "recent_success_samples": 15,
+          "recent_success_span_hours": 142.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 767
+            "ms": 649
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 938
+            "ms": 808
           },
           "gemini": {
             "status": "http_2xx",
-            "http_code": 204,
-            "ms": 1180
+            "http_code": 200,
+            "ms": 974
           }
         }
       },
@@ -1588,76 +1589,156 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 695,
+        "https_median_ms": 663,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T09:55:01+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T09:55:01+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 11,
-          "observed_passes": 11,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 12,
+          "observed_passes": 12,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 135.43,
-          "recent_success_samples": 11,
-          "recent_success_span_hours": 135.43,
+          "observed_pass_span_hours": 142.0,
+          "recent_success_samples": 12,
+          "recent_success_span_hours": 142.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 761
+            "ms": 644
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 925
+            "ms": 804
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1004
+            "ms": 1006
           }
         }
       },
       {
-        "id": "bba52be90dc29f5ec97f4465",
+        "id": "4641272d0dd1ceb76ea94e2f",
         "region": "JP",
         "endpoint_family": 4,
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 714,
+        "https_median_ms": 666,
         "udp_dns_ok": true,
         "stability": {
-          "first_observed_at": "2026-12-27T18:57:51+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-27T18:57:51+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 11,
-          "observed_passes": 11,
+          "first_observed_at": "2026-12-27T13:40:20+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-27T13:40:20+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 3,
+          "observed_passes": 3,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 126.38,
-          "recent_success_samples": 11,
-          "recent_success_span_hours": 126.38,
+          "observed_pass_span_hours": 138.25,
+          "recent_success_samples": 3,
+          "recent_success_span_hours": 138.25,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 692
+            "ms": 661
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 874
+            "ms": 935
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1084
+            "ms": 2306
+          }
+        }
+      },
+      {
+        "id": "6d218532340e615f25e3cbcf",
+        "region": "JP",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 716,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-27T22:58:46+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-27T22:58:46+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 11,
+          "observed_passes": 11,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 128.94,
+          "recent_success_samples": 11,
+          "recent_success_span_hours": 128.94,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 682
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 860
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 1019
+          }
+        }
+      },
+      {
+        "id": "d54b42b183d5602ff8199de4",
+        "region": "JP",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 706,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-27T22:58:46+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-27T22:58:46+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 10,
+          "observed_passes": 10,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 128.94,
+          "recent_success_samples": 10,
+          "recent_success_span_hours": 128.94,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 703
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 825
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 1415
           }
         }
       },
@@ -1668,156 +1749,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 680,
+        "https_median_ms": 706,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T22:58:46+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T22:58:46+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 15,
-          "observed_passes": 15,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 122.36,
-          "recent_success_samples": 15,
-          "recent_success_span_hours": 122.36,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 743
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 938
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 1123
-          }
-        }
-      },
-      {
-        "id": "d50c7b48c5b785cbf4ffd6c7",
-        "region": "JP",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vless",
-        "reality": true,
-        "https_median_ms": 708,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-28T02:57:31+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-28T02:57:31+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 6,
-          "observed_passes": 6,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 118.39,
-          "recent_success_samples": 6,
-          "recent_success_span_hours": 118.39,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 684
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 908
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 952
-          }
-        }
-      },
-      {
-        "id": "75b8005b34d91fb6c6e9183a",
-        "region": "JP",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vless",
-        "reality": true,
-        "https_median_ms": 742,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 8,
-          "observed_passes": 8,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 8,
-          "recent_success_span_hours": 109.43,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 756
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 923
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 1040
-          }
-        }
-      },
-      {
-        "id": "32228adf0277cd7d381a8211",
-        "region": "JP",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vless",
-        "reality": true,
-        "https_median_ms": 951,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
           "observed_attempts": 16,
           "observed_passes": 16,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 109.43,
+          "observed_pass_span_hours": 128.94,
           "recent_success_samples": 16,
-          "recent_success_span_hours": 109.43,
+          "recent_success_span_hours": 128.94,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 660
+            "ms": 704
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 859
+            "ms": 894
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1119
+            "ms": 1006
           }
         }
       },
@@ -1828,76 +1789,76 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 716,
+        "https_median_ms": 681,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T22:44:40+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T22:44:40+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 13,
-          "observed_passes": 13,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 14,
+          "observed_passes": 14,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 98.6,
-          "recent_success_samples": 13,
-          "recent_success_span_hours": 98.6,
+          "observed_pass_span_hours": 105.17,
+          "recent_success_samples": 14,
+          "recent_success_span_hours": 105.17,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 683
+            "ms": 695
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1291
+            "ms": 939
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 2261
+            "ms": 963
           }
         }
       },
       {
-        "id": "7911206960f9af0677262e7c",
+        "id": "32228adf0277cd7d381a8211",
         "region": "JP",
         "endpoint_family": 4,
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 827,
+        "https_median_ms": 701,
         "udp_dns_ok": true,
         "stability": {
-          "first_observed_at": "2026-12-30T11:54:13+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-30T11:54:13+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 6,
-          "observed_passes": 6,
+          "first_observed_at": "2026-12-28T11:54:49+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-28T11:54:49+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 17,
+          "observed_passes": 17,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 61.44,
-          "recent_success_samples": 6,
-          "recent_success_span_hours": 61.44,
+          "observed_pass_span_hours": 116.0,
+          "recent_success_samples": 17,
+          "recent_success_span_hours": 116.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 836
+            "ms": 702
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 917
+            "ms": 883
           },
           "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 1362
+            "status": "https_timeout",
+            "http_code": null,
+            "ms": 4008
           }
         }
       },
@@ -1908,36 +1869,36 @@
         "exit_family": 6,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 835,
+        "https_median_ms": 719,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 18,
-          "observed_passes": 18,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 19,
+          "observed_passes": 19,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 18,
-          "recent_success_span_hours": 109.43,
+          "observed_pass_span_hours": 116.0,
+          "recent_success_samples": 19,
+          "recent_success_span_hours": 116.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 991
+            "ms": 851
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 977
+            "ms": 854
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1275
+            "ms": 1138
           }
         }
       },
@@ -1948,36 +1909,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 873,
+        "https_median_ms": 723,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T09:55:01+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T09:55:01+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 17,
-          "observed_passes": 17,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 18,
+          "observed_passes": 18,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 135.43,
-          "recent_success_samples": 17,
-          "recent_success_span_hours": 135.43,
+          "observed_pass_span_hours": 142.0,
+          "recent_success_samples": 18,
+          "recent_success_span_hours": 142.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 942
+            "ms": 811
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 987
+            "ms": 975
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1181
+            "ms": 1145
           }
         }
       },
@@ -1988,36 +1949,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 867,
+        "https_median_ms": 723,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T13:40:20+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T13:40:20+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 16,
-          "observed_passes": 16,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 17,
+          "observed_passes": 17,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 131.67,
-          "recent_success_samples": 16,
-          "recent_success_span_hours": 131.67,
+          "observed_pass_span_hours": 138.25,
+          "recent_success_samples": 17,
+          "recent_success_span_hours": 138.25,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 964
+            "ms": 820
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 998
+            "ms": 959
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1244
+            "ms": 1213
           }
         }
       },
@@ -2028,76 +1989,36 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 863,
+        "https_median_ms": 724,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T22:58:46+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T22:58:46+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 18,
-          "observed_passes": 18,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 19,
+          "observed_passes": 19,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 122.36,
-          "recent_success_samples": 18,
-          "recent_success_span_hours": 122.36,
+          "observed_pass_span_hours": 128.94,
+          "recent_success_samples": 19,
+          "recent_success_span_hours": 128.94,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 948
+            "ms": 810
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1011
+            "ms": 889
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1236
-          }
-        }
-      },
-      {
-        "id": "ff4d168ef229eee942a46e8f",
-        "region": "KR",
-        "endpoint_family": 4,
-        "exit_family": 4,
-        "protocol": "vless",
-        "reality": true,
-        "https_median_ms": 867,
-        "udp_dns_ok": true,
-        "stability": {
-          "first_observed_at": "2026-12-28T02:57:31+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
-          "first_pass_at": "2026-12-28T02:57:31+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 18,
-          "observed_passes": 18,
-          "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 118.39,
-          "recent_success_samples": 18,
-          "recent_success_span_hours": 118.39,
-          "environment_skips": 0
-        },
-        "services": {
-          "google": {
-            "status": "http_2xx",
-            "http_code": 204,
-            "ms": 929
-          },
-          "chatgpt": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 1114
-          },
-          "gemini": {
-            "status": "http_2xx",
-            "http_code": 200,
-            "ms": 1179
+            "ms": 1297
           }
         }
       },
@@ -2108,36 +2029,76 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 864,
+        "https_median_ms": 726,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T02:57:31+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T02:57:31+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 18,
-          "observed_passes": 18,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 19,
+          "observed_passes": 19,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 118.39,
-          "recent_success_samples": 18,
-          "recent_success_span_hours": 118.39,
+          "observed_pass_span_hours": 124.96,
+          "recent_success_samples": 19,
+          "recent_success_span_hours": 124.96,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 920
+            "ms": 812
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1048
+            "ms": 984
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1216
+            "ms": 1123
+          }
+        }
+      },
+      {
+        "id": "ff4d168ef229eee942a46e8f",
+        "region": "KR",
+        "endpoint_family": 4,
+        "exit_family": 4,
+        "protocol": "vless",
+        "reality": true,
+        "https_median_ms": 723,
+        "udp_dns_ok": true,
+        "stability": {
+          "first_observed_at": "2026-12-28T02:57:31+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
+          "first_pass_at": "2026-12-28T02:57:31+00:00",
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 19,
+          "observed_passes": 19,
+          "observed_success_rate": 1.0,
+          "observed_pass_span_hours": 124.96,
+          "recent_success_samples": 19,
+          "recent_success_span_hours": 124.96,
+          "environment_skips": 0
+        },
+        "services": {
+          "google": {
+            "status": "http_2xx",
+            "http_code": 204,
+            "ms": 824
+          },
+          "chatgpt": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 1002
+          },
+          "gemini": {
+            "status": "http_2xx",
+            "http_code": 200,
+            "ms": 1092
           }
         }
       },
@@ -2148,76 +2109,76 @@
         "exit_family": 4,
         "protocol": "vless",
         "reality": true,
-        "https_median_ms": 869,
+        "https_median_ms": 724,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 18,
-          "observed_passes": 18,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 19,
+          "observed_passes": 19,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 18,
-          "recent_success_span_hours": 109.43,
+          "observed_pass_span_hours": 116.0,
+          "recent_success_samples": 19,
+          "recent_success_span_hours": 116.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 927
+            "ms": 814
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1060
+            "ms": 1036
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1288
+            "ms": 2618
           }
         }
       },
       {
-        "id": "c2ea68dfb01ac2437aa42416",
+        "id": "214d297d279a51dd601b5ad8",
         "region": "KR",
         "endpoint_family": 4,
         "exit_family": 4,
         "protocol": "vmess",
         "reality": false,
-        "https_median_ms": 854,
+        "https_median_ms": 728,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-27T09:55:01+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-27T09:55:01+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 12,
-          "observed_passes": 12,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 11,
+          "observed_passes": 11,
           "observed_success_rate": 1.0,
-          "observed_pass_span_hours": 135.43,
-          "recent_success_samples": 12,
-          "recent_success_span_hours": 135.43,
+          "observed_pass_span_hours": 142.0,
+          "recent_success_samples": 11,
+          "recent_success_span_hours": 142.0,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 924
+            "ms": 812
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1086
+            "ms": 977
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1167
+            "ms": 1201
           }
         }
       },
@@ -2228,76 +2189,76 @@
         "exit_family": 4,
         "protocol": "vmess",
         "reality": false,
-        "https_median_ms": 914,
+        "https_median_ms": 712,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 18,
-          "observed_passes": 16,
-          "observed_success_rate": 0.889,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 2,
-          "recent_success_span_hours": 5.24,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 19,
+          "observed_passes": 17,
+          "observed_success_rate": 0.895,
+          "observed_pass_span_hours": 116.0,
+          "recent_success_samples": 3,
+          "recent_success_span_hours": 11.81,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 1026
+            "ms": 813
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1146
+            "ms": 948
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1583
+            "ms": 1211
           }
         }
       },
       {
-        "id": "1f47a41414d54311886f3d72",
+        "id": "16e9ab61553397bf46de081c",
         "region": "KR",
         "endpoint_family": 4,
         "exit_family": 4,
-        "protocol": "vless",
+        "protocol": "vmess",
         "reality": false,
-        "https_median_ms": 773,
+        "https_median_ms": 618,
         "udp_dns_ok": true,
         "stability": {
           "first_observed_at": "2026-12-28T11:54:49+00:00",
-          "last_observed_at": "2027-01-02T01:20:38+00:00",
+          "last_observed_at": "2027-01-02T07:55:05+00:00",
           "first_pass_at": "2026-12-28T11:54:49+00:00",
-          "last_pass_at": "2027-01-02T01:20:38+00:00",
-          "observed_attempts": 12,
-          "observed_passes": 10,
-          "observed_success_rate": 0.833,
-          "observed_pass_span_hours": 109.43,
-          "recent_success_samples": 1,
-          "recent_success_span_hours": 0.0,
+          "last_pass_at": "2027-01-02T07:55:05+00:00",
+          "observed_attempts": 19,
+          "observed_passes": 14,
+          "observed_success_rate": 0.737,
+          "observed_pass_span_hours": 116.0,
+          "recent_success_samples": 2,
+          "recent_success_span_hours": 6.57,
           "environment_skips": 0
         },
         "services": {
           "google": {
             "status": "http_2xx",
             "http_code": 204,
-            "ms": 856
+            "ms": 694
           },
           "chatgpt": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 964
+            "ms": 850
           },
           "gemini": {
             "status": "http_2xx",
             "http_code": 200,
-            "ms": 1160
+            "ms": 1138
           }
         }
       }
